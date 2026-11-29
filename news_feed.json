@@ -1,0 +1,1165 @@
+{
+  "updated_at": "2026-11-29T10:45:49.217336+00:00",
+  "successful_sources": [
+    "Dezeen",
+    "ArchDaily",
+    "ARTnews",
+    "architecturephoto"
+  ],
+  "errors": [
+    {
+      "publisher": "Archinect",
+      "error": "No entries found"
+    },
+    {
+      "publisher": "The Architect's Newspaper",
+      "error": "No entries found"
+    },
+    {
+      "publisher": "Hyperallergic",
+      "error": "No entries found"
+    }
+  ],
+  "articles": [
+    {
+      "id": "97e1784a1b1727fc6315",
+      "title": "Six interiors with tartan accents that usher in an air of festivity",
+      "summary": "With December around the corner, our latest lookbook showcases residential and hospitality interiors featuring tartan floors, walls or upholstery. The post Six interiors with tartan accents that usher in an air of festivity appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/29/interiors-tartan-accents-lookbooks/",
+      "date": "2026-11-29T10:00:00+00:00"
+    },
+    {
+      "id": "ad186b30c37540c1f925",
+      "title": "Studio Roam expands modest cottage home to accommodate \"the rituals of coastal living\"",
+      "summary": "Curved render, stone flooring and indoor-to-outdoor living spaces are brought together to evoke the ease of a \"permanent summer holiday\" in Doug's House, a renovated cottage home by Australian architecture practice Studio Roam. The post Studio Roam expands modest cottage home to accommodate \"the rituals of coastal living\" appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/29/studio-roam-expand-cottage-home/",
+      "date": "2026-11-29T06:00:00+00:00"
+    },
+    {
+      "id": "f7e177f17c2d480400af",
+      "title": "西沢立衛・堀尾浩・中村嘉樹が、自ら設計を手掛ける北海道・ニセコの共同所有別荘について語っている動画。模型やパースに加えて図面なども紹介。2026年11月に公開されたもの",
+      "summary": "西沢立衛・堀尾浩・中村嘉樹が、自身が設計している北海道・ニセコの共同所有別荘について語っている動画で […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260666/",
+      "date": "2026-11-28T22:00:33+00:00"
+    },
+    {
+      "id": "395c96b461ac29efd9ad",
+      "title": "Private Villa Ten KUMANO / Horibe Associates",
+      "summary": "Situated on a mountainside in Hannan City, Osaka—where the mountains meet the sea—this project is a private vacation villa designed to maximize its unique topography and panoramic views of Osaka Bay. While legally classified as a single-family residence, the facility operates as a short-term vacation rental under Japan's Private Lodging Business Act.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189087/private-villa-ten-kumano-horibe-associates",
+      "date": "2026-11-28T21:00:00+00:00"
+    },
+    {
+      "id": "f48de2ad7204d217b96d",
+      "title": "Jeff Koons’ ‘Rabbit’ Returns to the Macy’s Thanksgiving Day Parade",
+      "summary": "A 53.5-foot-tall inflatable version of Jeff Koons’s Rabbit (1986) made its return to the Macy’s Thanksgiving Day Parade, which was pushed back two days after a storm brought heavy rain and high winds to New York.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/news/jeff-koons-rabbit-returns-macys-thanksgiving-day-parade-1234808153/",
+      "date": "2026-11-28T20:21:14+00:00"
+    },
+    {
+      "id": "f35dede9b85cfdca1e24",
+      "title": "Elastic Architects designs \"theatrical\" penthouse suites for Delano Miami Beach",
+      "summary": "At the newly reopened Delano Miami Beach, global firm Elastic Architects designed the hotel's penthouse interiors to further elevate the \"cinematic\" approach taken to renovating the art deco icon. The post Elastic Architects designs \"theatrical\" penthouse suites for Delano Miami Beach appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/28/elastic-architects-theatrical-penthouse-delano-miami-beach/",
+      "date": "2026-11-28T18:00:00+00:00"
+    },
+    {
+      "id": "e9e7e35f68bcbddd374a",
+      "title": "Maka Coffee Shop / INS Studio",
+      "summary": "Occupying a 100-square-meter plot, this coffee shop is conceived as more than a place to enjoy coffee. Located on a vacant piece of land owned by Pos Indonesia and leased by the coffee shop brand, the project transforms an underutilized urban lot into a place for gathering, working, and informal community activities.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189339/maka-coffee-shop-ins-studio",
+      "date": "2026-11-28T17:00:00+00:00"
+    },
+    {
+      "id": "038b7160b8a353bba861",
+      "title": "Malling Dampmølle Housing Complex / CEBRA",
+      "summary": "In Malling, a stone's throw from Aarhus, CEBRA melds historical reverence with contemporary living in the newly built housing complex of Malling Dampmølle. The new community reimagines the site of a historical steam mill, integrating 52 modern dwellings into the fabric of the existing suburban tapestry. The project offers a distinct approach to residential design that honors the area's heritage while embracing modern lifestyles.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1014541/malling-dampmolle-housing-complex-cebra",
+      "date": "2026-11-28T15:00:00+00:00"
+    },
+    {
+      "id": "34a062f7a1451b26b569",
+      "title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
+      "summary": "French architecture studio PCA-Stream has completed Centre Pompidou Francilien in Massy, a storage and exhibition space fronted by a gridded timber deck and external stair that echo the high-tech character of the iconic original Centre Pompidou in Paris. The post Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+      "date": "2026-11-28T11:00:00+00:00"
+    },
+    {
+      "id": "0ddebbe53af469fec546",
+      "title": "Five novelty streetwear products that add a touch of fun to the everyday",
+      "summary": "For our latest roundup, we have gathered five unusual streetwear designs by big brands, from a hoodie designed to smuggle Chipotle burritos in to Crocs shaped like giant Lego bricks. The post Five novelty streetwear products that add a touch of fun to the everyday appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/28/novelty-streetwear-products-elevate-everyday/",
+      "date": "2026-11-28T10:00:00+00:00"
+    },
+    {
+      "id": "6513b9c088b82db99f08",
+      "title": "Kiosk Tegelbacken / DinellJohansson",
+      "summary": "The Kiosk on Tegelbacken creates entirely new public spaces in the heart of the city: two green park squares, a refurbished quayside, and new seating in an attractive waterfront location. Together with the City of Stockholm and the landscape architects, DinellJohansson investigated the potential for the park to accommodate a serving kiosk with outdoor seating, and subsequently designed the building to provide the basis for the construction tender.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1187772/kiosk-tegelbacken-dinelljohansson",
+      "date": "2026-11-28T10:00:00+00:00"
+    },
+    {
+      "id": "a0dbafbe834205087edd",
+      "title": "The Met’s Orientalism Exhibition Puts Edward Said on Display—and His Critique Aside",
+      "summary": "Far from confronting the ideological premises of Orientalist representation, the exhibition seems to render them newly respectable.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-in-america/aia-reviews/met-orientalism-edward-said-osman-hamdi-bey-jean-leon-gerome-1234808013/",
+      "date": "2026-11-28T10:00:00+00:00"
+    },
+    {
+      "id": "6a5999ba5f559f94f517",
+      "title": "Borrowed References, Local Languages: Blended Styles on Latin American Façades",
+      "summary": "Architectural styles are often identified through a familiar set of characteristics: particular forms, materials, proportions, and decorative elements. Yet these characteristics do not always remain tied to the traditions from which they originate. A classical column may appear on a self-built house, a modernist ceramic composition may be reproduced across a residential façade, or a chalet may become part of a multistory commercial building. Each retains something recognizable from its precedent",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189051/borrowed-references-local-languages-blended-styles-on-latin-american-facades",
+      "date": "2026-11-28T07:30:00+00:00"
+    },
+    {
+      "id": "6039cc981ccea6b27bc9",
+      "title": "This week the highly anticipated London Museum opened",
+      "summary": "This week on Dezeen, we revealed the transformation of London's 1880s Smithfield General Market into the London Museum, completed by architecture studios Stanton Williams, Asif Khan and Julian Harrap Architects. The post This week the highly anticipated London Museum opened appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week/",
+      "date": "2026-11-28T06:00:00+00:00"
+    },
+    {
+      "id": "f6ba6643e3d926cdc41a",
+      "title": "Nuuk Airport / ZESO Architects",
+      "summary": "Nuuk Airport is both architecturally and functionally a response to the beautiful yet harsh Arctic Climate.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1187745/nuuk-airport-zeso-architects",
+      "date": "2026-11-28T06:00:00+00:00"
+    },
+    {
+      "id": "a3e38792956324d48b2d",
+      "title": "Shenzhen UDC Multifunctional Space / of gaaarden design",
+      "summary": "Traditionally, offices, retail spaces, and places for social activities have had clear boundaries. As lifestyles change, however, we are seeing these boundaries gradually become less distinct. Located in a high-rise office building in Qianhai, Shenzhen, UDC is a multifunctional space that brings together fashion retail, work, social activities, and brand events. Through this project, we explored how to move beyond the fixed boundaries between different activities, allowing them to connect and ov",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189267/shenzhen-udc-multifunctional-space-of-gaaarden-design",
+      "date": "2026-11-28T02:00:00+00:00"
+    },
+    {
+      "id": "36c70a1991d718177d36",
+      "title": "Keira Knightley’s Emerald-Green ‘Atonement’ Gown Heads to Christie’s",
+      "summary": "The \"Atonement\" gown will be auctioned live at Christie's in London on December 9, where it is estimated to fetch between $130,940 an $157,125.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/market/keira-knightley-green-atonement-gown-christies-1234808139/",
+      "date": "2026-11-27T23:42:27+00:00"
+    },
+    {
+      "id": "c82883ce32f203a37dd3",
+      "title": "ディラー・スコフィディオ＋レンフロを特集した長編ドキュメンタリー動画「挑発者である建築家たち」。アメリカの公共放送の制作で2026年11月に公開されたもの",
+      "summary": "ディラー・スコフィディオ＋レンフロ（Diller Scofidio + Renfro）を特集した長編 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260663/",
+      "date": "2026-11-27T23:29:09+00:00"
+    },
+    {
+      "id": "ceea037ff67ad79a94f7",
+      "title": "Programa extension brings SketchUp models and product schedules into one workflow",
+      "summary": "Studio operations software Programa has introduced a SketchUp extension that connects 3D models with its product Schedules, freeing designers from duplicating information and giving them more creative time. According to Programa, the extension is designed to reduce duplicate data entry by connecting a 3D model in SketchUp with a project’s Schedule in Programa. Programa’s Schedules […] The post Programa extension brings SketchUp models and product schedules into one workflow appeared first on Dez",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/programa-extension-sketchup-models-and-product-schedules-one-workflow/",
+      "date": "2026-11-27T21:00:00+00:00"
+    },
+    {
+      "id": "137c3921601112489052",
+      "title": "S House / BOV ESTUDIO / BOV ESTUDIO",
+      "summary": "In Ayllón (Segovia), adjacent to the historic center, the openings of a 1910 facade now look out onto a courtyard. The facade originally belonged to a family home that was divided into two dwellings in the mid-1940s. Decades later, the owner reunited one of those halves with two adjacent plots to build his primary residence. He wanted a house that could be navigated without steps, and where proximity to the street was compatible with family privacy.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189382/s-house-bov-estudio-bov-estudio",
+      "date": "2026-11-27T19:00:00+00:00"
+    },
+    {
+      "id": "42fea09a3eb7aa9824e2",
+      "title": "Hoor Al Qasimi Named Curator of 2028 Venice Biennale, Report Details Limited Damage to Bayeux Tapestry Following Transport to the British Museum, and More: Morning Links for November 27, 2026",
+      "summary": "Here's what we're reading this morning.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/news/breakfast-with-artnews-morning-links-for-november-27-2026-1234808138/",
+      "date": "2026-11-27T18:46:52+00:00"
+    },
+    {
+      "id": "56cf94e01344db02a4ca",
+      "title": "Russia Is Erasing Memories of the Gulag and Reframing Stalin’s History",
+      "summary": "Since 2022, at least 26 memorials dedicated to Gulag victims have disappeared.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/news/russia-erasing-memories-gulag-and-reframing-stalin-history-1234808113/",
+      "date": "2026-11-27T18:35:57+00:00"
+    },
+    {
+      "id": "678bb9f3f46d4770e8ab",
+      "title": "German Museum Transforms Permanent Collection Galleries into Gym to Attract Youth",
+      "summary": "\"Gym. Fit with Art\" unfolds in galleries at Düsseldorf's Kunstpalast museum displaying historic and contemporary art.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/news/german-museum-transforms-collection-galleries-into-gym-1234808112/",
+      "date": "2026-11-27T18:23:54+00:00"
+    },
+    {
+      "id": "a228d8795f3daf776a00",
+      "title": "Estúdio 41 wraps coastal Brazilian house in white brise-soleil",
+      "summary": "Estúdio 41 has completed the Guaratuba House, which features exterior screens and a structural system that \"explores the architectural expression of exposed precast concrete\". The post Estúdio 41 wraps coastal Brazilian house in white brise-soleil appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/guaratuba-house-brazil-estudio-41/",
+      "date": "2026-11-27T18:00:00+00:00"
+    },
+    {
+      "id": "83bbca43dbf62407c71a",
+      "title": "Fig Tree House / Estúdio Lava",
+      "summary": "The construction of a residence at Praia da Figueira in Angra dos Reis faced the challenge of being built on a sloped terrain with dense Atlantic Forest vegetation. The semicircular shape stems from the intention to orient the building towards both the sunset and the open sea horizon across the island of Gipóia.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1035916/fig-tree-house-estudio-lava",
+      "date": "2026-11-27T17:00:00+00:00"
+    },
+    {
+      "id": "14110c4777c2599f71ba",
+      "title": "Final Report Details Minor, But Visible Damage to the Bayeux Tapestry Following Trip to the British Museum",
+      "summary": "Experts reportedly stated that the overall condition of the nearly 1000-year-old tapestry remained “satisfactory,” but noted “two zones of fiber breakage,” among other issues.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/news/report-details-minor-damage-bayeux-tapestry-following-journey-1234808106/",
+      "date": "2026-11-27T16:21:49+00:00"
+    },
+    {
+      "id": "094025a2e957662db273",
+      "title": "Rachel Whiteread Has Designed the 2027 Brit Awards Trophy",
+      "summary": "The artist was the first woman to win the Turner Prize in 1993.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/news/rachel-whiteread-designed-2027-brit-awards-trophy-1234808097/",
+      "date": "2026-11-27T15:33:46+00:00"
+    },
+    {
+      "id": "d48382612fdd05468031",
+      "title": "Texas reveals proposal for US Space Academy in Houston",
+      "summary": "The Texas Space Commission has published a proposal for the newly created United States Space Academy, which would be built in Houston. The post Texas reveals proposal for US Space Academy in Houston appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/us-space-academy-houston-texas/",
+      "date": "2026-11-27T15:00:00+00:00"
+    },
+    {
+      "id": "16879f646522fc7bae18",
+      "title": "Espira Yoga Shala / Arquitectura Mixta",
+      "summary": "Inspired by the delicate wings of Costa Rica's glasswing butterfly, Espira explores the relationship between lightness, balance, and suspended movement through a sculptural bamboo structure. Located within the Peninsula Papagayo Sports Complex in Guanacaste, Costa Rica, the Yoga Shala translates these natural qualities into an open architectural form designed to encourage stillness, awareness, and a deeper connection with the surrounding landscape.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189371/espira-yoga-shala-arquitectura-mixta",
+      "date": "2026-11-27T15:00:00+00:00"
+    },
+    {
+      "id": "8c7a8cb5c84bbdd6e54c",
+      "title": "Intermodal Hub of Lousada / spaceworkers",
+      "summary": "The planned intervention is located in the northern area of Lousada, a growing zone where new residential clusters, cultural spaces, and an expanded road network are being proposed to integrate with existing infrastructure. The intervention site has a strong cultural dynamic, supported by the Music Conservatory and, more recently, the opening of the Romanesque Interpretation Center. This new cultural hub has contributed to the revitalization of the area and to Lousada's northern expansion, reinf",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1035818/intermodal-hub-of-lousada-spaceworkers",
+      "date": "2026-11-27T13:00:00+00:00"
+    },
+    {
+      "id": "cbe9771f22aab32adc4d",
+      "title": "Verrière House / Projectoire",
+      "summary": "The project involves the extension of an old barn that had previously been converted into a family residence. Located in Potton, a township bordered to the south by the Canada–United States border and the state of Vermont, the site is bucolic, surrounded by the mountains of the Eastern Townships.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189089/verriere-house-projectoire",
+      "date": "2026-11-27T12:00:00+00:00"
+    },
+    {
+      "id": "7be3177c65cc61a6be39",
+      "title": "Ambidestro clads coastal home in Brazil with rough local stone",
+      "summary": "Contrasting volumes of smooth plaster and rough local Morelo stone define this coastal home in Brazil, designed by local architecture practice Ambidestro. The post Ambidestro clads coastal home in Brazil with rough local stone appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/casa-los-cobos-ambidestro-brazil/",
+      "date": "2026-11-27T11:30:00+00:00"
+    },
+    {
+      "id": "3f0c863afd012a848045",
+      "title": "Meet Kiki Goti, Kelly Wearstler's pick for the most influential designer of the next 20 years",
+      "summary": "Next up in our 20/20 project marking 20 years of Dezeen is Greek designer Kiki Goti, who was nominated by Kelly Wearstler for her innovative approach to ornament and artisanship. The post Meet Kiki Goti, Kelly Wearstler's pick for the most influential designer of the next 20 years appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/kiki-goti-interview-20x20-kelly-wearstler/",
+      "date": "2026-11-27T11:15:00+00:00"
+    },
+    {
+      "id": "5da2225c7030cebbfab5",
+      "title": "Hawkins\\Brown's temporary housing for homeless families in London is a UK first",
+      "summary": "Architecture studio Hawkins\\Brown has unveiled the Harold Hill Family Welcome Centre in London, the first purpose-built development to provide temporary accommodation for homeless families in the UK. The post Hawkins\\Brown's temporary housing for homeless families in London is a UK first appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/harold-hill-family-welcome-centre-hawkins-brown-temporary-homeless-housing/",
+      "date": "2026-11-27T11:00:00+00:00"
+    },
+    {
+      "id": "5d380b81ba7ccf6679ff",
+      "title": "Villa Dellago / JM Architecture",
+      "summary": "Villa Dellago is a private villa located in the natural landscape of the east shore of Garda Lake, in Italy.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1032631/villa-dellago-jm-architecture",
+      "date": "2026-11-27T11:00:00+00:00"
+    },
+    {
+      "id": "78e0cfc29f68b1ca1e58",
+      "title": "The debate over putting trees on buildings",
+      "summary": "Plus: what's behind the current trend for food-oriented streetwear? And what's wrong with Snøhetta's amazing new Shanghai Grand Opera House? The post The debate over putting trees on buildings appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/trees-on-buildings-chipotle-hoodie-shanghai-opera-house-dezeen-weekly/",
+      "date": "2026-11-27T10:00:00+00:00"
+    },
+    {
+      "id": "7c453dd035f4ff844fde",
+      "title": "Argentine Media Library / CONTINUO ARCHITECTURE",
+      "summary": "Located in the Argentine neighbourhood of Beauvais, France, the new Argentine Media Library is part of a major urban regeneration programme. Designed by CONTINUO ARCHITECTURE, the project aims to create a new cultural landmark, strengthening the relationship between architecture, public space and community life.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189058/argentine-media-library-continuo-architecture",
+      "date": "2026-11-27T10:00:00+00:00"
+    },
+    {
+      "id": "cd528d0b226c71146530",
+      "title": "Carroll Dunham Calls His Filthy Formalism “Abstraction with a Hard-On”",
+      "summary": "Ahead of his Miami retrospective, the artist and his allies help a skeptic understand his work.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-in-america/features/carroll-dunham-ica-miami-laurie-simmons-1234807999/",
+      "date": "2026-11-27T10:00:00+00:00"
+    },
+    {
+      "id": "b1e380de364c305e9f65",
+      "title": "Batima Zaurbekova’s Textiles Meld Traditional Kazakh Techniques with Modernist Influences, Defying Easy Categorization",
+      "summary": "The 80-year-old artist is the subject of a major retrospective at the Abylkhan Kasteyev National Museum of Arts.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "海外",
+      "url": "https://www.artnews.com/art-news/artists/batima-zaurbekova-retrospective-almaty-kazakhstan-1234807853/",
+      "date": "2026-11-27T10:00:00+00:00"
+    },
+    {
+      "id": "47e28946a9653ed70a7b",
+      "title": "Rachel Whiteread punctures 2027 Brit Award trophy",
+      "summary": "Artist Rachel Whiteread has revealed her design for next year's Brit Awards trophy, a silver statuette covered in holes to \"expose the interior of the statue\". The post Rachel Whiteread punctures 2027 Brit Award trophy appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/rachel-whiteread-2027-brit-award-trophy/",
+      "date": "2026-11-27T08:00:00+00:00"
+    },
+    {
+      "id": "38f7a17f9e694a4fa6cb",
+      "title": "Engineered Waterways: What Architecture Can Learn from Urban Canals",
+      "summary": "Unlike open coastlines or the edges of natural bodies of water, urban canals are narrow, linear, engineered landscapes that cut decisively through the urban fabric. Where rivers follow the contours of a landscape and shape the landform, canals impose their geometry and logic, redefining the relationship between architecture and water. Their edges are clearly defined, often shaped by retaining walls, embankments, and the infrastructure that supports movement along and across the water. Bridges, p",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189031/engineered-waterways-what-architecture-can-learn-from-urban-canals",
+      "date": "2026-11-27T07:30:00+00:00"
+    },
+    {
+      "id": "3f7956863255bd002067",
+      "title": "Housing on the Marshes / OFIS Architects",
+      "summary": "Housing on the Marshes is located along Ljubljana's Path of Remembrance, where the urban fabric meets the landscape of the Ljubljana Marshes. The neighbourhood comprises 170 apartments and two commercial spaces. Its design connects collective housing with planted terraces, shared outdoor areas and a landscape shaped by water, soft ground and a long history of settlement.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189136/housing-on-the-marshes-ofis-architects",
+      "date": "2026-11-27T07:00:00+00:00"
+    },
+    {
+      "id": "684acafa1bf62acdfee0",
+      "title": "What Lies Behind the Walls of Contemporary Bathrooms",
+      "summary": "In 1966, architect and researcher Alexander Kira published \"The Bathroom: Criteria for Design\", a study that challenged conventional approaches to bathroom planning. Drawing on research into human anatomy, physiology, ergonomics, and personal hygiene practices, Kira questioned whether standardized bathroom fixtures adequately responded to the needs of their users. His work proposed reconsidering these environments through the relationship between the human body and its surroundings, rather than ",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1187721/what-lies-behind-the-walls-of-contemporary-bathrooms",
+      "date": "2026-11-27T06:45:00+00:00"
+    },
+    {
+      "id": "7872e19f2478d9bf31a5",
+      "title": "Latin America in Focus: This Month in Architecture, Civic Life, and Heritage Conservation",
+      "summary": "This edition of Latin America in Focus explores the ways architecture shapes collective life across different scales and contexts, from public infrastructure and educational environments to the urban histories that continue to inform cities today. The featured projects in Ecuador and Mexico consider how cultural facilities and landscape interventions can support shared activities while responding to their surroundings, while the history of Santo Domingo traces the early development of colonial u",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189321/latin-america-in-focus-this-month-in-architecture-civic-life-and-heritage-conservation",
+      "date": "2026-11-27T06:30:00+00:00"
+    },
+    {
+      "id": "950044e714e3db25e1d7",
+      "title": "\"We wanted to avoid the idea of tropical modernism\" says curator of Geoffrey Bawa exhibition at Vitra Design Museum",
+      "summary": "As the Vitra Design Museum hosts Geoffrey Bawa: Architecture for the Senses, the first major retrospective of the Sri Lankan architect in over 20 years, co-curator Johan Deurell explains why the 'tropical modernist' label has confused Bawa's legacy. The post \"We wanted to avoid the idea of tropical modernism\" says curator of Geoffrey Bawa exhibition at Vitra Design Museum appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/geoffrey-bawa-exhibition-vitra-design-museum/",
+      "date": "2026-11-27T06:00:00+00:00"
+    },
+    {
+      "id": "c043f4381b379959d871",
+      "title": "The Ribbon / Orms",
+      "summary": "The Ribbon is a new mixed-use development designed by Orms for M&G Real Estate and CBRE Development Management, occupying a prominent corner site at the junction of Oxford Street and Wells Street in central London. The 100,000 sq ft building provides office accommodation above retail space and a basement venue, completing a key gateway site between Oxford Street and Fitzrovia.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189047/the-ribbon-orms",
+      "date": "2026-11-27T06:00:00+00:00"
+    },
+    {
+      "id": "83c30ec20a70ec34fbcf",
+      "title": "ZHA’s Recently Completed Théâtre Royal de Rabat in Morocco Photographed by Hufton+Crow",
+      "summary": "The Théâtre Royal de Rabat performing arts complex is located on the left bank of the Bou Regreg River in Rabat, Morocco. Conceived by Zaha Hadid Architects (ZHA) in 2010, it was partially inaugurated in October 2024 and opened to the public on April 22, 2026. The project is part of a cultural development initiative led by King Mohammed VI and stands near the Mausoleum of Mohammed V and the Hassan Tower, a historic minaret. The Royal Theatre of Rabat Foundation oversees the institution's managem",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189309/zhas-recently-completed-theatre-royal-de-rabat-in-morocco-photographed-by-hufton-plus-crow",
+      "date": "2026-11-27T05:30:00+00:00"
+    },
+    {
+      "id": "73785feaccba2e9aa30d",
+      "title": "Caring for Life Across Scales: The XIV Ibero-American Biennial in Brasília",
+      "summary": "Caring for life: this was the motto of the XIV edition of the Ibero-American Architecture Biennial (BIAU) held in Brasília from November 3 to 6, 2026. The choice of care as a theme is significant, as is its presentation as an infinitive verb—lacking tense or mood—serving as an urgent call to action. Structured around the thematic axes of water, vegetation, housing, communities, and new territories, the discussions made it clear that these elements are not mere resources or means for caring for l",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189285/caring-for-life-across-scales-the-xiv-ibero-american-biennial-in-brasilia",
+      "date": "2026-11-27T04:00:00+00:00"
+    },
+    {
+      "id": "e5947144fdee3ae15c3b",
+      "title": "SHISHI Dates Cafe / Naqsh architectural & engineering consultancy",
+      "summary": "Located within the industrial fabric of Al Quoz, Dubai, SHI SHI brings together the worlds of production, retail, hospitality, and work within a single architectural environment. Designed by NAQSH Architecture, the project explores how the utilitarian character of a factory can coexist with the warmth and intimacy of a café and boutique. Rather than concealing the rawness associated with its industrial setting, the design embraces it as the foundation of its architectural identity.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189235/shishi-dates-cafe-naqsh-architectural-and-engineering-consultancy",
+      "date": "2026-11-27T03:00:00+00:00"
+    },
+    {
+      "id": "889c980bfe3da63d109e",
+      "title": "Title Roll Building / Cho and Partners",
+      "summary": "The back streets of Sinsa-dong – Sinsa-dong has a strongly commercial character. It was once a quiet area of houses and low-rise multi-unit buildings rather than apartment complexes, with small cafes and shops, but commercial development has gradually taken over. The project sits on a back street between Sinsa and Apgujeong stations, connected to Dosan-daero and very close to the main road.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189224/title-roll-building-cho-and-partners",
+      "date": "2026-11-27T02:00:00+00:00"
+    },
+    {
+      "id": "52703db5c1aa0d292cfe",
+      "title": "Victorian hospital conversion in Edinburgh named Scotland’s best new building",
+      "summary": "An old Victorian infirmary transformed into an educational space by UK studio Bennetts Associates has won the Andrew Doolan Best Building in Scotland for 2026. The post Victorian hospital conversion in Edinburgh named Scotland’s best new building appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/27/rias-doolan-award-edinburgh-futures/",
+      "date": "2026-11-27T00:01:00+00:00"
+    },
+    {
+      "id": "1daa2cad1828f284b866",
+      "title": "Peacock Forest Retreat / line+ studio",
+      "summary": "Nestled in a forested valley in northeastern China, Peacock Forest Retreat is a hospitality project that integrates mountain resort experiences with Buddhist rituals and meditation. Designed by line+ studio and completed in March 2023, the project brings together guest accommodation, dining, social spaces, spa and fitness facilities, and contemplative spaces within a continuous architectural and landscape sequence.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.archdaily.com/1189277/peacock-forest-retreat-line-plus-studio",
+      "date": "2026-11-27T00:00:00+00:00"
+    },
+    {
+      "id": "67b0eb00a54e55f95e9d",
+      "title": "ZHAによる、リトアニアの「ビジネス・スタジアム・セントラル」。オフィスに加えて公共プールなども内包する施設。地域の歴史的建築の幾何学的形態を再解釈し、二棟の低層タワーを組み込むデザインを考案。テラスの緩やかな曲線は都市中心部の歴史的な塔へと向かう",
+      "summary": "ZHAによる、リトアニアの「ビジネス・スタジアム・セントラル」です。 オフィスに加えて公共プールなど […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260475/",
+      "date": "2026-11-26T21:51:13+00:00"
+    },
+    {
+      "id": "394f2ee0dcd1b60fc86c",
+      "title": "Five lighting designs listed by Marset on Dezeen Showroom",
+      "summary": "Spanish lighting brand Marset has showcased five of its products on Dezeen Showroom, including a mid-century reissue and a ceiling light that appears like a block of ice. Marset's selection includes the Gambosa table lamp, created by designer Mathias Hahn to reinterpret the classic shade, stem and base as one smooth, glossy sculpture in steel […] The post Five lighting designs listed by Marset on Dezeen Showroom appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/lighting-designs-marset-dezeen-showroom/",
+      "date": "2026-11-26T19:00:00+00:00"
+    },
+    {
+      "id": "d92478dcbc5721b6337c",
+      "title": "Royal Society for Arts appoints five Royal Designers for Industry",
+      "summary": "The UK's Royal Society for Arts has announced the five Royal Designers for Industry thand named an Honorary Royal Designer. The post Royal Society for Arts appoints five Royal Designers for Industry appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/royal-society-for-arts-royal-designers-industry/",
+      "date": "2026-11-26T18:30:00+00:00"
+    },
+    {
+      "id": "45504cad81471ef6d880",
+      "title": "Base Design gives Visa a brand refresh \"for the next generation\"",
+      "summary": "As part of a visual identity update for Visa, design agency Base Design created a more \"compact\" version of its logo and worked with Displaay Type Foundry on a new typeface. The post Base Design gives Visa a brand refresh \"for the next generation\" appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/visa-logo-redesign-base-design/",
+      "date": "2026-11-26T18:00:00+00:00"
+    },
+    {
+      "id": "9aa698daefa1560c9e3e",
+      "title": "\"Europe's largest museum development\" opens in 1930s Citroën garage in Brussels",
+      "summary": "Brussels' former Citroën Garage has been transformed into Kanal, a 40,000-square-metre museum for modern art and architecture. The post \"Europe's largest museum development\" opens in 1930s Citroën garage in Brussels appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/kanal-museum-brussels-renovation-atelier-kanal/",
+      "date": "2026-11-26T11:45:00+00:00"
+    },
+    {
+      "id": "6419d0ca00b9193485a1",
+      "title": "Meet BC Architects & Studies & Materials, Marina Tabassum's pick for the most influential architect of the next 20 years",
+      "summary": "In this interview, BC Architects & Studies & Materials discuss how their ideas have gone from “young idealism” to being taken seriously. The post Meet BC Architects & Studies & Materials, Marina Tabassum's pick for the most influential architect of the next 20 years appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/bc-architects-interview-20x20-marina-tabassum-2/",
+      "date": "2026-11-26T11:22:28+00:00"
+    },
+    {
+      "id": "943dbac32b3457ff35c6",
+      "title": "RSHP centres cantilevered office building Sąvaržėlė around glass atrium",
+      "summary": "UK studio RHSP has revealed its first project in the Baltic region, a mixed-use building in Lithuania designed to \"create a landmark that is unmistakably forward-looking\". The post RSHP centres cantilevered office building Sąvaržėlė around glass atrium appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/rshp-savarzele-cantilevered-office/",
+      "date": "2026-11-26T10:45:00+00:00"
+    },
+    {
+      "id": "ed6e0eb01d73a4ed279f",
+      "title": "Carlo Ratti and AI assistant to curate Seoul Biennale of Architecture and Urbanism 2027",
+      "summary": "Italian architect Carlo Ratti has been named the curator of next year's Seoul Biennale of Architecture and Urbanism, for which he plans to take \"an unconventional, AI-based\" approach. The post Carlo Ratti and AI assistant to curate Seoul Biennale of Architecture and Urbanism 2027 appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/carlo-ratti-seoul-biennale/",
+      "date": "2026-11-26T10:30:00+00:00"
+    },
+    {
+      "id": "6ef30ab43ca45070dd77",
+      "title": "\"How did young designers become so convinced of their own powerlessness?\"",
+      "summary": "In the face of planetary collapse, design education and practice need to change to show young designers that it's possible for them to make a difference, writes Céline Semaan. The post \"How did young designers become so convinced of their own powerlessness?\" appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/design-power-change-celine-semaan-opinion/",
+      "date": "2026-11-26T10:00:00+00:00"
+    },
+    {
+      "id": "89e993a724f20bb74571",
+      "title": "Lucy McRae creates replicant birth bags for Blade Runner 2099 show where \"violence and femininity coexist\"",
+      "summary": "Lucy McRae has created tactile, custom-made designs for sci-fi mini-series Blade Runner 2099 that veer away from the traditionally cold and metallic aesthetic of the films. The post Lucy McRae creates replicant birth bags for Blade Runner 2099 show where \"violence and femininity coexist\" appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/lucy-mcrae-replicant-birth-bags-blade-runner-2099/",
+      "date": "2026-11-26T09:30:00+00:00"
+    },
+    {
+      "id": "2b70127241433e36a6b5",
+      "title": "Jabez Bartlett channels “brutalist-folk” spirit for debut furniture collection",
+      "summary": "The London maker of Milan design week's much-discussed inflatable coffee table has unveiled his debut furniture collection, which includes veiny wax chairs and a rug adorned with cattle tags. Jabez Bartlett is a British production-turned-furniture designer who caused a stir during April's Milan design week, where he showed a pillowy PVC coffee table topped with […] The post Jabez Bartlett channels “brutalist-folk” spirit for debut furniture collection appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/26/jabez-bartlett-channels-brutalist-folk-spirit-for-debut-furniture-collection/",
+      "date": "2026-11-26T06:00:00+00:00"
+    },
+    {
+      "id": "b6e7041d03f49af29ec5",
+      "title": "藤本壮介がA街区のデザインアーキテクトを務める、渋谷駅東口エリアの再開発プロジェクトの計画案が公開。2029年の着工、2035年の竣工を予定",
+      "summary": "藤本壮介がA街区のデザインアーキテクトを務める、渋谷駅東口エリアの再開発プロジェクト「渋谷二丁目西地 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260468/",
+      "date": "2026-11-26T05:46:52+00:00"
+    },
+    {
+      "id": "8fb2bc8a14c6056e1498",
+      "title": "関本竜太 / リオタデザインによる、埼玉・坂戸市の「回廊の家」。区画整理の進む地域での計画。変化の途上にある風景に対し、“秩序ある明快な稜線”であり“視線と風景を通す大屋根”を持つ建築を考案。内部では生活動線を意図的に屈曲させて“複層的なシークエンス”も創り出す",
+      "summary": "関本竜太 / リオタデザインが設計した、埼玉・坂戸市の「回廊の家」です。 区画整理の進む地域での計画 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260319/",
+      "date": "2026-11-25T21:52:55+00:00"
+    },
+    {
+      "id": "20c64b1e0f08f3c4b8b8",
+      "title": "Adobe's Creative Agent transforms Creative Cloud tools and Firefly workflows",
+      "summary": "Adobe has rolled out its Creative Agent across the Creative Cloud, providing users with agentic workflows across its platforms to give creatives \"more time for their craft\". Unveiled at the Adobe MAX conference in Miami Beach on 10 November, the update spans the brand’s flagship Creative Cloud tools. Photoshop now features generative restyle and relight, […] The post Adobe's Creative Agent transforms Creative Cloud tools and Firefly workflows appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/adobes-creative-agent-now-in-creative-cloud-tools-and-firefly/",
+      "date": "2026-11-25T21:00:00+00:00"
+    },
+    {
+      "id": "eaaafdc878b671ff92dc",
+      "title": "Desai Chia designs Bethesda Residence to balance \"openness and discretion\"",
+      "summary": "A large light well brings daylight deep into a private home that was designed by Desai Chia Architecture for a tight site in a dense Maryland neighbourhood. The post Desai Chia designs Bethesda Residence to balance \"openness and discretion\" appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/bethesda-residence-desai-chia-maryland/",
+      "date": "2026-11-25T18:00:00+00:00"
+    },
+    {
+      "id": "ff707983618e412e5b08",
+      "title": "Wine bar informs rich colour palette for Yorkshire home renovation by Tuckey Design Studio",
+      "summary": "London architecture practice Tuckey Design Studio has renovated and extended Bay House in rural Yorkshire, using a rich, moody palette intended to evoke the feeling of a wine bar. The post Wine bar informs rich colour palette for Yorkshire home renovation by Tuckey Design Studio appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/bay-house-tuckey-design-studio/",
+      "date": "2026-11-25T11:30:00+00:00"
+    },
+    {
+      "id": "cd8ea6fb96ebbe7406b5",
+      "title": "Meet Laerke Ryom, Patricia Urquiola's pick for the most influential designer of the next 20 years",
+      "summary": "Patricia Urquiola has chosen fellow multidisciplinary Laerke Ryom as her pick for Dezeen’s 20x20 project in partnership with Kohler. Here, Ryom discusses her innovative work and how it's still rooted in Danish design traditions. The post Meet Laerke Ryom, Patricia Urquiola's pick for the most influential designer of the next 20 years appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/laerke-ryom-interview-patricia-urquiola-20x20/",
+      "date": "2026-11-25T11:00:00+00:00"
+    },
+    {
+      "id": "bdddf20a1af595d3eb4a",
+      "title": "Five key projects by Dezeen Awards emerging designer of the year Simon Skinner",
+      "summary": "This year Simon Skinner was named emerging designer of the year at the Dezeen Awards. Here, he selects five projects that demonstrate the ethos of his work. The post Five key projects by Dezeen Awards emerging designer of the year Simon Skinner appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/simon-skinner-key-projects-designer-year-2026/",
+      "date": "2026-11-25T10:15:00+00:00"
+    },
+    {
+      "id": "bb3bce46348ff5b9a3fa",
+      "title": "Are trees on buildings more than a greenwashing gimmick?",
+      "summary": "As buildings bearing trees continue to sprout up all over the world, Nat Barker explores whether criticisms of the trend are justified. The post Are trees on buildings more than a greenwashing gimmick? appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/trees-on-buildings-greenwashing/",
+      "date": "2026-11-25T10:00:00+00:00"
+    },
+    {
+      "id": "241ddc5847f81abe5279",
+      "title": "Staff at Edinburgh College of Art criticise \"financially-driven\" closure of design courses",
+      "summary": "Over one hundred staff at Edinburgh College of Art have signed an open letter addressed to the university, calling on the institution to reverse its decision to cut three craft-focussed design courses from its programme. The post Staff at Edinburgh College of Art criticise \"financially-driven\" closure of design courses appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/staff-edinburgh-college-of-art-financially-driven-closure-design-courses-news/",
+      "date": "2026-11-25T09:30:00+00:00"
+    },
+    {
+      "id": "e1fbe0ff15d28ada25ec",
+      "title": "坂茂が、東京・神田の「御茶の水美術学院」の新校舎を手掛けることに。テーマは“環境の緑の丘”。同校は藝大美大受験の予備校として知られる",
+      "summary": "坂茂が、東京・神田の「御茶の水美術学院」の新校舎を手掛けることが発表されました。テーマは“環境の緑の […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260458/",
+      "date": "2026-11-25T06:22:27+00:00"
+    },
+    {
+      "id": "d0b0361ac3ce2a77213d",
+      "title": "Assemble covers miniature agricultural buildings in intense blue pigment for Building Blue exhibition in Tokyo",
+      "summary": "Architecture collective Assemble has created small, climbable cedar buildings that \"play with scale\" to showcase a new pigment made from industrial waste at Tokyo's SKAC gallery. The post Assemble covers miniature agricultural buildings in intense blue pigment for Building Blue exhibition in Tokyo appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/assemble-building-blue-skac/",
+      "date": "2026-11-25T06:00:00+00:00"
+    },
+    {
+      "id": "e16e8f3ab04b9b575b2d",
+      "title": "Thermory Design Awards 2026 recognises striking examples of architecture and design using thermowood",
+      "summary": "A contemporary take on Ukrainian vernacular buildings and a preschool in Estonia are among the winners of the Thermory Design Awards 2026, which celebrate the versatility of thermally modified wood. Of 78 submissions from 23 countries, four winning projects have been selected in the competition’s fifth annual edition, covering the categories of interior, tiny and […] The post Thermory Design Awards 2026 recognises striking examples of architecture and design using thermowood appeared first on De",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/25/thermory-design-awards-2026-thermowood/",
+      "date": "2026-11-25T05:00:00+00:00"
+    },
+    {
+      "id": "cb802c2726b8a306436f",
+      "title": "【ap job更新】 20代中心でCGやAIを活用の他、勉強会でスキルアップしつつ無駄な残業ゼロも目指す「みらくる設計室」が、設計スタッフ（2027年新卒・既卒）を募集中",
+      "summary": "20代中心でCGやAIを活用の他、勉強会でスキルアップしつつ無駄な残業ゼロも目指す「みらくる設計室」 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260453/",
+      "date": "2026-11-25T04:15:08+00:00"
+    },
+    {
+      "id": "ea4919ad4462213ec022",
+      "title": "吉田豊建築設計事務所による、岡山市の「南方の家」。水路に面した“ポケットパークの様な”敷地。“まちの空隙”への住空間の接続を求め、量塊を空地で取り囲んだ“外部を住まいに引き込む”建築を考案。中間階を設ける断面で最小限の間仕切で諸室の分節と連続も実現",
+      "summary": "吉田豊建築設計事務所が設計した、岡山市の「南方の家」です。 水路に面した“ポケットパークの様な”敷地 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/258089/",
+      "date": "2026-11-24T21:57:18+00:00"
+    },
+    {
+      "id": "4372a1a6272d2522ce11",
+      "title": "Studio Gang completes women's leadership campus in Wisconsin",
+      "summary": "Studio Gang has completed a women's conference centre overlooking Geneva Lake in Wisconsin, with three irregularly shaped buildings informed by the site's oak forest. The post Studio Gang completes women's leadership campus in Wisconsin appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/studio-gang-wisconsin-womens-leadership-center/",
+      "date": "2026-11-24T18:00:00+00:00"
+    },
+    {
+      "id": "288bd95de21159ce7675",
+      "title": "Dezeen reports from New York's new November design week",
+      "summary": "A collection of showcases, old and new, took place in New York this November, effectively becoming the city's second design week. The post Dezeen reports from New York's new November design week appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/new-york-design-events-november-2026/",
+      "date": "2026-11-24T16:57:28+00:00"
+    },
+    {
+      "id": "2be7db6ca0b2fd051a07",
+      "title": "\"Intensely physical patterns\" cloak Gerhard Richter's self-designed gallery in Doha",
+      "summary": "Kaleidoscopic patterns adorn the exterior of this blocky pavilion in Doha, Qatar, designed by artist Gerhard Richter with US studio Selldorf Architects as an art gallery. The post \"Intensely physical patterns\" cloak Gerhard Richter's self-designed gallery in Doha appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/gerhard-richters-doha-pavilion-selldorf-architects/",
+      "date": "2026-11-24T11:30:00+00:00"
+    },
+    {
+      "id": "45be5725914095000b10",
+      "title": "Meet Courage Dzidula Kpodo, Lesley Lokko's pick for the most influential architect of the next 20 years",
+      "summary": "Lesley Lokko has nominated Courage Dzidula Kpodo as a key name to watch over the next two decades for Dezeen’s 20×20 project. The post Meet Courage Dzidula Kpodo, Lesley Lokko's pick for the most influential architect of the next 20 years appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/courage-dzidula-kpodo-interview-lesley-lokko-20x20/",
+      "date": "2026-11-24T11:00:00+00:00"
+    },
+    {
+      "id": "870a83d0cd8432b3cf7e",
+      "title": "Biscuit-tin lids, horse brasses and scrap metal form sculptural V&A Christmas tree by Burberry",
+      "summary": "Fashion brand Burberry's chief creative officer Daniel Lee worked with artist Ann Carrington to create a Christmas tree sculpture for the Victoria & Albert Museum, made from \"memories, traditions and little treasures.\" The post Biscuit-tin lids, horse brasses and scrap metal form sculptural V&A Christmas tree by Burberry appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/va-christmas-tree-burberry/",
+      "date": "2026-11-24T10:45:00+00:00"
+    },
+    {
+      "id": "3ee5340e2514495d3a70",
+      "title": "Five key projects by Dezeen Awards emerging architect of the year Kuma&Elsa",
+      "summary": "Kuma&Elsa was named emerging architect of the year at the Dezeen Awards. Here they select five key projects. The post Five key projects by Dezeen Awards emerging architect of the year Kuma&Elsa appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/kumaelsa-key-projects-dezeen-awards-emerging-architect/",
+      "date": "2026-11-24T10:15:00+00:00"
+    },
+    {
+      "id": "2f866bd49500c53c48fe",
+      "title": "London Museum brings \"back a bit of London's heritage\" with Smithfield Market opening",
+      "summary": "Architecture studios Stanton Williams, Asif Khan and Julian Harrap Architects have completed their long-awaited transformation of a Victorian market hall for the London Museum. The post London Museum brings \"back a bit of London's heritage\" with Smithfield Market opening appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/london-museum-stanton-williams-asif-khan-julian-harrap-architects/",
+      "date": "2026-11-24T09:54:18+00:00"
+    },
+    {
+      "id": "3ce5362d92ad506691d3",
+      "title": "Raúl Sánchez Architects transforms laundry into light-filled Barcelona home",
+      "summary": "Spanish studio Raúl Sánchez Architects turned a former washhouse into Casa de las Lavanderas, with a lightwell that is a \"modern translation of the old wells\" used by local laundry workers. The post Raúl Sánchez Architects transforms laundry into light-filled Barcelona home appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/raul-sanchez-architects-casa-de-las-lavanderas/",
+      "date": "2026-11-24T09:00:00+00:00"
+    },
+    {
+      "id": "995836dcf7deefef448f",
+      "title": "Architects and designers celebrate at Dezeen Awards 2026 party in London",
+      "summary": "The world's leading architects and designers from over 40 countries joined to celebrate Dezeen Awards 2026, in partnership with Trimble, announcing this year's winners at a party in London. The post Architects and designers celebrate at Dezeen Awards 2026 party in London appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/dezeen-awards-2026-party-london/",
+      "date": "2026-11-24T08:00:00+00:00"
+    },
+    {
+      "id": "3b2447b31e964d10ab47",
+      "title": "Mason & Fifth's Belsize Park guesthouse was designed to be “domestic and low-impact”",
+      "summary": "Design studio Holloway Li has collaborated with architecture practice New-works to conceive the interiors of this London guesthouse, incorporating circular features meant to stand the test of time. The post Mason & Fifth's Belsize Park guesthouse was designed to be “domestic and low-impact” appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/24/mason-and-fifth-belsize-park/",
+      "date": "2026-11-24T06:00:00+00:00"
+    },
+    {
+      "id": "0c858854c30b7816effe",
+      "title": "【ap job更新】 デジファブにも力を入れ、BIMと3Dシュミレーションで木素材の空間も追及する「アーキコンプレックス」が、設計アシスタント（未経験者も歓迎）を募集中",
+      "summary": "デジファブにも力を入れ、BIMと3Dシュミレーションで木素材の空間も追及する「アーキコンプレックス」 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260383/",
+      "date": "2026-11-24T04:54:14+00:00"
+    },
+    {
+      "id": "adfcb628866108e64f02",
+      "title": "ナノメートルアーキテクチャーによる、西日本の「地上の家」。畑だった高低差5mの斜面地に計画。擁壁の費用や庭の在り方などに向き合い、地形を活かしピロティと緑化の場として生活空間を持ち上げる構成を考案。建築面積に入らない出窓を用いて“伸びやかな内部”も獲得",
+      "summary": "野中あつみ＋三谷裕樹 / ナノメートルアーキテクチャーが設計した、西日本の「地上の家」です。 畑だっ […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260175/",
+      "date": "2026-11-23T22:01:04+00:00"
+    },
+    {
+      "id": "1f2ff60a370520e64686",
+      "title": "Estudio A-G uses colour to update 1960s book-lined house in Mexico City",
+      "summary": "Mexican interior designer Andrés Gutiérrez completed the renovation of a 1960s house, centered around a sculptural timber structure and bold colour choices, in Mexico City. The post Estudio A-G uses colour to update 1960s book-lined house in Mexico City appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/23/estudio-a-g-casa-magnolia-mexico-city/",
+      "date": "2026-11-23T19:37:27+00:00"
+    },
+    {
+      "id": "9ffbd56eaf19900c01f7",
+      "title": "HTA Design unveils \"UK's largest council housing development\"",
+      "summary": "A collection of brick-clad buildings containing over 450 homes forms Kidbrooke Park Road in London, which architecture studio HTA Design claims is the largest council housing development in the UK. The post HTA Design unveils \"UK's largest council housing development\" appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/23/kidbrooke-park-road-hta-design/",
+      "date": "2026-11-23T11:30:00+00:00"
+    },
+    {
+      "id": "82b8725a9b1fde99233d",
+      "title": "Meet AMAA, Neri&Hu’s pick for the most influential architect of the next 20 years",
+      "summary": "An innovative approach to reuse defines the output of Italian architecture office AMAA, which Neri&Hu for Dezeen's 20×20 project. The post Meet AMAA, Neri&Hu’s pick for the most influential architect of the next 20 years appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/23/amaa-interview-dezeen-20x20-nerihu/",
+      "date": "2026-11-23T11:15:00+00:00"
+    },
+    {
+      "id": "6e339e6afd49550e2f34",
+      "title": "IKEA's Color of the Year \"unexpectedly fits in\"",
+      "summary": "Swedish retailer IKEA has unveiled its prediction for 2027's Color of the Year – a reddish purple shade called Wild Fig. The post IKEA's Color of the Year \"unexpectedly fits in\" appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/23/ikeas-color-of-the-year-2027-wild-fig/",
+      "date": "2026-11-23T10:45:00+00:00"
+    },
+    {
+      "id": "cad597e19fc94131f956",
+      "title": "RIBA president rejoins ARB register to restore architect title",
+      "summary": "The president of the Royal Institute of British Architects, Chris Williamson, has decided to renew his membership with the Architects Registration Board, nearly a year after terminating it. The post RIBA president rejoins ARB register to restore architect title appeared first on Dezeen.",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "海外",
+      "url": "https://www.dezeen.com/2026/11/23/riba-president-rejoins-arb/",
+      "date": "2026-11-23T10:00:00+00:00"
+    },
+    {
+      "id": "1d05565bb75372b7cbc4",
+      "title": "ジェフリー・バワの回顧展「感覚のための建築」。ヴィトラ・デザイン・ミュージアムで開催。バワを“トロピカル・モダニズムの先駆者”を超えて、社会的責任を果たす“持続可能な建築実践の革新者”として提示。会場構成はリナ・ゴットメが手掛ける",
+      "summary": "ジェフリー・バワの回顧展「感覚のための建築」です。 ヴィトラ・デザイン・ミュージアムで開催されていま […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260207/",
+      "date": "2026-11-22T22:26:44+00:00"
+    },
+    {
+      "id": "05e9afedca3a224274f8",
+      "title": "最も注目を集めたトピックス［期間：2026/11/16-11/22］",
+      "summary": "アーキテクチャーフォトで、先週（期間：2026/11/16-11/22）注目を集めたトピックスをまと […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260379/",
+      "date": "2026-11-22T22:11:06+00:00"
+    },
+    {
+      "id": "e8215ad0f7dafa6721c0",
+      "title": "シグアード・レヴェレンツの建築をテーマとした、スウェーデンの建築家ヨハン・セルシングの講演の動画。レヴェレンツの建築の再建などに携わった経験も持つ人物。2026年11月に公開されたもの",
+      "summary": "シグアード・レヴェレンツの建築をテーマとした、スウェーデンの建築家ヨハン・セルシング（Johan C […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260372/",
+      "date": "2026-11-21T23:27:57+00:00"
+    },
+    {
+      "id": "f522b15b5fae0a8ff512",
+      "title": "永山祐子と宮崎晃吉が登壇したセミナー「建築を、使い継ぐ。― 素材の“次”をデザインする」の動画。2026年11月に行われたもの",
+      "summary": "永山祐子と宮崎晃吉が登壇したセミナー「建築を、使い継ぐ。― 素材の“次”をデザインする」の動画です。 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260369/",
+      "date": "2026-11-20T22:32:35+00:00"
+    },
+    {
+      "id": "8de1e567d7e1ec6c35cd",
+      "title": "【ap job更新】 人間の内面と呼応する建築空間”をテーマに、建築設計に取り組む「プライム一級建築士事務所」が、設計スタッフ（既卒・経験者）を募集中",
+      "summary": "人間の内面と呼応する建築空間”をテーマに、建築設計に取り組む「プライム一級建築士事務所」の、設計スタ […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260360/",
+      "date": "2026-11-20T08:00:47+00:00"
+    },
+    {
+      "id": "ba8c6bcb3db532c7189a",
+      "title": "坂本拓也 / ATELIER WRITEによる、東京の「BIRKENSTOCK 渋谷コンセプトストア」。人間工学に基づく開発で“自然な歩行を支える”ブランドの店。“合理的なものづくりの姿勢”に倣い、製品のフットベッドの特徴を空間要素に展開する計画を志向。パターンや素材を引用した什器を考案して場を構成",
+      "summary": "坂本拓也 / ATELIER WRITEが設計した、東京の「BIRKENSTOCK 渋谷コンセプトス […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/259318/",
+      "date": "2026-11-19T21:44:36+00:00"
+    },
+    {
+      "id": "0e0b4b7f138e07fec3db",
+      "title": "【ap job更新】 札幌を拠点に全国で活動、企画運営・建築設計・内装設計がチームで街づくりを行う「街制作室 株式会社」が、建築設計とインテリアデザインのスタッフ（経験者・既卒・2027年新卒）を募集中",
+      "summary": "札幌を拠点に全国で活動、企画運営・建築設計・内装デザインのチームが肩を並べる「街制作室 株式会社」の […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260300/",
+      "date": "2026-11-19T08:29:58+00:00"
+    },
+    {
+      "id": "47ea69504da95d1f08f8",
+      "title": "【ap job更新】 藤原徹平が主宰する「フジワラテッペイアーキテクツラボ」が、建築設計・ランドスケープ設計、基本構想のスタッフ（2027年新卒・既卒・経験者）を募集中",
+      "summary": "藤原徹平が主宰する「フジワラテッペイアーキテクツラボ」の、建築設計・ランドスケープ設計、基本構想のス […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260249/",
+      "date": "2026-11-19T06:20:55+00:00"
+    },
+    {
+      "id": "1061c352eea3d66e8ae0",
+      "title": "ゲーリー・パートナーズと隈研吾建築都市設計事務所が外装デザイン等を手掛ける、東京の「（仮称）西新宿八丁目計画」のパースが公開。音楽ホールを核として共同住宅や店舗なども内包。基本設計統括を久米設計が務める",
+      "summary": "故フランク・ゲーリーが創設したゲーリー・パートナーズと隈研吾建築都市設計事務所が外装デザイン等を手掛 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260241/",
+      "date": "2026-11-19T05:58:42+00:00"
+    },
+    {
+      "id": "e0eb74d4fed5630626d9",
+      "title": "【ap job更新】 長崎を拠点に地域に根を生やし、公共施設から住宅まで手掛ける「株式会社 三省設計事務所」が、設計スタッフ（経験者・既卒）と BIMオペレーターを募集中",
+      "summary": "長崎を拠点に地域に根を生やし、公共施設から住宅まで手掛ける「株式会社 三省設計事務所」の、設計スタッ […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/249813/",
+      "date": "2026-11-19T01:45:07+00:00"
+    },
+    {
+      "id": "76a748c05c3d31bc88d5",
+      "title": "長坂常 / スキーマ建築計画による、アイルランドの宿泊施設「Linden House」。既存の改修とヨガ空間の増築計画。“場が経済を生んで庭と森を維持する”という施主の思想に応える為、“この場で得られる光をできるだけ利用する”在り方を志向。ノコギリ屋根で採光と太陽光発電を担う建築を考案",
+      "summary": "長坂常 / スキーマ建築計画による、アイルランドの宿泊施設「Linden House」です。 既存の […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260128/",
+      "date": "2026-11-18T21:59:08+00:00"
+    },
+    {
+      "id": "66dcf8531d76ca19c011",
+      "title": "フォスター＋パートナーズよる展覧会「One to one」。東京の“AXISギャラリー”で開催。同事務所のインダストリアルデザインの仕事を探る内容で、家具・建築システム・インフラまでを展示。完成品を超えて“考え方・プロセス・協働”の可視化も意図",
+      "summary": "フォスター＋パートナーズよる展覧会「One to one」。 東京の“AXISギャラリー”で開催され […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260160/",
+      "date": "2026-11-18T07:05:22+00:00"
+    },
+    {
+      "id": "73851ec02e77e8256e72",
+      "title": "桔川卓也 / NASCAによる、千葉・鋸南町の「道の駅きょなん やぐら茶屋」。既存施設の改修計画。明るさと賑わいの創出を求め、“多様なアクティビティを誘発する”新たなスペースの創出を志向。テーブル・カウンター・ブランコなどを内包する“有機的な‘やぐら’”を木の角材で構築する",
+      "summary": "桔川卓也 / NASCAが設計した、千葉・鋸南町の「道の駅きょなん やぐら茶屋」です。 既存施設の改 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/259199/",
+      "date": "2026-11-17T21:50:50+00:00"
+    },
+    {
+      "id": "519b842c6f98a18c95fa",
+      "title": "吉田豊建築設計事務所による、広島市の「上安の家」。里道に面する多角形の旗竿地。面積の確保と敷地条件への応答を求め、緩衝帯となる空地を生み出す“雁行”した平面構成の建築を考案。多様な居場所が緩やかに連続する空間で“家族の気配”の適度な感受も可能にする",
+      "summary": "吉田豊建築設計事務所が設計した、広島市の「上安の家」です。 里道に面する多角形の旗竿地での計画です。 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/258537/",
+      "date": "2026-11-16T21:55:09+00:00"
+    },
+    {
+      "id": "9279410de2648b274661",
+      "title": "【ap job更新】 リノベる株式会社が、設計パートナー (業務委託) を募集中",
+      "summary": "リノベる株式会社の、設計パートナー (業務委託) 募集のお知らせです。詳しくは、ジョブボードの当該ペ […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/247510/",
+      "date": "2026-11-16T05:00:52+00:00"
+    },
+    {
+      "id": "57205e26a581e69f2bef",
+      "title": "OMA / AMOとパワーハウスによる、オーストラリアでの展覧会「ザ・モール」。文化施設の開館記念展。設計に加えて調査とキュレーションも手掛け、“欲望・アーケード・取引・理想都市・フォーラム”を主題とした5つのノードで構成。各空間は建築家の101のモール研究から導き出される",
+      "summary": "OMA / AMOとパワーハウスによる、オーストラリアでの展覧会「ザ・モール（The Mall）」で […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260028/",
+      "date": "2026-11-15T22:44:17+00:00"
+    },
+    {
+      "id": "5987a77a9f18ce222ab0",
+      "title": "最も注目を集めたトピックス［期間：2026/11/9-11/15］",
+      "summary": "アーキテクチャーフォトで、先週（期間：2026/11/9-11/15）注目を集めたトピックスをまとめ […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260089/",
+      "date": "2026-11-15T22:15:27+00:00"
+    },
+    {
+      "id": "645ca1beca64024ad29e",
+      "title": "ジェフリー・バワの、ヴィトラ・デザイン・ミュージアムでの回顧展の様子を伝える動画。2026年11月に公開されたもの",
+      "summary": "ジェフリー・バワの、ヴィトラ・デザイン・ミュージアムでの回顧展の様子を伝える動画です。2026年11 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260084/",
+      "date": "2026-11-13T22:23:30+00:00"
+    },
+    {
+      "id": "834278ebc0dcb6f946c9",
+      "title": "御手洗龍による、東京・港区の店舗「サルト・リファイン・アルテフェロ 麻布台ヒルズ店」。服のお直し・革製品の修復・クリーニングの三業態を合わせた店。複数の専門性に対し、其々の個性を保ちつつ“補完し合う関係”を志向。形や色の異なる“自立した要素”を用いて“相互に引き立て合う”空間を構築",
+      "summary": "御手洗龍建築設計事務所が設計した、東京・港区の店舗「サルト・リファイン・アルテフェロ 麻布台ヒルズ店 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/259926/",
+      "date": "2026-11-12T21:45:03+00:00"
+    },
+    {
+      "id": "bff246c86944fd87f088",
+      "title": "【ap job更新】 兵庫を拠点とし、働きやすく挑戦しやすい環境づくりにも取り組む「二神建築事務所」が、設計スタッフ（経験者・既卒・2027年新卒）を募集中",
+      "summary": "兵庫を拠点とし、働きやすく挑戦しやすい環境づくりにも取り組む「二神建築事務所」の、設計スタッフ（経験 […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/259969/",
+      "date": "2026-11-12T08:16:30+00:00"
+    }
+  ]
+}
