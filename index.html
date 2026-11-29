@@ -1141,6 +1141,90 @@ if("serviceWorker" in navigator&&
 
 <script>
 const headlineTranslations = new Map();
+  
+<script>
+async function translateTitles(){
+  const status = document.getElementById("updated");
+
+  try {
+    const url =
+      "https://raw.githubusercontent.com/" +
+      "ykkapeasu-svg/art-architecture-daily/" +
+      "refs/heads/main/translations.json?t=" +
+      Date.now();
+
+    const response = await fetch(url, {
+      cache: "no-store"
+    });
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const translations = await response.json();
+    let translated = 0;
+
+    await Promise.all(articles.map(async article => {
+      const original = article.original_title ||
+        article.title;
+
+      const bytes = new TextEncoder().encode(
+        original.trim()
+      );
+
+      const hash = await crypto.subtle.digest(
+        "SHA-256", bytes
+      );
+
+      const key = Array.from(new Uint8Array(hash))
+        .map(b => b.toString(16).padStart(2, "0"))
+        .join("");
+
+      const japanese = translations[key];
+
+      if (typeof japanese === "string" &&
+          japanese.trim()) {
+        article.original_title = original;
+        article.title = japanese;
+        article.tags = classify(article);
+        article.rank = importance(article);
+        translated++;
+      }
+    }));
+
+    renderList();
+
+    status.textContent +=
+      " ｜ 日本語翻訳：" +
+      translated.toLocaleString() + "件";
+
+  } catch (error) {
+    status.textContent +=
+      " ｜ 翻訳読み込み失敗：" + error.message;
+
+    console.error(error);
+  }
+}
+
+const baseLoadArticles = loadArticles;
+
+loadArticles = async function(){
+  await baseLoadArticles();
+  await translateTitles();
+};
+
+async function startTranslation(){
+  if (document.getElementById("refresh").disabled) {
+    setTimeout(startTranslation, 500);
+    return;
+  }
+
+  await translateTitles();
+}
+
+startTranslation();
+</script>
+
 
 async function headlineKey(title){
   const bytes = new TextEncoder().encode(title.trim());
