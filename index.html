@@ -1127,5 +1127,156 @@ if("serviceWorker" in navigator&&
 }
 
 </script>
+  
+<style>
+.original-title{
+  display:block;
+  margin-top:6px;
+  font-size:11px;
+  font-weight:400;
+  line-height:1.5;
+  color:var(--muted);
+}
+</style>
+
+<script>
+const headlineTranslations = new Map();
+
+async function headlineKey(title){
+  const bytes = new TextEncoder().encode(title.trim());
+  const hash = await crypto.subtle.digest("SHA-256", bytes);
+
+  return Array.from(new Uint8Array(hash))
+    .map(b => b.toString(16).padStart(2,"0"))
+    .join("");
+}
+
+async function loadJapaneseHeadlines(){
+  try{
+    const url =
+      "https://raw.githubusercontent.com/" +
+      "ykkapeasu-svg/art-architecture-daily/" +
+      "main/translations.json?v=" + Date.now();
+
+    const response = await fetch(url,{
+      cache:"no-store"
+    });
+
+    if(!response.ok) return;
+
+    const data = await response.json();
+
+    for(const [key,value] of Object.entries(data)){
+      if(typeof value === "string" && value.trim()){
+        headlineTranslations.set(key,value);
+      }
+    }
+
+    await applyJapaneseHeadlines();
+
+  }catch(error){
+    console.warn("Translation loading error",error);
+  }
+}
+
+async function applyJapaneseHeadlines(){
+  await Promise.all(articles.map(async a=>{
+    if(a.title_ja) return;
+
+    const key = await headlineKey(a.title);
+    const translated = headlineTranslations.get(key);
+
+    if(translated){
+      a.title_ja = translated;
+    }
+  }));
+
+  renderList();
+}
+
+function japaneseTitle(a){
+  if(!a.title_ja || a.title_ja === a.title){
+    return escapeHTML(a.title);
+  }
+
+  return escapeHTML(a.title_ja) +
+    '<span class="original-title">' +
+    escapeHTML(a.title) +
+    '</span>';
+}
+
+const originalCard = card;
+
+card = function(a){
+  const markup = originalCard(a);
+  return markup.replace(
+    escapeHTML(a.title),
+    ()=>japaneseTitle(a)
+  );
+};
+
+const originalOpenArticle = openArticle;
+
+openArticle = function(id){
+  originalOpenArticle(id);
+
+  const a = articles.find(x=>x.id===id);
+  const heading = document.querySelector("#reader h2");
+
+  if(a && heading){
+    heading.innerHTML = japaneseTitle(a);
+  }
+};
+
+const originalFilteredArticles = filteredArticles;
+
+filteredArticles = function(){
+  const query = $("search").value;
+
+  if(!query.trim()){
+    return originalFilteredArticles();
+  }
+
+  $("search").value = "";
+
+  try{
+    const candidates = originalFilteredArticles();
+
+    const words = query.toLowerCase()
+      .trim().split(/\s+/);
+
+    return candidates.filter(a=>{
+      const text = [
+        a.title_ja,a.title,a.summary,
+        a.publisher,a.region,a.body,
+        a.context,...a.tags
+      ].join(" ").toLowerCase();
+
+      return words.every(w=>text.includes(w));
+    });
+  }finally{
+    $("search").value = query;
+  }
+};
+
+const originalLoadArticles = loadArticles;
+
+loadArticles = async function(){
+  await originalLoadArticles();
+  await loadJapaneseHeadlines();
+};
+
+async function initializeTranslations(){
+  if($("refresh").disabled){
+    setTimeout(initializeTranslations,300);
+    return;
+  }
+
+  await loadJapaneseHeadlines();
+}
+
+initializeTranslations();
+</script>
+
 </body>
 </html>
