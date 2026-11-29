@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#202b2a"><title>ART & ARCHITECTURE DAILY</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{--bg:#f4f3ef;--paper:#fff;--ink:#202b2a;--muted:#68716d;--line:#e3e2dc;--accent:#536c62;--soft:#e9eee9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;line-height:1.65}
+header{background:var(--ink);color:#fff;padding:24px max(20px,calc((100vw - 900px)/2));}
+header small{letter-spacing:.14em;opacity:.75}h1{font-size:22px;letter-spacing:.04em;margin:4px 0}header p{margin:0;color:#d4ddd7;font-size:13px}
+main{max-width:900px;margin:auto;padding:20px 16px 60px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}.stat,.panel,.article{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px}.stat strong{display:block;font-size:24px}.stat span,.meta,.hint{font-size:12px;color:var(--muted)}
+nav{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}button,.tab{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 13px;border-radius:999px;font:inherit;font-size:13px;cursor:pointer}button.active,.tab.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.filters button{font-size:12px;padding:6px 10px}.card{display:block;width:100%;text-align:left;border:1px solid var(--line);border-radius:13px;background:#fff;padding:15px;margin:10px 0;cursor:pointer}.card:hover{border-color:#9ba99f}.card h3{font-size:16px;line-height:1.45;margin:8px 0}.card p{font-size:13px;color:var(--muted);margin:0}.tag{display:inline-block;background:var(--soft);color:#40584b;border-radius:5px;padding:2px 7px;font-size:11px;margin-right:6px}.read{font-size:11px;color:var(--muted);float:right}.article{padding:22px}.article h2{font-size:23px;line-height:1.4}.article h3{font-size:15px;margin:22px 0 5px}.article p{font-size:14px}.back{margin-bottom:14px}.source{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:12px}.hidden{display:none}.progress{height:6px;background:#e3e2dc;border-radius:9px;overflow:hidden}.progress div{height:100%;background:var(--accent);width:0}.footer{margin-top:20px;color:var(--muted);font-size:11px}.search{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;font:inherit;background:white}
+@media(min-width:650px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.article{padding:30px}}
+</style></head>
+<body>
+<header><small>DAILY READING</small><h1>ART & ARCHITECTURE DAILY</h1><p>世界のアート・建築ニュースを読むためのパーソナルアーカイブ</p></header>
+<main>
+<section class="stats"><div class="stat"><strong id="total">0</strong><span>登録記事</span></div><div class="stat"><strong id="unread">0</strong><span>未読</span></div><div class="stat"><strong id="read">0</strong><span>既読</span></div></section>
+<nav><button class="active" data-view="today">今日のニュース</button><button data-view="archive">アーカイブ</button></nav>
+<section id="today">
+<h2>ニュース一覧</h2><div class="filters" id="filters"></div><div id="list" class="grid"></div>
+</section>
+<section id="archive" class="hidden">
+<h2>ニュースアーカイブ</h2><input class="search" id="search" placeholder="タイトル・地域・分野・キーワードで検索"><p class="hint">過去の記事を検索できます。新しいトピックのない続報は重複登録しない運用を想定しています。</p><div id="archiveList"></div>
+</section>
+<section id="reader" class="hidden"></section>
+<div class="footer">既読状態はこの端末のブラウザに自動保存されます。記事を開くと既読になり、手動操作は不要です。</div>
+</main>
+<script>
+let articles=[];
+const KEY="art-architecture-daily-read-v1";
+let readIds=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"));
+let view="today",filter="すべて";
+const $=id=>document.getElementById(id);
+ function escapeHTML(value){
+  return String(value??"").replace(/[&<>"']/g,char=>({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[char]);
+}
+ async function loadArticles(){
+  const response=await fetch("./articles.json",{cache:"no-store"});
+  if(!response.ok) throw new Error("記事データを読み込めませんでした。");
+  const data=await response.json();
+  if(!Array.isArray(data)) throw new Error("記事データの形式が正しくありません。");
+  articles=data.filter(a=>a && a.status==="published");
+}
+function persist(){localStorage.setItem(KEY,JSON.stringify([...readIds]));updateStats()}
+function updateStats(){$("total").textContent=articles.length;$("read").textContent=articles.filter(a=>readIds.has(a.id)).length;$("unread").textContent=articles.filter(a=>!readIds.has(a.id)).length}
+function setView(v){view=v;["today","archive","reader"].forEach(x=>$(x).classList.toggle("hidden",x!==v));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===v));}
+function renderFilters(){
+  const cats=["すべて",...new Set(articles.map(a=>a.category)),...new Set(articles.map(a=>a.region))];
+  $("filters").innerHTML=cats.map(c=>
+    `<button class="${filter===c?"active":""}" data-filter="${escapeHTML(c)}">${escapeHTML(c)}</button>`
+  ).join("");
+  $("filters").querySelectorAll("button").forEach(b=>b.onclick=()=>{
+    filter=b.dataset.filter;
+    renderFilters();
+    renderList();
+  });
+}
+ function card(a){
+  return `<button class="card" data-id="${escapeHTML(a.id)}">
+    <span class="tag">${escapeHTML(a.category)}</span>
+    <span class="meta">${escapeHTML(a.region)} · ${escapeHTML(a.date)}</span>
+    <span class="read">${readIds.has(a.id)?"既読":"未読"}</span>
+    <h3>${escapeHTML(a.title)}</h3>
+    <p>${escapeHTML(a.summary)}</p>
+  </button>`;
+}
+ function renderList(){const items=articles.filter(a=>filter==="すべて"||a.category===filter||a.region===filter);$("list").innerHTML=items.map(card).join("");$("list").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>openArticle(b.dataset.id))}
+function renderArchive(q=""){const items=articles.filter(a=>(a.title+a.region+a.category+a.summary).toLowerCase().includes(q.toLowerCase()));$("archiveList").innerHTML=items.map(card).join("");$("archiveList").querySelectorAll("[data-id]").forEach(b=>b.onclick=()=>openArticle(b.dataset.id))}
+function openArticle(id){const a=articles.find(x=>x.id===id);if(!a)return;
+ // Opening an article immediately marks it read and persists it.
+ readIds.add(id);persist();
+ $("reader").innerHTML=`<button class="back" id="back">← 一覧に戻る</button><article class="article"><div><span class="tag">${escapeHTML(a.category)}</span><span class="meta">${escapeHTML(a.region)} · ${escapeHTML(a.date)}</span><span class="read">既読</span></div><h2>${escapeHTML(a.title)}</h2><p>${escapeHTML(a.summary)}</p><h3>ニュースの概要・経緯</h3><p>${escapeHTML(a.body)}</p><h3>背景・制度的文脈</h3><p>${escapeHTML(a.context)}</p><h3>アート／建築界にとっての意味</h3><p>${escapeHTML(a.meaning)}</p><div class="source"><b>出典</b>
+${(a.sources||[]).map(s=>{
+  try{
+    const url=new URL(s.url);
+    if(!["https:","http:"].includes(url.protocol))return "";
+    return `<p><a href="${escapeHTML(url.href)}" target="_blank" rel="noopener noreferrer">${escapeHTML(s.publisher)}：${escapeHTML(s.title||s.url)}</a></p>`;
+  }catch(e){
+    return "";
+  }
+}).join("")}
+</div></article>`;
+ $("back").onclick=()=>{setView("today");renderList();renderArchive($("search").value)};
+ setView("reader");
+}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{setView(b.dataset.view);if(b.dataset.view==="archive")renderArchive($("search").value)});
+$("search").addEventListener("input",e=>renderArchive(e.target.value));
+async function initialize(){
+  try{
+    await loadArticles();
+    renderFilters();
+    renderList();
+    renderArchive();
+    updateStats();
+  }catch(error){
+    $("list").textContent="記事データを読み込めませんでした。";
+    $("archiveList").textContent="記事データを読み込めませんでした。";
+    updateStats();
+    console.error(error);
+  }
+}
+initialize();
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script></body></html>

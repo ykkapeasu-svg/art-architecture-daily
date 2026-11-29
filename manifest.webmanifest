@@ -1,0 +1,9 @@
+{
+  "name": "ART & ARCHITECTURE DAILY",
+  "short_name": "ART DAILY",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f3ef",
+  "theme_color": "#202b2a",
+  "lang": "ja"
+}
