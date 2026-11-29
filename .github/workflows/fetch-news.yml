@@ -1,0 +1,46 @@
+
+name: Fetch Art and Architecture News
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 22 * * *'
+    - cron: '0 4 * * *'
+    - cron: '0 10 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-news
+  cancel-in-progress: false
+
+jobs:
+  fetch-news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install feedparser
+
+      - name: Fetch latest news
+        run: python fetch_news.py
+
+      - name: Save news data
+        run: |
+          git config user.name "News Update Bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add news_feed.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update art and architecture news"
+            git push
+          fi
