@@ -1,94 +1,11 @@
 {
-  "updated_at": "2026-12-10T11:41:44.144009+00:00",
+  "updated_at": "2026-12-10T23:00:18.964599+00:00",
   "successful_sources": [
     "Dezeen",
     "ArchDaily",
     "ARTnews",
     "architecturephoto",
-    "Archinect",
-    "日本・アート検索",
-    "日本・建築検索",
-    "韓国・アート検索",
-    "韓国・建築検索",
-    "台湾・アート検索",
-    "台湾・建築検索",
-    "香港・アート検索",
-    "香港・建築検索",
-    "中国・アート検索",
-    "中国・建築検索",
-    "フランス・アート検索",
-    "フランス・建築検索",
-    "ドイツ・アート検索",
-    "ドイツ・建築検索",
-    "イタリア・アート検索",
-    "イタリア・建築検索",
-    "スペイン・アート検索",
-    "スペイン・建築検索",
-    "ブラジル・アート検索",
-    "ブラジル・建築検索",
-    "メキシコ・アート検索",
-    "メキシコ・建築検索",
-    "インドネシア・アート検索",
-    "インドネシア・建築検索",
-    "インド・アート検索",
-    "インド・建築検索",
-    "中東・アート検索",
-    "中東・建築検索",
-    "南アフリカ・アート検索",
-    "南アフリカ・建築検索",
-    "オーストラリア・アート検索",
-    "オーストラリア・建築検索",
-    "北米・国際・アート検索",
-    "北米・国際・建築検索",
-    "e-flux.com",
-    "artforum.com",
-    "artreview.com",
-    "frieze.com",
-    "theartnewspaper.com",
-    "artnews.com",
-    "hyperallergic.com",
-    "ocula.com",
-    "artasiapacific.com",
-    "artouch.com",
-    "artandmarket.net",
-    "monthlyart.com",
-    "bijutsutecho.com",
-    "tokyoartbeat.com",
-    "architecturephoto.net",
-    "lequotidiendelart.com",
-    "beauxarts.com",
-    "monopol-magazin.de",
-    "artribune.com",
-    "exibart.com",
-    "contemporaryand.com",
-    "artafricamagazine.org",
-    "artishockrevista.com",
-    "artealdia.com",
-    "architectural-review.com",
-    "placesjournal.org",
-    "archpaper.com",
-    "archinect.com",
-    "domusweb.it",
-    "architectsjournal.co.uk",
-    "gooood.cn",
-    "art4d.com",
-    "stirworld.com",
-    "baunetz.de",
-    "bauwelt.de",
-    "arquitecturaviva.com",
-    "metalocus.es",
-    "architectureau.com",
-    "canadianarchitect.com",
-    "arqa.com",
-    "unesco.org",
-    "icom.museum",
-    "icomos.org",
-    "bunka.go.jp",
-    "labiennale.org",
-    "documenta.de",
-    "sharjahart.org",
-    "tate.org.uk",
-    "moma.org"
+    "Archinect"
   ],
   "errors": [
     {
@@ -100,75 +17,419 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "publisher": "日本・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "日本・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "韓国・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "韓国・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "台湾・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "台湾・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "香港・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "香港・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中国・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中国・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "フランス・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "フランス・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ドイツ・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ドイツ・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "イタリア・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "イタリア・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "スペイン・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "スペイン・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ブラジル・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ブラジル・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "メキシコ・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "メキシコ・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インドネシア・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インドネシア・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インド・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インド・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中東・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中東・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "南アフリカ・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "南アフリカ・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "オーストラリア・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "オーストラリア・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "北米・国際・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "北米・国際・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "e-flux.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artforum.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artreview.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "frieze.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "theartnewspaper.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artnews.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "hyperallergic.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ocula.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artasiapacific.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artouch.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "publisher": "artomity.art",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artandmarket.net",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "monthlyart.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "artincolor.co.kr",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "artron.net",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "bijutsutecho.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "artscape.jp",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "tokyoartbeat.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "ncar.artmuseums.go.jp",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "architecturephoto.net",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "mag.tecture.jp",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "shinkenchiku.online",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "kenchikutouron.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "lequotidiendelart.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "publisher": "beauxarts.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "monopol-magazin.de",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artribune.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "exibart.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "masdearte.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "contemporaryand.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artafricamagazine.org",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "terremoto.mx",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artishockrevista.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artealdia.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "architectural-review.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "placesjournal.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "archpaper.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "archinect.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "domusweb.it",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "architectsjournal.co.uk",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "vmspace.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "gooood.cn",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "publisher": "archiposition.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "art4d.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "futurarc.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "stirworld.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "publisher": "baunetz.de",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "bauwelt.de",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "amc-archi.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "arquitecturaviva.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "metalocus.es",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "architectureau.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "canadianarchitect.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "arqa.com",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "publisher": "unesco.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "icom.museum",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "icomos.org",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "docomomo.com",
-      "error": "No entries found"
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "publisher": "bunka.go.jp",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "labiennale.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "documenta.de",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "publisher": "gwangjubiennale.org",
-      "error": "No entries found"
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "publisher": "sharjahart.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "tate.org.uk",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "moma.org",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "publisher": "centrepompidou.fr",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "articles": [
+    {
+      "id": "25934f05406ea3b67653",
+      "title": "Museums Beyond Urban Centers: Memory, Craft, and Local Life",
+      "summary": "Museums are valued as institutions dedicated to the preservation and exhibition of art, history, and cultural heritage. Beyond major urban centers, however, where cultural institutions and public amenities are less concentrated, their role extends into the social and economic life of surrounding com",
+      "publisher": "ArchDaily",
+      "category": "文化遺産・保存",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1189934/museums-beyond-urban-centers-memory-craft-and-local-life",
+      "date": "2026-12-10T07:30:00+00:00",
+      "importance": 15,
+      "collection_method": "rss"
+    },
     {
       "id": "3784aefe2d5686d06740",
       "title": "韓國3D線上美術館MUSEUM APEIRA，為每位藝術家打造專屬世界，朝鮮三大家畫作12/10登場！",
@@ -527,6 +788,42 @@
       "url": "https://www.dezeen.com/2026/11/24/london-museum-stanton-williams-asif-khan-julian-harrap-architects/",
       "date": "2026-11-24T09:54:18+00:00",
       "importance": 12,
+      "collection_method": "rss"
+    },
+    {
+      "id": "20eac5a9e4b58835ca3f",
+      "title": "V&A Director Backs Legal Review That Could Pave Way for Return of Parthenon Marbles",
+      "summary": "A review of British charity law could remove legal barriers preventing national museums from returning contested objects.",
+      "publisher": "ARTnews",
+      "category": "美術館・文化施設",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/va-director-tristram-hunt-parthenon-marbles-restitution-legal-review-1234810290/",
+      "date": "2026-12-10T21:10:59+00:00",
+      "importance": 9,
+      "collection_method": "rss"
+    },
+    {
+      "id": "0c6ec732eb6e9b118aab",
+      "title": "A Chilean Fashion Museum Is the Buyer of Princess Diana’s $7.2 M. ‘Revenge’ Dress",
+      "summary": "The little black dress set a record on Wednesday for any item worn by the princess, and for any fashion garment at auction.",
+      "publisher": "ARTnews",
+      "category": "美術館・文化施設",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/chilean-fashion-museum-buyer-princess-diana-revenge-dress-1234810235/",
+      "date": "2026-12-10T19:12:36+00:00",
+      "importance": 9,
+      "collection_method": "rss"
+    },
+    {
+      "id": "2d26ea8cead5bb106a6b",
+      "title": "Frank Gehry's Guggenheim Abu Dhabi opens to the public",
+      "summary": "The highly anticipated Guggenheim Abu Dhabi, Frank Gehry's last major museum, is opening to the public tomorrow on Saadiyat Island. The post Frank Gehry's Guggenheim Abu Dhabi opens to the public appeared first on Dezeen .",
+      "publisher": "Dezeen",
+      "category": "美術館・文化施設",
+      "region": "国際",
+      "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/",
+      "date": "2026-12-10T16:00:00+00:00",
+      "importance": 9,
       "collection_method": "rss"
     },
     {
@@ -12722,18 +13019,6 @@
       "collection_method": "search"
     },
     {
-      "id": "838466ffdd292af26078",
-      "title": "Mater Misericordiae Cathedral by Adjaye Associates Transforms Former 1930 Prison Site in Kigali, Rwanda",
-      "summary": "Adjaye Associates has released the design for Mater Misericordiae Cathedral , a planned religious and cultural complex in Kigali , Rwanda . Located on a 19-acre site that includes the former Nyarugenge Prison, commonly known as \"1930,\" the project will comprise a cathedral with an indoor capacity of",
-      "publisher": "ArchDaily",
-      "category": "文化遺産・保存",
-      "region": "国際",
-      "url": "https://www.archdaily.com/1190005/mater-misericordiae-cathedral-by-adjaye-associates-transforms-former-1930-prison-site-in-kigali-rwanda",
-      "date": "2026-12-09T06:30:00+00:00",
-      "importance": 6,
-      "collection_method": "rss"
-    },
-    {
       "id": "42db4e75cf4b9cac9ac8",
       "title": "不同的生命，在風景中相遇：臺師大美術系《異托邦的風景》於十一份美術館展出",
       "summary": "",
@@ -21194,6 +21479,42 @@
       "collection_method": "search"
     },
     {
+      "id": "f41f1c578f331bf8547b",
+      "title": "Spanish Contemporary Art Center to Close After 15 Years to Make Way for Government Offices",
+      "summary": "The closure follows an agreement between Spain’s conservative People’s Party and far-right Vox to repurpose the Segovia institution.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/palacio-quintanar-segovia-contemporary-art-center-closure-1234810226/",
+      "date": "2026-12-10T18:35:35+00:00",
+      "importance": 3,
+      "collection_method": "rss"
+    },
+    {
+      "id": "0900e2f0be4a65f40440",
+      "title": "Casa Shalva / Arquitectura Mixta",
+      "summary": "Inspired by the architectural heritage of the old Yucatecan haciendas, Casa Shalva reinterprets their monolithic character, sculptural forms, and timeless materiality through a contemporary architectural language. Defined by curved walls, generous arches, and continuous surfaces, the house establish",
+      "publisher": "ArchDaily",
+      "category": "文化遺産・保存",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1189848/casa-shalva-arquitectura-mixta",
+      "date": "2026-12-10T15:00:00+00:00",
+      "importance": 3,
+      "collection_method": "rss"
+    },
+    {
+      "id": "3fea743e9ec0f7f45c76",
+      "title": "La Maison de l'Ancêtre / naturehumaine architecture",
+      "summary": "Located along Gouin Boulevard, in the heart of the village of Sault-au-Récollet in Ahuntsic-Cartierville, the Maison de l'ancêtre is a rare witness to the vernacular architecture of our cultural heritage. Built in the early 1770s by François Dagenais, this modest fieldstone house, topped with a \"Can",
+      "publisher": "ArchDaily",
+      "category": "文化遺産・保存",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1190088/la-maison-de-lancetre-naturehumaine-architecture",
+      "date": "2026-12-10T12:00:00+00:00",
+      "importance": 3,
+      "collection_method": "rss"
+    },
+    {
       "id": "b06fa59364d7e6c5ccf3",
       "title": "Raquel Lyra destaca importância do resgate do patrimônio histórico de Pernambuco durante inauguração do Museu Palácio Joaquim Nabuco, no Recife",
       "summary": "",
@@ -21876,6 +22197,18 @@
       "date": "2026-12-10T06:30:40+00:00",
       "importance": 3,
       "collection_method": "search"
+    },
+    {
+      "id": "f3075d5f6fb2ef847e5d",
+      "title": "Oman Botanic Garden Designed by Grimshaw, Arup, and Haley Sharpe Opens to the Public",
+      "summary": "Spanning 496 hectares at the foothills of the Al Hajar Mountains, approximately 35 kilometers west of Muscat, Oman Botanic Garden opens to the public on December 10, 2026. Described by its engineering team, Arup, as the largest botanical garden in the Arabian Peninsula and one of the largest in the ",
+      "publisher": "ArchDaily",
+      "category": "文化遺産・保存",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1190010/oman-botanic-garden-designed-by-grimshaw-arup-and-haley-sharpe-opens-to-the-public",
+      "date": "2026-12-10T06:30:00+00:00",
+      "importance": 3,
+      "collection_method": "rss"
     },
     {
       "id": "3b931eac3f5bbfc17967",
@@ -26064,18 +26397,6 @@
       "date": "2026-12-09T02:02:08+00:00",
       "importance": 3,
       "collection_method": "search"
-    },
-    {
-      "id": "a32739c2cd7165a6a105",
-      "title": "Adobe Vault / Esfahk Mud Center",
-      "summary": "The earth beneath the building became the building itself: excavated from the site, shaped into adobe bricks, and brought together to form a remarkable vault in the historic village of Esfahk, in eastern Iran. Commissioned by Esfahk Village, Adobe Vault was conceived as a shared space rooted in the ",
-      "publisher": "ArchDaily",
-      "category": "文化遺産・保存",
-      "region": "国際",
-      "url": "https://www.archdaily.com/1189929/adobe-vault-esfahk-mud-center",
-      "date": "2026-12-09T02:00:00+00:00",
-      "importance": 3,
-      "collection_method": "rss"
     },
     {
       "id": "9d9f3728d2babcf44bac",
@@ -86810,6 +87131,210 @@
       "collection_method": "search"
     },
     {
+      "id": "ae68bbc37e5b8cfc9314",
+      "title": "長谷川欣則＋堀越ふみ江 / UENOA architectsによる、東京・渋谷区の店舗「filcircle」。1.5階ほどの高さにあるスペースでの計画。隣の歴史ある神社の“格天井”から着想し、通行人が見上げたくなる“シャンデリアの様な天井”を備えた空間を考案。円形部分に銅板を貼り込んで街の風景を柔らかく映す",
+      "summary": "長谷川欣則＋堀越ふみ江 / UENOA architectsが設計した、東京・渋谷区の店舗「filc […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/260560/",
+      "date": "2026-12-10T21:57:58+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "69a720b51adb875d356f",
+      "title": "Spoken Word Artist Simeon Barclay Wins 2026 Turner Prize",
+      "summary": "Barclay takes home a £25,000 ($33,800) award for the prize.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/2026-turner-prize-spoken-word-artist-simeon-barclay-1234810303/",
+      "date": "2026-12-10T21:47:46+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "53631d64f93995417245",
+      "title": "Tod Williams and Billie Tsien win AIA Gold Medal for \"enduring civic impact\"",
+      "summary": "Designers of the Obama Presidential Center architects Tod Williams and Billie Tsien have won the 2027 American Institute of Architects Gold Medal for \"thoughtful design, enduring civic impact, and a steadfast commitment to architecture in service of the public good\". The post Tod Williams and Billie",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.dezeen.com/2026/12/10/aia-gold-medal-2026-tod-williams-billie-tsien/",
+      "date": "2026-12-10T21:14:47+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "a412953206ddc32160a4",
+      "title": "Gold Ritual Offerings Made by Indigenous Musica People Revealed to Have Been Made by Multiple People Over Generations",
+      "summary": "The figurines, known as tunjos, were discovered in three ceramic vessels in Colombia.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/gold-ritual-offerings-indigenous-musica-people-discovery-1234810278/",
+      "date": "2026-12-10T20:52:29+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "0eb0203f482e22b6f327",
+      "title": "A Trump Official Says the State Department Is Ensuring ‘Artistic Excellence,’ Not DEI, Reigns at the National Gallery of Art",
+      "summary": "The undersecretary of state for public diplomacy says that Marco Rubio delegated this project to her.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/trump-official-artistic-excellence-national-gallery-art-dei-1234810260/",
+      "date": "2026-12-10T19:52:19+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "1cdbe02440ab8ebe5b04",
+      "title": "Pioneer Works’s Canceled Book Fair Rebrands as Playback, Secures New Venue in Red Hook",
+      "summary": "Playback is being co-organized by the Vera List Center for Art and Politics at the New School.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/pioneer-works-cancelled-book-fair-press-play-playback-1234810250/",
+      "date": "2026-12-10T19:39:19+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "fe52b138fd32b18e7595",
+      "title": "Art Institute of Chicago Returns Looted Cambodian Bronze Linked to Trafficker Douglas Latchford",
+      "summary": "The six-inch-tall bronze, which depicts the wrathful Buddhist deity Hevajra, was illegally removed from Cambodia in the 1990s.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/news/art-institute-of-chicago-returns-looted-cambodian-bronze-1234810232/",
+      "date": "2026-12-10T19:28:18+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "13babb00fa441a6de05d",
+      "title": "Brooklyn architecture firms are hiring! Here are 20+ featured job opportunities",
+      "summary": "If you're an experienced professional ready for a new architectural career opportunity in Brooklyn , this newest edition of our curated job picks from Archinect Jobs is for you. Below is a selection of 21 featured employers looking to expand across the borough. (Interested in the greater New York Ci",
+      "publisher": "Archinect",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://archinect.com/news/article/150578367/brooklyn-architecture-firms-are-hiring-here-are-20-featured-job-opportunities",
+      "date": "2026-12-10T19:14:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "cd26a2f00ec9e64aa7c9",
+      "title": "In National Gallery Show, Jan van Eyck Paints the Real Housewives of 15th-Century Bruges",
+      "summary": "The artist's portraits rewrite the rules of portraiture painting, showing goldsmiths, artisans and craftsmen in the same light as nobility.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/artists/jan-van-eyck-national-gallery-review-1234810233/",
+      "date": "2026-12-10T19:12:40+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "8b66ff47160bd2e2b91f",
+      "title": "Tupana House / Dimitri Buriti",
+      "summary": "On the banks of the Tupana River in the Amazon, Casa Tupana was born from dismantling a wooden house and fully reusing its parts to create a collective space for artistic and social experimentation, built together with the local riverside community.",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1189796/tupana-house-dimitri-buriti",
+      "date": "2026-12-10T17:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "e09e21e050d1fb9f190c",
+      "title": "Inside SCI-Arc’s 2026 Gehry Prize-winning theses by Alex Borger and Başar Önal",
+      "summary": "What does an oil field become when extraction stops? What can the grime on a building reveal that a digital survey leaves out? Alex Borger and Başar Önal, recipients of SCI-Arc ’s 2026 Gehry Prize , explored these questions in two graduate theses. Borger used film, drawings, and salvaged drilling eq",
+      "publisher": "Archinect",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://archinect.com/news/article/150578272/inside-sci-arc-s-2026-gehry-prize-winning-theses-by-alex-borger-and-ba-ar-nal",
+      "date": "2026-12-10T16:20:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "8c29c29be0b4739e48bb",
+      "title": "Watch Smiljan Radić Clarke’s remarks from the 2026 Pritzker Prize ceremony",
+      "summary": "The Pritzker Architecture Prize has published a ceremony video honoring Smiljan Radić Clarke , the prize’s 55th laureate . The video was filmed at Castillo de Chapultepec in Mexico City. In addition to remarks by Radić, the video features commentary from Alejandro Aravena , jury chair and 2016 laure",
+      "publisher": "Archinect",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://archinect.com/news/article/150578455/watch-smiljan-radi-clarke-s-remarks-from-the-2026-pritzker-prize-ceremony",
+      "date": "2026-12-10T16:14:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "8172f60cc6d34d978c7b",
+      "title": "Felix Art Fair Announces Exhibitors for 2027 Edition, Introduces Artist-Led Booths",
+      "summary": "The Los Angeles fair will introduce subsidized booths allowing artists to present their work independently of galleries.",
+      "publisher": "ARTnews",
+      "category": "アート",
+      "region": "国際",
+      "url": "https://www.artnews.com/art-news/market/felix-art-fair-2027-exhibitor-list-1234810203/",
+      "date": "2026-12-10T15:59:22+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "f23ba6a80bbdc077efa4",
+      "title": "RIBA honors top student architecture projects of 2026 with President’s Medals",
+      "summary": "The winners of the 2026 RIBA President’s Medals were just revealed, recognizing the best student architecture projects, selected from 415 entries this year. “For almost two centuries, the President’s Medals have spotlighted the brightest emerging talent in architectural education,” RIBA President Ch",
+      "publisher": "Archinect",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://archinect.com/news/bustler/11242/riba-honors-top-student-architecture-projects-of-2026-with-president-s-medals",
+      "date": "2026-12-10T14:22:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "ac17d9546024e127dd93",
+      "title": "Baronesa de Itu Apartment / Margem Arquitetos",
+      "summary": "The Baronesa de Itu Apartment is the second renovation project designed by the office for the same client. This meant starting from a more advanced point of mutual understanding, shared preferences, and aligned goals. Although originally highly compartmentalized, the apartment offered great opportun",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1190102/baronesa-de-itu-apartment-margem-arquitetos",
+      "date": "2026-12-10T13:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "dd9ecff3a82ff3704e24",
+      "title": "Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf",
+      "summary": "UK studio Foster + Partners has unveiled plans for a 265-metre-tall, pyramid-shaped skyscraper planned to be built alongside the Thames River in Canary Wharf, London. The post Foster + Partners reveals pyramidal skyscraper for JPMorgan in Canary Wharf appeared first on Dezeen .",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.dezeen.com/2026/12/10/foster-partners-canary-wharf-skyscraper-jp-morgan/",
+      "date": "2026-12-10T12:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "e3931d1b0a5920a6612f",
+      "title": "PUP Architects designs Devon cabin to feel like \"a well-made coat\"",
+      "summary": "UK-grown larch is the primary material used throughout Ringmore Cabin, a compact wooden dwelling in south Devon, UK, designed by London studio Pup Architects. The post PUP Architects designs Devon cabin to feel like \"a well-made coat\" appeared first on Dezeen .",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.dezeen.com/2026/12/10/pup-architects-ringmore-devon-cabin/",
+      "date": "2026-12-10T11:45:41+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
       "id": "a413fe296a9a40fbe7ab",
       "title": "Colin Self: Outside, Looking In",
       "summary": "",
@@ -87026,6 +87551,18 @@
       "collection_method": "search"
     },
     {
+      "id": "342c7224d937729ec833",
+      "title": "Brunner Innovation Factory / HENN",
+      "summary": "The hybrid innovation centre built by HENN for furniture company Brunner in Rheinau has been officially opened. The multifunctional building combines production, assembly, office and catering areas. The modular wooden structure of the hall underlines the project's stringent requirements when it come",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/930899/brunner-innovation-factory-henn-architekten",
+      "date": "2026-12-10T11:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
       "id": "bec394904fb766a90944",
       "title": "تقرير: يدعو إلى دراسة إحداث خط للترامواي بمراكش لتطوير النقل الحضري",
       "summary": "",
@@ -87192,6 +87729,18 @@
       "date": "2026-12-10T10:00:00+00:00",
       "importance": 0,
       "collection_method": "search"
+    },
+    {
+      "id": "0cb54c2d7d1210955722",
+      "title": "Heyligenstaedt Business Park / Snøhetta + Studio AW",
+      "summary": "Where machine tools were once manufactured, a new lively urban quarter in Gießen now welcomes visitors. On the site of the former Heyligenstaedt machine tool factory, Snøhetta has developed an urban quarter featuring office and retail space, a hotel and restaurants, residential flats, and facilities",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1190040/heyligenstaedt-business-park-snohetta-plus-studio-aw",
+      "date": "2026-12-10T10:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
     },
     {
       "id": "349b3e8e86fe2e6274e8",
@@ -88034,6 +88583,18 @@
       "collection_method": "search"
     },
     {
+      "id": "c5a608e65f0b32633eb7",
+      "title": "THIS. / Powerhouse Company",
+      "summary": "Five buildings, five architectural characters, and a lively new addition to Amsterdam-Noord's waterfront. Part of the wider redevelopment of Buiksloterham, THIS. brings together 217 homes, including 76 social rental apartments, and contemporary offices. Central to the design are two complementary la",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1189982/this-powerhouse-company",
+      "date": "2026-12-10T07:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
       "id": "eedaa5ef1e8e412d596f",
       "title": "Foreign Minister Shishir Khanal Emphasizes People-Centric Urban Development",
       "summary": "",
@@ -88068,6 +88629,18 @@
       "date": "2026-12-10T06:46:27+00:00",
       "importance": 0,
       "collection_method": "search"
+    },
+    {
+      "id": "615abc90e15dcc2cadbe",
+      "title": "More Time on the Building, Less on the Drawings",
+      "summary": "In The Library of Babel , a short story published in 1941, Jorge Luis Borges imagines a library containing every possible book. The shelves in its hexagonal galleries hold volumes identical in format that, taken together, exhaust every possible combination of a 25-symbol alphabet. On one shelf sits ",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1189574/more-time-on-the-building-less-on-the-drawings",
+      "date": "2026-12-10T06:45:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
     },
     {
       "id": "171350544e690e6dec74",
@@ -88344,6 +88917,18 @@
       "date": "2026-12-10T06:00:00+00:00",
       "importance": 0,
       "collection_method": "search"
+    },
+    {
+      "id": "68edcbdb88f85a05031b",
+      "title": "Les Attiques, Student Housing / SAME architectes",
+      "summary": "In Saint-Germain-en-Laye , the IXCAMPUS student residence rises in harmony with the forest and the site's history. Conceived by studio SAME, the project combines biobased materials, modularity, and shared spaces to offer students an inspiring setting, in perfect harmony with its woodland surrounding",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1190001/les-attiques-student-housing-same-architectes",
+      "date": "2026-12-10T06:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
     },
     {
       "id": "357bb9d7cd6dc2e63507",
@@ -96854,6 +97439,18 @@
       "collection_method": "search"
     },
     {
+      "id": "838466ffdd292af26078",
+      "title": "Mater Misericordiae Cathedral by Adjaye Associates Transforms Former 1930 Prison Site in Kigali, Rwanda",
+      "summary": "Adjaye Associates has released the design for Mater Misericordiae Cathedral , a planned religious and cultural complex in Kigali , Rwanda . Located on a 19-acre site that includes the former Nyarugenge Prison, commonly known as \"1930,\" the project will comprise a cathedral with an indoor capacity of",
+      "publisher": "ArchDaily",
+      "category": "文化遺産・保存",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1190005/mater-misericordiae-cathedral-by-adjaye-associates-transforms-former-1930-prison-site-in-kigali-rwanda",
+      "date": "2026-12-09T06:30:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
       "id": "70ef60fb22d729582c35",
       "title": "金獅獎得主亞洲首展！大館《天鵝社》引領冬日中環文藝漫遊",
       "summary": "",
@@ -98268,6 +98865,18 @@
       "date": "2026-12-09T02:01:04+00:00",
       "importance": 0,
       "collection_method": "search"
+    },
+    {
+      "id": "a32739c2cd7165a6a105",
+      "title": "Adobe Vault / Esfahk Mud Center",
+      "summary": "The earth beneath the building became the building itself: excavated from the site, shaped into adobe bricks, and brought together to form a remarkable vault in the historic village of Esfahk, in eastern Iran. Commissioned by Esfahk Village, Adobe Vault was conceived as a shared space rooted in the ",
+      "publisher": "ArchDaily",
+      "category": "文化遺産・保存",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1189929/adobe-vault-esfahk-mud-center",
+      "date": "2026-12-09T02:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
     },
     {
       "id": "87e88b437e1f10100e18",
