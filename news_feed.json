@@ -1,90 +1,11 @@
 {
-  "updated_at": "2026-12-27T04:47:12.202291+00:00",
+  "updated_at": "2026-12-27T10:32:36.873474+00:00",
   "successful_sources": [
     "Dezeen",
     "ArchDaily",
     "ARTnews",
     "architecturephoto",
-    "Archinect",
-    "日本・アート検索",
-    "日本・建築検索",
-    "韓国・アート検索",
-    "韓国・建築検索",
-    "台湾・アート検索",
-    "台湾・建築検索",
-    "香港・アート検索",
-    "香港・建築検索",
-    "中国・アート検索",
-    "中国・建築検索",
-    "フランス・アート検索",
-    "フランス・建築検索",
-    "ドイツ・アート検索",
-    "ドイツ・建築検索",
-    "イタリア・アート検索",
-    "イタリア・建築検索",
-    "スペイン・アート検索",
-    "スペイン・建築検索",
-    "ブラジル・アート検索",
-    "ブラジル・建築検索",
-    "メキシコ・アート検索",
-    "メキシコ・建築検索",
-    "インドネシア・アート検索",
-    "インドネシア・建築検索",
-    "インド・アート検索",
-    "インド・建築検索",
-    "中東・アート検索",
-    "中東・建築検索",
-    "南アフリカ・アート検索",
-    "南アフリカ・建築検索",
-    "オーストラリア・アート検索",
-    "オーストラリア・建築検索",
-    "北米・国際・アート検索",
-    "北米・国際・建築検索",
-    "e-flux.com",
-    "artforum.com",
-    "artreview.com",
-    "frieze.com",
-    "theartnewspaper.com",
-    "artnews.com",
-    "hyperallergic.com",
-    "ocula.com",
-    "artasiapacific.com",
-    "artandmarket.net",
-    "artron.net",
-    "bijutsutecho.com",
-    "tokyoartbeat.com",
-    "shinkenchiku.online",
-    "monopol-magazin.de",
-    "artribune.com",
-    "exibart.com",
-    "contemporaryand.com",
-    "artafricamagazine.org",
-    "artishockrevista.com",
-    "artealdia.com",
-    "placesjournal.org",
-    "archpaper.com",
-    "archinect.com",
-    "domusweb.it",
-    "architectsjournal.co.uk",
-    "gooood.cn",
-    "art4d.com",
-    "stirworld.com",
-    "baunetz.de",
-    "arquitecturaviva.com",
-    "metalocus.es",
-    "architectureau.com",
-    "canadianarchitect.com",
-    "arqa.com",
-    "unesco.org",
-    "icom.museum",
-    "icomos.org",
-    "bunka.go.jp",
-    "labiennale.org",
-    "documenta.de",
-    "sharjahart.org",
-    "tate.org.uk",
-    "moma.org",
-    "centrepompidou.fr"
+    "Archinect"
   ],
   "errors": [
     {
@@ -96,88 +17,404 @@
       "error": "HTTP Error 404: Not Found"
     },
     {
+      "publisher": "日本・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "日本・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "韓国・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "韓国・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "台湾・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "台湾・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "香港・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "香港・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中国・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中国・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "フランス・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "フランス・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ドイツ・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ドイツ・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "イタリア・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "イタリア・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "スペイン・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "スペイン・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ブラジル・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ブラジル・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "メキシコ・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "メキシコ・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インドネシア・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インドネシア・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インド・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "インド・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中東・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "中東・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "南アフリカ・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "南アフリカ・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "オーストラリア・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "オーストラリア・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "北米・国際・アート検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "北米・国際・建築検索",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "e-flux.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artforum.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artreview.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "frieze.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "theartnewspaper.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artnews.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "hyperallergic.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "ocula.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artasiapacific.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
       "publisher": "artouch.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "artomity.art",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artandmarket.net",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "monthlyart.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "artincolor.co.kr",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artron.net",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "bijutsutecho.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "artscape.jp",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "tokyoartbeat.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "ncar.artmuseums.go.jp",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "architecturephoto.net",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "mag.tecture.jp",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "shinkenchiku.online",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "kenchikutouron.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "lequotidiendelart.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "beauxarts.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "monopol-magazin.de",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artribune.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "exibart.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "masdearte.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "contemporaryand.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artafricamagazine.org",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "terremoto.mx",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artishockrevista.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "artealdia.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "architectural-review.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "placesjournal.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "archpaper.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "archinect.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "domusweb.it",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "architectsjournal.co.uk",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "vmspace.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "gooood.cn",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "archiposition.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "art4d.com",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "futurarc.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "stirworld.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "baunetz.de",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "bauwelt.de",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "amc-archi.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "arquitecturaviva.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "metalocus.es",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "architectureau.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "canadianarchitect.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "arqa.com",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "unesco.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "icom.museum",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "icomos.org",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "docomomo.com",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "bunka.go.jp",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "labiennale.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "documenta.de",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "publisher": "gwangjubiennale.org",
-      "error": "No entries found"
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "sharjahart.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "tate.org.uk",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "moma.org",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "publisher": "centrepompidou.fr",
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ],
   "articles": [
@@ -162024,6 +162261,30 @@
       "date": "2026-11-06T16:58:39+00:00",
       "importance": 3,
       "collection_method": "search"
+    },
+    {
+      "id": "f66303db09ce1b8a6b42",
+      "title": "The top 10 Chinese buildings of 2026",
+      "summary": "China editor Christina Yao selects the best Chinese architecture projects of 2026. The post The top 10 Chinese buildings of 2026 appeared first on Dezeen .",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.dezeen.com/2026/12/27/top-chinese-buildings-2026-review/",
+      "date": "2026-12-27T10:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "8f15154b292e8e50abbb",
+      "title": "Weetap bank card clips together to make spending a shared experience",
+      "summary": "Scottish design studio Filament has created a split bank card that only works when both parts are connected, encouraging multigenerational families to spend time and money together. The post Weetap bank card clips together to make spending a shared experience appeared first on Dezeen .",
+      "publisher": "Dezeen",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.dezeen.com/2026/12/27/weetap-bank-card-filament/",
+      "date": "2026-12-27T06:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
     },
     {
       "id": "70e010b4f5603fed43ca",
