@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:17:27.479852+00:00",
+  "updated_at": "2026-12-31T02:00:36.197591+00:00",
   "successful_sources": [
     "Dezeen",
     "ArchDaily",
@@ -62,7 +62,6 @@
     "archinect.com",
     "domusweb.it",
     "architectsjournal.co.uk",
-    "vmspace.com",
     "gooood.cn",
     "art4d.com",
     "stirworld.com",
@@ -160,6 +159,10 @@
     {
       "publisher": "architectural-review.com",
       "error": "No entries found"
+    },
+    {
+      "publisher": "vmspace.com",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "publisher": "archiposition.com",
@@ -889,7 +892,7 @@
       "summary": "",
       "publisher": "Artforum",
       "category": "美術館・文化施設",
-      "region": "北米・国際",
+      "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYUI1YktrZ29pbTF2dlN2QlotZ0w0RG5yZ0gwTVZUc3FMUUpXeWRZdDZtMVRFTVkzVy1EUDNlLThZWUx0NDF3dWVFRFkwTUdZcXNHaU0xa3FianFZak5LS09vZVpKMmhScnJJeUMweTZ0aDMwRU9HZXVsanM3cWNPemJ2SFQ4MVVBTlJ3RQ?oc=5",
       "date": "2026-12-30T21:07:35+00:00",
       "importance": 9,
@@ -937,7 +940,7 @@
       "summary": "",
       "publisher": "Finestre sull'Arte",
       "category": "美術館・文化施設",
-      "region": "南アフリカ",
+      "region": "オーストラリア",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUW9HSElIdXN5Mmp5elpXdk5rNTgzUzVLcGhlZHZObVJvbHM2Nmd5NGNnM1JLWEd3QlRHYmFOTEItSDlEMGRnT3AyMFE1SFRZZHhHSWg5OTZRQWNNVjlKVWZZa1BzdmJFUm5YMEppdzR1b094dlZKbUVCaXRjRUoyeURybVFJVllCeUJ1bUViUC1naXZtVVJpdHVZbVJfUDVmckc0bEotdWNYdm5iVjQ2Q2xsbDd6MjdZcldFNzVyOF9nT1o0VFlvNHlVMTV5T1B5T3lpZWpHV3lHYl9BNm96cHd6eko2UFdlV1ZwTk1nMjdEZHJ5Nmc?oc=5",
       "date": "2026-12-30T19:32:05+00:00",
       "importance": 9,
@@ -1148,6 +1151,18 @@
       "collection_method": "search"
     },
     {
+      "id": "a7ec646edc9f58814caa",
+      "title": "Ferienprogramm im Neandertal: Bogenschießen, Schnitzen, Tonfiguren: Familientag im Neanderthal Museum",
+      "summary": "",
+      "publisher": "RP Online",
+      "category": "美術館・文化施設",
+      "region": "ドイツ",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbS1IV254eFdIUjV2d1Q3TUdaWWQ5eWhpMlIyOEZfanJlc29iNHdZY2FsYzZ1N0FtNXdpbDIxelZDem5wRmxZNmJIZ0RzMkwxcGpQOHZjNEV0YjZ6LVM2UzNoT1BZTUtPYjBBQTMwZVpSQ19nNmdST0hnd216Tm95SlItQ3ZURWQ0eC1GLWY4VG9HV3MyT1hIbWpaekI2b1p6bDNKZVFFcXNhX2NlbkE?oc=5",
+      "date": "2026-12-30T10:11:53+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
       "id": "421252e6145569944060",
       "title": "Polnisches Museum in Australien besteht seit 35 Jahren",
       "summary": "",
@@ -1192,6 +1207,18 @@
       "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSXlXQzJLS3RmUUhWM29GYjlXRW1KRHhXU3hzSVYwWWFKdGw1emhXNkJvZllQM1QwcHJlSEVoMUZvdE9ockZoSFRZaWVrbVdja2NhSmpxMmJrTWlmeG1scVJ0QmJvd1h6dXNGNmFOY2tWa09wc2JHbmIxbk5YZG14TzhueEp0SUlRRDBGSkVXQURxSGtZdkx1bmd1Q2xRT3dGY0c3QW13b0czRG13VDFMM2tQS0NUZw?oc=5",
       "date": "2026-12-30T08:00:00+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
+      "id": "3e3c2a32c7d6a158a793",
+      "title": "Menuju Rakernas JKPI 2028: Menghidupkan Tujuh Bangunan Cagar Budaya Sumbawa sebagai Museum Rumah Bersejarah",
+      "summary": "",
+      "publisher": "Samawa Rea",
+      "category": "美術館・文化施設",
+      "region": "インドネシア",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNM0RjVmNoU25ZaFZpZzVlZWRjdy1VRFVudWxpRXllX3RuLWkyWUt1eHJIX3V0UWRVOG84ckktUTFJdzFpMXdZalFlbmphQndpU3M1amJQMTJTVG56b3JhTmJEMGhDUkI1eUg5b1d2RnY5eVQzMVk5WFhOVDRldHhweDVPdlVJWmV3Q1NWTFNjempqWVBOdFZFekZNb0ZsenkxMnkxX2pBRXRMMTQtM1pFcmpWeGYwZEkwUHQ2RVpXNFBXRF9SaE1VanlmMXg4X0xRUkZaejZuSUU?oc=5",
+      "date": "2026-12-30T06:45:33+00:00",
       "importance": 9,
       "collection_method": "search"
     },
@@ -1288,6 +1315,30 @@
       "region": "インドネシア",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRmhPM00xQUlhWkdzR2dDb0pUU1NmTVExTktyUldXQ0JaekgzOXZjc2dZa0xSVFIzSE4yNktWdXcxMEJWRG9jYjBmMXlQWGt6dG9UUjZPbVhZOGh1ZFM5YWdvNDNfMnluNURiZlRqTzBqWllyOWV3eWYtX3oyU09RSDN5bE5paW1HazNJS3RhUWtnbnlWbFZFTUZ3SkFUbEk0TzdMRV9uSTBPTUt1UDNDUzJ5bEhzeHBXTHFvMWY4eUExa2E1U1JTVTluUnNwYks0RF84enVfNnJZdw?oc=5",
       "date": "2026-12-30T03:30:00+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
+      "id": "78e1dbbb112e330ed984",
+      "title": "Wisata Seni Gratis Saat Liburan Tahun Baru di Museum Seni Rupa dan Keramik Halaman 1",
+      "summary": "",
+      "publisher": "Kompasiana.com",
+      "category": "美術館・文化施設",
+      "region": "インドネシア",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVprVDR2RDZwVEpJbENaV1JXVV9LTDRId29BaG85ZzdVZlpaWG92MmN1Zk1OU1NuVWVDRzRXeWx3V3FEOVR4ZG1qS3pLM19IdFg3bnFHdFhqSmM0S21McVQzeUU1REJOZGo0SXlLMjkySzIwSUFsS202Q0xLNXh1OXI2c0RVdFM5aTlGQk5yRENROUItdHZHc1dIOWxYR01YNEJ3SE9KZmxLaDBLVnNlRzVZVVA3cmx5SHFFZFpRbHhkTVpLZC1SaE9UY1o0dw?oc=5",
+      "date": "2026-12-30T03:30:00+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
+      "id": "a6e62a1375231b84ae4b",
+      "title": "Museum of Contemporary Art Taipei to offer free admission ahead of renovation",
+      "summary": "",
+      "publisher": "Taiwan News",
+      "category": "美術館・文化施設",
+      "region": "インド",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pejFON3B4V2RsbUlzVGNmcnJzR0QyRjFPSWNqWXZjeU9vWWprU09MYWFxdUJZUmhLUWp4eUZ1VHZZX3VyNUNLWHo1Z21maUlCV1ViUg?oc=5",
+      "date": "2026-12-30T03:10:32+00:00",
       "importance": 9,
       "collection_method": "search"
     },
@@ -1532,6 +1583,18 @@
       "collection_method": "search"
     },
     {
+      "id": "39babd285a3aa9214721",
+      "title": "Prato opens four museums on January 1, 2027",
+      "summary": "",
+      "publisher": "inITALY",
+      "category": "美術館・文化施設",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM0FXc2RrTzJUTnBOUGxlZ016c0loR0I5ajNBc3BMdGxfbkFTbFRfdjRwMk96N0dGa3NyZnZacVdWSHgyVk9xYTM0MG90cHpHenpDbVNObVowWXJHRkxGMEF4X2NGNzZHNE9WMDZ0Um1qYXRsVThzYm5aTWE1VEIwSmw2R1BnTU9LdXpn?oc=5",
+      "date": "2026-12-29T14:05:27+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
       "id": "833a0bcfd5c957403289",
       "title": "Museums-Kalender für 2027, Von der Heydt-Museum, Story",
       "summary": "",
@@ -1588,6 +1651,18 @@
       "region": "インドネシア",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHRQNXZwS3RiTXhhMkt0MzdpOVlFaWdYdWtfN194RFhhX3hkamdDakJHMi1nVnlRQWRKOEhtclNYT1BTWWcxMnktcFF2VU1KRVhoWjhyTzlvOVl2UmZPc3NCazg5Tmlla1k3dVNtTG1nQndoMl9SQUU5eTdWcEVUS3dyR1VpTF9OQ1VBLUV0UlVROTNBNnc?oc=5",
       "date": "2026-12-29T12:12:27+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
+      "id": "b3daa5fe388575d4909b",
+      "title": "Revitalisasi Keraton Surakarta Sasar Bangunan Bersejarah dan Museum",
+      "summary": "",
+      "publisher": "MetroTVNews.com",
+      "category": "美術館・文化施設",
+      "region": "インドネシア",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcTRWaDhnMEdiX3RubjFzTm5vQUhEWEJyc0hWVHpDUzdNUXFBRzh2UTR2X2tpbjIzM2lMbGp0UXk4cTVlcEtfektoZXNoS3p5VFZ6Si1HM3lmdGgzcVo3YWV2YkNOT0h4SkpmX0FsMk5UbkxBZGtmaUxqUXZNZmdQYkVRaWRROFhPeGc1TnNtWnc0VWNISHQyVnVLTUg5NDV1elZQclRuOWd1TnR0T0E?oc=5",
+      "date": "2026-12-29T11:50:24+00:00",
       "importance": 9,
       "collection_method": "search"
     },
@@ -1724,6 +1799,18 @@
       "collection_method": "search"
     },
     {
+      "id": "c98625041afe1853d5c3",
+      "title": "Museum Seni Rupa Vietnam meluncurkan pameran khusus untuk menghormati pelukis terkenal Tran Van Can.",
+      "summary": "",
+      "publisher": "Vietnam.vn",
+      "category": "美術館・文化施設",
+      "region": "インドネシア",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUdta3VnRXpPRFVUdmg1M0NLNkJkUWpKR2hyVUVBWmEwd0xGN2d2YUY1TjdhbDV6Y25KM3JERlBtd1hHejc5YnVRejRxVnlhbEFFbzJ1ZC03Ql9NdXJrZ3BzNEx4VmZ6T3VBMVV5NExQS3FUdldIekJrbnZZbmJjcFlLQ0VUTC0xelZ0aVFmSFRWaE14QVBRRzRuYmJma1pua1E?oc=5",
+      "date": "2026-12-29T08:00:00+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
       "id": "156e1a4070db7e6e9484",
       "title": "イタリア、2027年から人気の美術館・文化施設で相次ぐ値上げ、収益を地方誘客や文化遺産保全に",
       "summary": "",
@@ -1753,7 +1840,7 @@
       "summary": "",
       "publisher": "Artnet News",
       "category": "芸術祭・ビエンナーレ",
-      "region": "オーストラリア",
+      "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11SlNLbXhESEkzMEdhWjE2RFozWEN4WXRCMDF3WHRGdjA2WHJfZ0VvVUpGelBQSUNUa1dyMVpsalZfOGNxR2t2VEx0Z3AwY21iaW44VlBMbGhLS29sVEk1aEtYOFlfeGlxbnRDR1RzZE9kYko5ejl5aFdRWdIBgwFBVV95cUxOZE82U212M004YTVhVy1ENVRydHB2TnhrSWhuakllUWh6OTJZVEZqNGJtalNxQkRKeXB6WVc2dXh1RklnLWprS2dqU0VqQUV5dHhPaHFWS2k3Z3RfTVpRQi1RSThxcVRxbWxJdGQ3STU5eThVRmFOX3hNOXJKUmVIdzhCVQ?oc=5",
       "date": "2026-12-29T07:00:11+00:00",
       "importance": 9,
@@ -1873,7 +1960,7 @@
       "summary": "",
       "publisher": "inITALY",
       "category": "美術館・文化施設",
-      "region": "南アフリカ",
+      "region": "オーストラリア",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWFdiYkN6MU1hQzdFT2U2MXgxOFFlNVUwN3lic2ZOSEw1bWZGbWZyMmVKaDEwVnAtcFlTLTY2Uk9ZUDA5aGdWa2RVUGV5aVByaEZVLXBYLTFkWGo5RlJzcmdtWGdvcHV0SVJJOGpnRklTTG5DejhKdWR2b0J6OEg5N0xRU3VvekpJa3BEdkZ2Zy1PbFZlb0prLTR4bVNXcnItd3U1OEpxc1JRQQ?oc=5",
       "date": "2026-12-28T21:17:23+00:00",
       "importance": 9,
@@ -2332,6 +2419,30 @@
       "region": "南アフリカ",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaEFLRUJVWVBnT0JLc0doQXNQVzdqaFhVX21OZTNub0NRWlo0NWVrcGZZWmdVYzJTS0dpOE1aejFkeTUwOUNlbXF1THVfT0xQOFVRSDYwd0IzOVcwcW1EX2xpamlyQmF6LXVwZk1BbDhJNnRvSEVDbXFWMVdMajY4cVdhQTc5UFFHNzdIcQ?oc=5",
       "date": "2026-12-28T08:04:33+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
+      "id": "738084d55f749e0c52bc",
+      "title": "An Assyrian statue.. an unconventional work of art that catches the eye at the Tate Modern museum",
+      "summary": "",
+      "publisher": "صوت الإمارات",
+      "category": "美術館・文化施設",
+      "region": "オーストラリア",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxObjliN3N1UGhlb0s5bVNaNDdTbnllUXRmNlBNSV9veDZaWHJOSVNhcUNDcWVaUjRtX3JYa1lsa3RxTUV4dlpiNFlURDc5bzRXd2ZfVmpJTklqVTBiS2FlcjVWZk50dGRwZmM3bG5yajRRdlFaa2ZzM0VQNXpBMHRBNHVqY2JDekdKTnNvUFZ2Sm9oX1JueFRpT3hBOWZST1h3WEp0SzQ4VDkzZEJvS3lRVGVBLWNGVk9UeWJtcC1kTUhGaGVrR0F4bEFZUkpKazBYZ25JNnI5MVFuTWlBY1o3TUtKNFBfVnpkaGJ6bmt2Q0ZCQjZLU0R1QkkyUlFaTDYzaUpsQUduc0tDR3NsbDlzUTZxR2J5ZWgwcjFXa3Nn?oc=5",
+      "date": "2026-12-28T07:15:58+00:00",
+      "importance": 9,
+      "collection_method": "search"
+    },
+    {
+      "id": "0853542a2150f5b6c427",
+      "title": "Von der Heydt Museum marks 125 years with major exhibitions and a 3.6-kilometer open-air gallery",
+      "summary": "",
+      "publisher": "ArtDaily",
+      "category": "美術館・文化施設",
+      "region": "オーストラリア",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMDYtZ2JhN2RJSzBUY09RT0tkVGY3NEVPZEFwVFBIRkg4UmRMaWlfa3JVSGZ2ZGhWcDZGajlWYmhpRThaUEpQTkl5TDVEMUZCbkRuNHQ3TUdpRnZoM3lYejBfMlQxSVppd2FxQmpRZkNtZW4xRjF0Q0JLQ1h2T1B2T1FGMmdFbmZRQzJYYkcyVFkzWUhLZmR3ek1qQ0l5aExGMTBsN0pFajhlYUxzZGhZRC1PMWZwTVdTb3N2Y2hoZG90bExfcmR2bQ?oc=5",
+      "date": "2026-12-28T07:05:58+00:00",
       "importance": 9,
       "collection_method": "search"
     },
@@ -3316,18 +3427,6 @@
       "region": "ドイツ",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUXBVdFZ6ZGFHTWxiVFVZWVRwZkt0VnpKQUs0WFBOSS04Z0k5YnhwQVduOWVuUW5zWDF1VW1zZzRMWU5lNnUwd3FKdTRLeENnYkNUUHRjdHVRUDJ3VzlWenJlUFMtQm12STlSVEo3dV9sQjVhTFpZSmFIS1lQbGZUX1dySnJkaGR1REVqQjlfWXRzTjFLeUhMQ2Q3dTRHWGxzenJrQ2tDbGtMZE0wN1N6cQ?oc=5",
       "date": "2026-12-25T10:09:00+00:00",
-      "importance": 9,
-      "collection_method": "search"
-    },
-    {
-      "id": "c98625041afe1853d5c3",
-      "title": "Museum Seni Rupa Vietnam meluncurkan pameran khusus untuk menghormati pelukis terkenal Tran Van Can.",
-      "summary": "",
-      "publisher": "Vietnam.vn",
-      "category": "美術館・文化施設",
-      "region": "インドネシア",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMUdta3VnRXpPRFVUdmg1M0NLNkJkUWpKR2hyVUVBWmEwd0xGN2d2YUY1TjdhbDV6Y25KM3JERlBtd1hHejc5YnVRejRxVnlhbEFFbzJ1ZC03Ql9NdXJrZ3BzNEx4VmZ6T3VBMVV5NExQS3FUdldIekJrbnZZbmJjcFlLQ0VUTC0xelZ0aVFmSFRWaE14QVBRRzRuYmJma1pua1E?oc=5",
-      "date": "2026-12-25T08:53:57+00:00",
       "importance": 9,
       "collection_method": "search"
     },
@@ -24056,6 +24155,18 @@
       "collection_method": "search"
     },
     {
+      "id": "0a782ae6dea9e6e7eaa9",
+      "title": "2027年春、森美術館にて『世界はあそびでできている：アート・子ども・社会』展が開催",
+      "summary": "",
+      "publisher": "ELLE",
+      "category": "美術館・文化施設",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON1B0b0VkVFp3VjZ1OTRwWHM2MFREOG5xYmNMREFVaEhXMDRQMHRqYnBfOHMxUGZ2dEVYV2N2QXFISVBoUnM4TVkxV1NqaHdUWWFkVFBsdUVkMlQ4Szd1MDFMeG5Helg1OVhfN0ljWk9NM1lLaTVYbWpLaWZZRWowanpLcGNkSXZwdXFpbnlB?oc=5",
+      "date": "2026-12-31T01:04:35+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
       "id": "467512278ed51aac6ca9",
       "title": "2026年に多くの来場者を集めた展覧会は。全国主要美術館の入場者数を回顧",
       "summary": "",
@@ -24063,7 +24174,79 @@
       "category": "美術館・文化施設",
       "region": "日本",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yMVhSYTlvTTdabWQyZlVmWnQ5bVJRYVUzUng2Tl9iWlhpOTdIY0I1WUd0UG0xSVh5dHdzZjBydkdmRC1VN0paOE1XaURET3gwMU1IVmhMOV9HY00?oc=5",
-      "date": "2026-12-30T21:45:30+00:00",
+      "date": "2026-12-31T00:46:19+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "93671e8a5e3b41c21c77",
+      "title": "「ドッキリ大晦日 千鳥＆直美の泥棒だらけの美術館」橋本環奈＆一ノ瀬ワタル・広瀬すず＆横山裕が大奮闘！人気芸能人たちの“ドッキリ×ドラマ×ドキュメント”泥棒バトル開幕",
+      "summary": "",
+      "publisher": "日本テレビ",
+      "category": "美術館・文化施設",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaLTNOM1l1UE9ka0oyanh5NU95NWRtOVIwUWxMRjJ1N0g1OG05RS1IMzRTWTZmWUc4Nl9tTGx4UGh4T3VSNkpybVRUTGtYQlBTb0NRNk1NMHRYeVhpTnlCMkVBYzdEVURreTBycm1aaVlGdnJzc2htNnpPZF9aUQ?oc=5",
+      "date": "2026-12-31T00:19:33+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "2e7fd066e23e4c2aa99d",
+      "title": "『千鳥＆直美の泥棒だらけの美術館』ドッキリ×ドラマ×ドキュメントの泥棒バトル 橋本環奈らは前澤友作のお宝を狙う",
+      "summary": "",
+      "publisher": "Yahoo!ニュース",
+      "category": "美術館・文化施設",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MbU9CQkdlZDlyV0NUQzJBcVF5bzR0V2pUS3lOd3dqQmZYdE8tZzU2NjBfNmhyZ2xCdkFEekd1WnFGdnowS3Flei1xcWxZVFZBNzI2cnhpMXJXZE1uWGFRM0NLRmZCVXgtLVB1MU5HSTAxcFlKTmtmMk1KTXpILVU?oc=5",
+      "date": "2026-12-31T00:00:00+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "019866ebfdedfb4e7105",
+      "title": "朱銘美術館「來吃奶」為何用陰毛創作？ 藝術家首發聲！揭13年前創作心境",
+      "summary": "",
+      "publisher": "鏡週刊Mirror Media",
+      "category": "美術館・文化施設",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vNTh5MTV5akZTMWE1MEp6UzFQZmJlelZVeWg3dHpOM2tjYkNYRTd2ZTg4RFRKNmltTDZkcUk4TDcwZGJSeEN0MkhIQlRFeG0xS1plYlZCdzVHU00?oc=5",
+      "date": "2026-12-30T23:35:00+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "9d2b145b3376e5860ec9",
+      "title": "從「簡明日語」開啟對話！陪伴不同文化背景的孩子探索美術館",
+      "summary": "",
+      "publisher": "典藏ARTouch.com",
+      "category": "美術館・文化施設",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5McXN6UUxMbkZ4OFlDQmdtM3lMdDdaNmZJN3hZek9PQ1Q4Yy1UcWJRTGQ1UUZjcDZsVGlVWlhiZ1pXamNUMU44ZzFNSWs2WmtQaTBKTG5FRzZscVgwTHBV?oc=5",
+      "date": "2026-12-30T23:27:50+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "f298d6ea1140f8e77c97",
+      "title": "《來吃奶》雕塑材料含「陰毛」網炸鍋！朱銘美術館：尊重創作不下架",
+      "summary": "",
+      "publisher": "三立新聞",
+      "category": "美術館・文化施設",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwc3I2TmdaU1VZT21QcFhHNWZKRGthSEItTUNpNlB4bFlUeExzLXBYY1d2djRLbUY1bm5tNV9CUGxMWThaX2RwVNIBTEFVX3lxTE5zUlRmZzBTMHdWQ3RUdkR0UHdDdE42dmJNWjM0ZEVObGdwWTNiSlJ3MjdtQ25la2VFU25ZMWdWQzkycmpSLXhlY3lZNHc?oc=5",
+      "date": "2026-12-30T23:12:00+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "afd9f54cb44a284d57a7",
+      "title": "為何用陰毛創作？ 朱銘美術館「來吃奶」藝術家說話了",
+      "summary": "",
+      "publisher": "壹蘋新聞網",
+      "category": "美術館・文化施設",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qb3plNExCSzNCU0ZaTnRQdDJYQzYyUFd5UVFtSERXalRacEVMSGRVVWNKaXJrTzlvc0NreGRDX21aYTVodmlEeEVvOXNwQ3NtV1JSNE85UFVqMHVYZjJDNzg4dnpsNWJIb3BLZ2g4MThsNmNlRGoyU3BYUzlGQQ?oc=5",
+      "date": "2026-12-30T22:59:00+00:00",
       "importance": 6,
       "collection_method": "search"
     },
@@ -24075,7 +24258,7 @@
       "category": "美術館・文化施設",
       "region": "香港",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVExDc1RmQk85bUVwZUtSWkRKSTBoMnVfVkZLY3hhODVoSTBfbHlkWDdldUNidnBPdm9BZ2ZwcDJRY1dVX2xGQll3bFhlQ3VCcFdJYnVKWGo4c05mSXg4TkJWNUpadWRIRzRkWFg0VTJkX243dTdvN05jeHJYVFV2bQ?oc=5",
-      "date": "2026-12-30T17:14:58+00:00",
+      "date": "2026-12-30T17:19:23+00:00",
       "importance": 6,
       "collection_method": "search"
     },
@@ -24172,6 +24355,18 @@
       "region": "台湾",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcUFFSEZ6bmFkNWVPSk9lU1VFSnhRaFpDNERwQkM4NkQydGNwUWZ2T0xYOUM0OG9WZ19Gb3E0YTIxOWFraFdGZnlZWWZOcmhkQ0NLOGtqS1dRTUtRUFg4bWpPS3I3UkhDaFNYQldhdDFCZXpnUFhIUXhPYlpOaS1EUXNSNFBiQjU5cnRmbXdic3FCcmZQQU1lZmNkVQ?oc=5",
       "date": "2026-12-30T08:10:00+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "e89ba81ac3d363a7ae86",
+      "title": "20人が選ぶ2026年の展覧会60：里村真理（熊本市現代美術館学芸員）",
+      "summary": "",
+      "publisher": "美術手帖",
+      "category": "美術館・文化施設",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rMHBUc2E5clAwMC1LZHRpWDR0R1NTdXFIM1Rjc253bUhJZGVMN2l2VENSdW5LODMyeVNaMHRaYXFoR05RS0M0U0FZU21QcVEyNDB6S1JGQm92ZzByd0Q1bQ?oc=5",
+      "date": "2026-12-30T07:38:58+00:00",
       "importance": 6,
       "collection_method": "search"
     },
@@ -24764,6 +24959,18 @@
       "collection_method": "search"
     },
     {
+      "id": "c5efb00ebce3a5036145",
+      "title": "20人が選ぶ2026年の展覧会60：里村真理（熊本市現代美術館学芸員）（美術手帖）",
+      "summary": "",
+      "publisher": "Yahoo!ニュース",
+      "category": "美術館・文化施設",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwaDNzWjBZVVBNeEFNaHB1MVZLcjZ5SjJJSERjZXh4RVBRSEdnbGhiQy10OGdUdThndjR5bk5pbVhESnc4emNGNVlvc0wtSTlCVzQ3WnZ1cE1Uc1ctSHpxTlAtZ3c0WTdfRk84dm1Henc5aHZUenJ1bFRNbkNONlk?oc=5",
+      "date": "2026-12-29T02:42:38+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
       "id": "d775eff1d457592676df",
       "title": "第５回 裏側の傷まで完璧に「写す」。 | 常設展へ行こう！ 019 静嘉堂文庫美術館 篇",
       "summary": "",
@@ -24800,18 +25007,6 @@
       "collection_method": "search"
     },
     {
-      "id": "9d2b145b3376e5860ec9",
-      "title": "從「簡明日語」開啟對話！陪伴不同文化背景的孩子探索美術館",
-      "summary": "",
-      "publisher": "典藏ARTouch.com",
-      "category": "美術館・文化施設",
-      "region": "台湾",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5McXN6UUxMbkZ4OFlDQmdtM3lMdDdaNmZJN3hZek9PQ1Q4Yy1UcWJRTGQ1UUZjcDZsVGlVWlhiZ1pXamNUMU44ZzFNSWs2WmtQaTBKTG5FRzZscVgwTHBV?oc=5",
-      "date": "2026-12-29T00:04:35+00:00",
-      "importance": 6,
-      "collection_method": "search"
-    },
-    {
       "id": "3d0571a9b774ee7fa1ea",
       "title": "融美術館如何將美術館轉變為公共藝術平台？",
       "summary": "",
@@ -24832,18 +25027,6 @@
       "region": "台湾",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNlBlMWlncTI3UjNFaWdjM0RjRHVuTV9uQkdpREVscHRvcWRLcnF0RkM3MWVGQ2ZNYjVjRVMwRTRNa3ZFR0lVWlV4bkEwWG1RYThWRk9UTmxCU1R6aE94N1hYbWk0NkVuMTBfQ3RYZjhHUTVzUzBRQm9SVjFiT3FRdi1od1NqQ2xxb0NKYjVmWVRoSmlHQ2d6UElTUWd6S2hiRXQ0ZnhEcXI?oc=5",
       "date": "2026-12-28T22:19:29+00:00",
-      "importance": 6,
-      "collection_method": "search"
-    },
-    {
-      "id": "e89ba81ac3d363a7ae86",
-      "title": "20人が選ぶ2026年の展覧会60：里村真理（熊本市現代美術館学芸員）",
-      "summary": "",
-      "publisher": "美術手帖",
-      "category": "美術館・文化施設",
-      "region": "日本",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rMHBUc2E5clAwMC1LZHRpWDR0R1NTdXFIM1Rjc253bUhJZGVMN2l2VENSdW5LODMyeVNaMHRaYXFoR05RS0M0U0FZU21QcVEyNDB6S1JGQm92ZzByd0Q1bQ?oc=5",
-      "date": "2026-12-28T22:04:53+00:00",
       "importance": 6,
       "collection_method": "search"
     },
@@ -25664,6 +25847,18 @@
       "collection_method": "search"
     },
     {
+      "id": "3e6b78b09a6f9b9d646b",
+      "title": "静岡・長泉町の「旧ヴァンジ彫刻庭園美術館」 県が庭園の一部を無料開放する方針 県民から意見募集",
+      "summary": "",
+      "publisher": "Yahoo!ニュース",
+      "category": "美術館・文化施設",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4ZEpLY24taEkxSVBBY2I3UGNzNXZXSDZzeFNvbVN6LXIxR2RCMlBqQkhaWGFCMU5DbjFwOHJsUEVpZVpWZ1RMMmRza1RlZEhDQTRxX1NpZTltTy13UnVNbC1BN0FZQ2xWNmYxeXFJNzk4eTEyWlZVZlpRNjBWSGc?oc=5",
+      "date": "2026-12-27T02:52:02+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
       "id": "ac8ed105fcf70c788a42",
       "title": "展覧会「Lovers」国立国際美術館で、“暗闇に身体が浮かぶ”ダムタイプ古橋悌二の映像作品を出発点に",
       "summary": "",
@@ -26344,6 +26539,18 @@
       "region": "日本",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pbXNtbXppYlhsWDdGYXRxMUxBS0hiakRDdDlHcEY4ZTJ0bzBkM1JHY2x1R2ZtS2hBdU1DZ3BTQkNnOE80OHBxSVpuWmRuNDZTQ1ZqWGg3R2VGQVFvaHhOXzNtUGdJWWpGVzVZ?oc=5",
       "date": "2026-12-25T06:10:01+00:00",
+      "importance": 6,
+      "collection_method": "search"
+    },
+    {
+      "id": "f732b7baadf582701970",
+      "title": "幻の春画「稚児草紙」を一般公開 京都・福田美術館が醍醐寺から購入 1月17日まで",
+      "summary": "",
+      "publisher": "産経ニュース",
+      "category": "美術館・文化施設",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcjZzV3A3TjdaNmJodzc3RkxtRHlfYzhsTGVqakpNZEY2S0QzRnR1LUEwMUhCNGRpc0lLbXRsSUhkdVp4bmNGZ0hHU1BiMDdLMjFLUHNKTW9HUG5vRlJQc0ptU1VNYzVmMTJtLXlOdXlmRzRTd3Vfc2Joc3ZOSWVfSWpCSHZ6NWw4Rzc0dA?oc=5",
+      "date": "2026-12-25T05:30:00+00:00",
       "importance": 6,
       "collection_method": "search"
     },
@@ -44372,6 +44579,186 @@
       "collection_method": "search"
     },
     {
+      "id": "20f2679778e7130c88f4",
+      "title": "Brasil x EUA: por que ainda usamos pouco o patrimônio imobiliário como fonte de crédito?",
+      "summary": "",
+      "publisher": "brazileconomy.com.br",
+      "category": "建築",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX0VIMVdYbzAzMVY5UnlFVVVwakJXNU9XSEt5T1VVLXQ2b3UyZVVwcHMwdWl2SFBoYzRUT1RHYnR1d00tS0FhRVhZMVFPbFVUUnpiUWdWSmhtdHdzTXhpSGl2c2EyaXhTVHEzTVpieDNaYkQyT1JFLWxfdVQtZ1JrQmlmQmlnRG1IVXZiUHhodmFZMGhQUEMtY29BMHNNQVlLVlBTRDhLVjdySHVxeVZIbk1GUGJFZnhjb2FlZ3FLem1DeHJRcXR3TldrcEU?oc=5",
+      "date": "2026-12-31T01:27:40+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "d50a5bdbf012330a066c",
+      "title": "‘찾아가는 미술관’ 성공적 마무리",
+      "summary": "",
+      "publisher": "DWBNEWS",
+      "category": "美術館・文化施設",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oZTRnZ0M3MHZkZDFHNnNhVERYRzRYWVhFanFseXgzS1pjWnlCOHozZXlLNlJXbDRBWlduazl3cmxscTRFckhOV2dfdEd4RTMtbFgxOWFwNzlWQ0piUHZOTU9Yd3BqVkN5?oc=5",
+      "date": "2026-12-31T01:26:26+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "7fc5f9d85f3955667ef6",
+      "title": "Procissão de Santa Luíza de Mossoró agora é patrimônio do RN",
+      "summary": "",
+      "publisher": "G1",
+      "category": "建築",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTklYZjVWeWVZbjlBZFZlTUlteHF2aUQxVE9oU0xGZXVtTmJmVjdtMy1nYXFTT2ZTV1B3UE1fTEdtelpEQmQ0TkFBRVNFcW5xdURCOFAwM0F4NzRzUU1raTZESGdEUXdWTURvUXRxN2ZjYnhyR0dsQ1l5bFNjelBUU3pRSXZ2NG1zSlR0VG42Nm1wM19NRHZFVTNBRnlZX0ktbVR0LUM1djdrb3pSalhzczlfaldWRHQtTzlscWpiZGRYT0twQU9nM0RaTVYtSmJ0c3ZJRGxWVkRKdFphMnBV0gHuAUFVX3lxTFBjeXh4eF9SdGlqYi0xcnhiRUVYZmtFVTZPU1NqVndRdmZaZWowdGJSQWYyWlI2aDlEWnhkQms1WHpTUTlyQUI2XzBmMGJZXzRKZzZOdkRlRnZyVFlZWlhyd3RwNmY0RGIyaXh3LV93Wmd0M1VVbVNTS0hMdXYwMF9VV3FVNUxZXzZEOEVMS0Y1Z1U2Nk93cW80MjNKTC16SDhyczlBUFZRZ2hEZWFXUnVOaDRRdFBBSkVWYkJkQmd1MmRfbl9RWkI3c2dUNC1ZU2tjOUlmQ2VHQk53NV9VQWFqbUR5SWdjQTF0RUdoVmc?oc=5",
+      "date": "2026-12-31T01:04:52+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "523619d945da90909432",
+      "title": "El Museo de Arte Contemporáneo de Mataró define su plantilla 2027",
+      "summary": "",
+      "publisher": "boletinbien.com",
+      "category": "美術館・文化施設",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLVZ2Y1VfOEN5UFBRLWY2d2p1VkxZMmd3UHctSmtqYWNOeGlEeDdxQTUxSk9fd05rSjEzYU9FNllQb0wxdUhzcko4V0ROS3FPY08wdnU4VFRxZmRNVnFuZW9faHFuaDVMZUtFR1JzcmpvNUtpS0hRUjRoaWh3S0pVZmljamZUNUlPTERkSjRuZVJOUlA4MWVrX1JuclVWejQxZ2hqMEphWDFqd1VIRHd4cnln?oc=5",
+      "date": "2026-12-31T00:48:47+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "e1c819f9f5d9c8e53c38",
+      "title": "정비사업 중단-도시재생에 1조 낭비…서울시 \"시정 달라져도 견고한 주택공급\"",
+      "summary": "",
+      "publisher": "뉴스핌",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kT1lNbWZqSjVpMUVRNHVHd1FKd0FPWUVER2kzSEtlbXV4OUdyQjV4RW96eGlMakhwVVZmbTZfNnpJM2FBMzdyamc4LWREZFJxTkFCU1REYldDejRE?oc=5",
+      "date": "2026-12-31T00:35:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "574a30aae32b4ed820f7",
+      "title": "El Templo de Arucas vuelve a sufrir un ataque contra su patrimonio histórico y artístico",
+      "summary": "",
+      "publisher": "InfonorteDigital",
+      "category": "建築",
+      "region": "スペイン",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2UtZWZUMzdMT0F5NlUtU04tY2xzc0s0RkVEZGhfSlFfWHJyX0hIa1d5c3BZUVJ2Wk5mZVZpLWtIVmFvTmExcTc2Z1VyZ2lHZzJLQnJZR3pRQ3p2bU9GMFJWVjVhZkVvVkI4djUyUl9NLU5JT3JNSTY1dk5LTGd6WFA0VVhMSHVyVzZPT29lMlJQQVVUa1ByZDJfaUlsaFBNOEdSYjBkbGtIT2VxOXFpckhLLUQ0djFjbHRtZGpsNE85eHlZdEI4?oc=5",
+      "date": "2026-12-31T00:26:11+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "2a72fd0d6f32bffafc76",
+      "title": "원주 봉산동 주차장 39면·소공원 조성…도시재생 마무리",
+      "summary": "",
+      "publisher": "연합뉴스",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KRGdfZXVQV284X0htYXM2eHJ2WkRsU1NIWFAtbzl5S0ZsSmEyc1pHbFlwSDJSbm9KZ21RZ0t0aDhhYTVUMXI2V2NJMGJLb2pjTW16U0VVUEZVZlHSAWBBVV95cUxNMWFvNU1aZEtQOW1kS1NvTkNMWE15WTE5VHJtM3VwaVhWTzg1ZzNtMjlxUjFndElKWHdDWVlZd0p0UFNVUHpaVGRfdGNCczJjQ1pESUcxNi1zNmw1N1dHQU8?oc=5",
+      "date": "2026-12-31T00:24:18+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "9cf6dfc0b99681df7809",
+      "title": "中國兵馬俑莫斯科展出 237件文物亮相國家歷史博物館",
+      "summary": "",
+      "publisher": "巴士的報",
+      "category": "美術館・文化施設",
+      "region": "香港",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRHB4OWVQYnlCQ1Q0NWc2M3YtbUx1WXYzVTN4M0ZONUwwcTVBeVJKWFAtdDIyQWV0V0w1YUktX0JGclpmem9aQXhIZFJMVVdYcDJFV1JZVG5RSWJlMmlqTDRBaHhYcTZzZmZfczFIZkhSTXRhNnBzQmg0Wk5EYnFaVG42YTh4NmplcWl1VHJ4d0l5dUY0TjA4RkdkZ3RDWE1HM3RWcWxDVl9HWnRrY1IxSlYzYlFOaEg0bnlrT2tIZngyR1FuWmFYMlZ4QWY1REZaemtlX3VoRXR5ZjVCa1pRRThBWk54ZjJLc3Z0NlR6alY5XzVXOVB0eGZTaER3M0RLeFFxazk1aEZ4WDhPdzdySkdBQWdQQXJZY1Q2LWdMQmVaSFFQS0hJa2g5b2Vqb3VBOU9jWGUyeF85a1dXa3RuS0VVYm9Mdk1JQk94RE9ONnJLUWV2REtyZXQxeTY4Mnk1c3FHVHlBQQ?oc=5",
+      "date": "2026-12-31T00:15:54+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "ed515b7966046d3aced9",
+      "title": "Patrimonio Immateriale UNESCO - S1E16 - Suono manuale delle campane - Video",
+      "summary": "",
+      "publisher": "RaiPlay",
+      "category": "建築",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ3MxNnFTenY5WThLSFdxeUltbHdoc1FnSG9GUWg3UldUbXdocGZ0LTR5WVlfaGFrWV9jUWtKTDlSaEFyX3RKdlVLMjFreVF3cnpxUEJabk1sdUZ6eTBwaWhBaUM0LUhNY2RwUE1fOWp6NFljYzNKYmFDQ0xJNHVPdHRZTk9GVGd5akViQzlBUjQxZ1JRTEdNUU5JS1lacXVRdmFDTWNXeEhwYkFYbUZQTlNiS0pmWVJvZ0lFd0JrTlBFaHNJTGtSZGlkQ1BoWl9UY0xPUXJFZHFsaUZpNjJVZU5ES213Wk00QUFkc3Bob3dXcFZTbEg0RnNR?oc=5",
+      "date": "2026-12-30T23:16:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "9f16948dc61ff2edcb07",
+      "title": "Non più “mummie” ma “corpi mummificati”: le nuove linee del Museo Egizio per raccontare i resti umani",
+      "summary": "",
+      "publisher": "Finestre sull'Arte",
+      "category": "美術館・文化施設",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXl0MkI4X29RV3BFeWQ1V3JocjB0ZEpKNUtGaENNUWE0d2JJZVdlX3Z6eUp3eUhrNU9QbmNRNVBXMW9QWUdNLWs3UDJMRUU0Wjh4WDFxZHRmVHRnT0FZVEdHMmtxZkNMTEJJaHhLMi1fbW12UkFzUHBrS09NTjNXd0VkTVZpc2ZZNnpDQlBVeDJvWnFMendhd29QMW1wM1oyeDVycnhoT2d6VUxhQ3NCWVdVX3Rlc0lZaHYxcW1McDBLclhDLWc?oc=5",
+      "date": "2026-12-30T22:50:37+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "61e3b8986b7706d3cf25",
+      "title": "원주시, 봉산동 주차장 2곳·소공원 조성…도시재생사업 마무리",
+      "summary": "",
+      "publisher": "원주신문",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xMlhBYlB6cUJuQXZBRGNWS2l4RzFuVFF3Wnk1d0tvRF91OEhZQjAzTzRvSnZfRkQ5TEZDYXM4R2EtemNZZDdxeE1KYlFvRUtpUDNLcmhySkhCZEFMUEd4bk1YTHh4RktK?oc=5",
+      "date": "2026-12-30T22:49:54+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "44c2d63a1f91a7fbe964",
+      "title": "Fátima sanciona lei de Isolda que reconhece procissão de Santa Luzia como patrimônio cultural, histórico e religioso imaterial do RN",
+      "summary": "",
+      "publisher": "Blog do Barreto",
+      "category": "建築",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNM3QxbTJhSDZ6dGo3V3pTZ2ZkcGVNZWFMNWN4SEtSUWVWSUIzbG41cmxxZE4ydzVhcXlxTnVibHFmVnJCUFNXT2J3eEVJNHFKQUtONllmNElwWWl1ejk2Rm1pRjdydEVNVWt0M3dvNkRsMFJnVGFCdDBKb01hUkhlSXJFeUV1al9yV053czhaVFdZQ01JODZQV3FXdHZGYldZZkg1aUExbFRudHk4Tlc4Z2FaU2MtX2tnbU9MdkVfR0s4THlTTGc0WVAwOHZ4bHBjRkFHWmd2TzhCQWsydTlCOVJfVUxIWG9aOGpILXMtZmFnRlE?oc=5",
+      "date": "2026-12-30T22:32:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "960efea00b6e70f4cc7f",
+      "title": "Nuevo museo privado de Madrid: la cesión de Carabanchel a Sandretto Re Rebaudengo revaloriza el arte contemporáneo",
+      "summary": "",
+      "publisher": "Merca2.es",
+      "category": "美術館・文化施設",
+      "region": "スペイン",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUE5XTGd1SWJHdmVKSl9ka00xZHowVmZKV24tR1BkZG5sTHh4aFlmNTBHMDRlRi1DMWYwX3c5enNCNmhJOVlabFRjT2U2YVI4X1QxWlRFeHFfUTVOclhBZVlGVDNrUUtUV095Yjc3alBMZjdXalhWRHJqbGxvY3M1c3h5RWk4by1ndlFz?oc=5",
+      "date": "2026-12-30T22:30:43+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "9c0590ed721127b84d8e",
+      "title": "Musée des Beaux-Arts de Reims : réouverture fin juin 2027, chantier ouvert gratuitement les 9 et 10 janvier",
+      "summary": "",
+      "publisher": "Arts in the City",
+      "category": "美術館・文化施設",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYUlsTzFjX3pfYzBqVVE5eTdWY21DRE9hdF9HYmphaU5zTXluYzFDZmZqXzJRM25sR01CTWlKa1lWY0t0ZS1FSnZyN1oxVlpWanE5RG5lWUItdVhqbVg5ZFc4TmxmUlItNDdCLXpiaVdyRXZPdjVOUG40cnEtUWY4S3c1WmNaajc3YnJNOS1WXzNKYkE0ZHltcW5QeDFsMHY0Ulp2TmVYSFY0SG9BUEZXTA?oc=5",
+      "date": "2026-12-30T22:30:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "9ee33da59583efb2bd82",
+      "title": "Biennale di Venezia, le sculture americane sono ancora bloccate nel Padiglione USA",
+      "summary": "",
+      "publisher": "Exibart",
+      "category": "芸術祭・ビエンナーレ",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTlZTX3ZmdXNtVUdSVTVmZWtBWDZ3NHZrQ0VXdFV0ZE1FTG00RDZ0UEJhV0FDb04yMkF1UERYQ1FubDRmMS1kSWFWWWpZWlJaWE9DSml1RlFyZ1VFcFlKS2dTb0NEb1J6SUE3TjVWbmJaclA0NVZxeENuNGNoTXptRl9GTTJkTnJPT3EzNEVnTkhwVV94d2o5cTQwRW9aXzBGamlYQmVoNzk2V3Y1NXpwWEtCZmVSRjVxY01SatIBvAFBVV95cUxNTlZTX3ZmdXNtVUdSVTVmZWtBWDZ3NHZrQ0VXdFV0ZE1FTG00RDZ0UEJhV0FDb04yMkF1UERYQ1FubDRmMS1kSWFWWWpZWlJaWE9DSml1RlFyZ1VFcFlKS2dTb0NEb1J6SUE3TjVWbmJaclA0NVZxeENuNGNoTXptRl9GTTJkTnJPT3EzNEVnTkhwVV94d2o5cTQwRW9aXzBGamlYQmVoNzk2V3Y1NXpwWEtCZmVSRjVxY01Sag?oc=5",
+      "date": "2026-12-30T22:12:17+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "bf7d5bda6bbf896ae426",
       "title": "Rosa Castells: \"El MACA garantiza que siempre vas a salir del museo siendo una persona diferente\"",
       "summary": "",
@@ -44380,6 +44767,42 @@
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUUxJYXdVcmpBNW84Nl9TVnZGZGo4Y2ZMWm9wbDV2aTMtTDJubjlCUlpRN1JZcnZJUGIzc2xTUEUxbG5GdGxpZkZGbi1wam1oaUxkYkVYYTVFckcwM1ZCOS1TYkJQbm9hbGJQc2VoNFZiLWlHM0dPZjhaa1ViSDNHdVZhVUZtcF9la2pRelVONEVoeVNRaDdydUN2WmdqZnNrekc5c1NFT1dhaU9nZzZRMTNRbHllcnV3M0hmOVA1b1hKWDhYRU5lbmVrNkV1U3RVcndSd01wN0VTejlJQVRmRnhsV1lhLW4zT0wwS3pPR0lkNFpRbW5R0gGLAkFVX3lxTE82N0ZSdW55WkdicUhIcmdxV1FYdzZZdkRWLVFXQ3kxYTZLZHVMNzk4d09CYW05UVozQm9rbE4zVDZmV1RfNjlSaW1EQ2xvVTJBZTBsWlJjWXRYbk9vS1VlVXdxa3VLMlNtUmhUaWMwN1FUVnpNUU0wRURuOEFoOUNkV2lfbVIxdzJPOGY1X1poRDQzTTBwN29RbWs3NlFEM3U1dURvSWlFaU9MSVlrc25DdVZQcmx3bDhYUnV1RUduY0Vtb2c3c2pZb2VfbUhqS2xTSkEyeEs0cHdoLTVGRVQ0aG9hS0F6Ulo4SnVoZVhYZTk5QmljT2RLZW1UUzVDLVVsREE5OWhNTzBZdw?oc=5",
       "date": "2026-12-30T22:03:56+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "d36c88ae242f0196aa80",
+      "title": "En Lviv, planean equipar un espacio público cerca del Museo Shukhevych por más de 8 millones de UAH",
+      "summary": "",
+      "publisher": "pragmatika.media",
+      "category": "美術館・文化施設",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQa1V6LU5NTFFuQ1pvUDd3eWQ0MHhJMEZ4LVIzTjVvZmdXVnRUYjN3c0NSNzBINHVTU0U4SFV4TUQ0anMyQmxYUmVMNEVlOFZpTXZEMHZFcllPSjZ5eXJhdlo5NnJXQmt0T0xjWE5QcFQ3VjZUeVpvZ0UzZmJOcTFIYVg5YUJuQVVrSXRITWdocjB2clBnZWtlRjFrQUhWb1ZPY1dVN1pzdWlqREVsYUs4azdKSHd4Y1R0bUxZSXhzczJxYWNN?oc=5",
+      "date": "2026-12-30T21:49:17+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "ddb3bc064dc52a50c4ea",
+      "title": "Galería de Rehabilitación de Alquería / mmarq arquitectura y urbanismo - 17",
+      "summary": "",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "スペイン",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPWlN2clpqZTJnVExzTTRrODFjVGJBckw0ZDFCZkRZRWFaaGZuNEZXRDdsalpteTl4ZXhyQVBQWTB3WFRyTkk0ZEw1OHA0WDNLWjlBV0NqX0tEa2stQkotYTlrOVNla3BqMWQ3cnVGNjd2eDZjQkhDVnQ2UGtOVXYyRC1sLVZpWnZLeHNYc3VKNENaYnc3a3dlWjY5NWhkZEJGblJLZXBadWVOMUdKS0RuQU5MUm1qRWpfY0oyd0tUR3EwNjktTzN6eGV4LVpOdndYREV4ZFIxRWNoMS15ZWhMQ096allOcHRROEUxcngxRG5RTXo0aDQwcTc1bHNub2JrM2ZKV2l1MEJKc28yS1JUNVdIVlNvejE2ekpvMVNGTWFIZw?oc=5",
+      "date": "2026-12-30T21:43:23+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "87261503bd6835b37214",
+      "title": "Museo Mitoraj: l’arte invade Pietrasanta",
+      "summary": "",
+      "publisher": "Giornale dell'Architettura",
+      "category": "美術館・文化施設",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNV9QeGNYbXhZd040WG1rX3F6a3pPekt1X1N1d3pfakt2ek9QN3FjZUt6X0JyQndNWEp5c1ltSERva1FWczdZZmZQZ1ptaXJuQzJmNnJVdllUZ3dxMHdReW50UVZRcFNzal9Fb1ZXY2JhZDdoNXFmOElzQTJ6NnpGQTVQdEk3dWsyN0RhN2Fva2FiZTA?oc=5",
+      "date": "2026-12-30T21:33:03+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -44420,6 +44843,18 @@
       "collection_method": "search"
     },
     {
+      "id": "ebd8efe1736fdb807a58",
+      "title": "天津站“站产城” 融合发展片区城市更新提速",
+      "summary": "",
+      "publisher": "天津日报",
+      "category": "建築",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZHZ0Rlk0R1F4eUdMVWhFOEFXVV9IOV9temptNW5ja2kxV3hEMW10VVRDT0d6YUxoSWhWVGRRaGZQSzA3R01xdU5kLXZFMUdwNlRlOHp1aHBVMFIySHFwNHVZc3EzME9jdWZCM29GZWlydVM1ZUlMRUNrbkVydnE5Tk13?oc=5",
+      "date": "2026-12-30T21:07:48+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "a77370e329f54f1b58c4",
       "title": "São Cristóvão celebra 437 anos de história, cultura e patrimônio em Sergipe",
       "summary": "",
@@ -44432,6 +44867,18 @@
       "collection_method": "search"
     },
     {
+      "id": "184bc2fb494230f675ec",
+      "title": "공항 안내판이 시를 쓴다…시애틀미술관, 1월 13일 '송 사이클' 1년 전시",
+      "summary": "",
+      "publisher": "시애틀코리안데일리",
+      "category": "美術館・文化施設",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Tekd4c2prTWFuQjFucW9zNFp1czRzeGpOYlJwMjBGczJWa2FrRHFnQkZPbTBxZTlTcWZ4QWtNSFRNbzFnRS1VWmozMzZrdXQ0aHM3MG13WEFlZEhDY1dHS1lfaEN6aU1FVTVxU21zNnTSAXNBVV95cUxPTmU5c3hRZVNVc2FCZkhiUHR5SHV1WnBYSUNOZTBjV1Y0MVptR1JtZ0xNQ0JsMUhyQ1R6OFJZVjdySGgwSDZNc0NZaHhzUzRQOHZJSWdiYmRsY3hvZUsxV0JLdkxwSmlIa2VJUjk5NEU1M240?oc=5",
+      "date": "2026-12-30T20:16:35+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "8ebf79648a9ac899684f",
       "title": "Retrospectiva 2026: SEA encerra ano com avanços na gestão pública, modernização de serviços e fortalecimento do patrimônio estadual",
       "summary": "",
@@ -44440,6 +44887,18 @@
       "region": "ブラジル",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPb3pBbDR1NW81UnhiY2paX21sd2twUHFSOWJVbXZyei1idTFEcTRvek5mLXZhMk5QMTk3cnd2eEc3c2dpS1pwaTZzU2Nrbmt4SnBxNF9NSE9INEVsbDJTYzg1ZkNmQ1d1dnRrWG5OQnhaeWVHSWpCQ3NjZWFKbHJyQzhLdFVKVmNiV2VJaDRfSWVFNEdyNW93Vk8zVG1HVTNIQXRsdDRiZ2tMVS1UUlRSX3lNcmtqMVI4QWpmTlVONVFJYWwtNWxJOHdxR2ZXb3FOVGVBa3l3aEcwdEQ0S3V4VmZwQTBjc1NXRi1vZmxB?oc=5",
       "date": "2026-12-30T20:03:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "160311699981e28bbd52",
+      "title": "El Museo de la Ciudad cierra 2026 con un año de crecimiento, patrimonio y encuentros",
+      "summary": "",
+      "publisher": "La Pirámide",
+      "category": "美術館・文化施設",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQjBwNWQzTE5NdW84Z0FyQzhuUVBmdmNLTFJLV3RyTzhDRW9XNVdSVmNHc1hLM1ZJcmZFNnlVdFN6OFZOb29DdkhGdTBrelRDYUlRb3ZvVEYwYllqc1FZWDFuWTBaSTgtUFptb3d6Sm4yQ3lrN0tmRGdDNENEeVJUTVgxZG5fT2ZibDdQTDJaU2xWTXBJbnFCbnhUektseFRxZ2RNbnZ1VHNDdkw5anY4aVNXWVpONWVXU1pzZVZxTl9veUFaQ3ZSaWN5ektZemhZQTZB0gHYAUFVX3lxTE9XalpINVpIUWJEMXdPdUVBTTFmX05qRnNEcjNacE9hblNDaFFKTGtLckFRVXplU2VsZVJGUmNJeUdxY1drSzdTZVNxaHRTenRRYkhDb2RtSnZ0eEtlNnE4d2lRQ1l2eFFMTWtwcl96XzhTRmhCcmI3SXdkUUk5UWR5YTA0UWs3Uk5oczNOVHJJdVNDYmFtQldOdlZvamx0Sl8xSGdDUER2TThFOHVhb01ybzlsdWFPa25TZUFDQ0JXVUJ0VjhEc05laERJaFBZTFpzX1NKMEtkeA?oc=5",
+      "date": "2026-12-30T20:01:09+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -44476,6 +44935,30 @@
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONUQ1Vm5JalRWaC1JdHloQkozSlRJb2ZhTGxrYmc3d194ZmVRREtUT01EZlNzM0FEMk9nZ0t6QzZ2XzlhMlp4X1VnY0xqZFZyaWVqeFZnUmUwV0wzRFc1Q185djFfdDhSMDdubE41YkZqLWJvc1d1aWtCT3FHY2VtWHNLOHBLRTRsZlBMYzJkVkZtYk9YSmdMMlRPcTljU2lJa0ZHN2lJR0I5RF9qVnBSaWhHUER3Z3NWQUQ5VExkckpKTm1aY0NyZEZJRFR4MnNIellzenRlc3BSMG93OXNFMzhUUnliUkoyd2VxUms1RVphQnVhelJQQXRmamJsam9hVmk4VFZR?oc=5",
       "date": "2026-12-30T19:32:05+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "77f23de80966967c5d45",
+      "title": "En Allemagne, un musée invite tout le monde à dessiner sur le sol : il s'agit d'une œuvre participative d'Ei Arakawa-Nash",
+      "summary": "",
+      "publisher": "Finestre sull'Arte",
+      "category": "美術館・文化施設",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNN1JnRnhWZjFCVjBiWHlVa2xrMlhuS010a3c0b3ZKRFFNanl1d0ttb3VOWnVrN1ZfeVhuZ3p0N0dkTW1tV3U1eU16eFUybnlhNFVYYVV2VFgyZ3hmUW5fTTJVSmRua29YTzZLLURCbDlaR0dfRWpkSllqRVJjNTdsR3NoNnA5ZkZ2WmZOZFM5NFU3TGZBbkRjRXB0YUZYUW9TSm9ZaV9wa0dXMzNmZzlqOFQxT1VTR0ZENG1VZ21Vc2ZnLWhfT1VacUJNOXM5YTNCSHVwWFo3b3M2YjlRMEN6RzlXMFNUei1GVWlVclYzaHRJNEdldXc2TmtzU19rREVhb0JN?oc=5",
+      "date": "2026-12-30T19:32:05+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "7ae7e71314b815ed19b9",
+      "title": "La provincia puso en valor su patrimonio",
+      "summary": "",
+      "publisher": "El Tribuno de Jujuy",
+      "category": "建築",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSEJNcGNYeGYzS21HS1VWanVEX0pXSU8zVmt6RkVRbVpfS3lrUVh2Y29BMDlJeV9udlZkX0pSQjRhSnNCajJmUDA0VjRuVlFETzNHSFhXQV9MTXNFZ01PVkdFeXJqckd3ZTBqU3NlTk5sSHZZUnM4NEFQTVpiRzgzODBSLW5yYTE2aE9YUU5qSVZ0eTh2RkEtNm5XM1UycFNaM0U4N1doS1lYa3Zp0gGyAUFVX3lxTE5Xanl1TEF5Vk5VZnFwaVlQcXlNU1ZqUnVCcDFaTElWVUNZc3Z2cEVxazE0bjlCRTk5S0pLT2R3WUpCbHBSbEttYVRzVTB1UXNTbHBYVll1R0JVR01qZ01OZjBGc1pyLWdrVjA3NUVHNW50alNUeGtKdS02Slk3VDdpbUQxR0xGTXBCMmtRQmViek1XNnpGdWpRVGlhUEZxWUZCdzJlS3BhNm9IQlhWYkpVQUE?oc=5",
+      "date": "2026-12-30T19:18:13+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -44524,18 +45007,6 @@
       "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xRmlMMTlFNVoxaU1wajBxN3RpWlhMUW9tYU02OWRQNkR5ZVJQS3FmZ2RkNUFTVlE5c05ZNGJ4alliVGNUVlk2UUd5ZXRHRTRqalNtUEdQc1o4bVBlNzg2SVUtaS1NSDFzb3lIbmxQUGFMVDhfNnZ3R3MxUi1QUQ?oc=5",
       "date": "2026-12-30T19:01:57+00:00",
-      "importance": 3,
-      "collection_method": "search"
-    },
-    {
-      "id": "65b06f0b36df73d618a2",
-      "title": "Lyon. Des visites en famille au musée des Beaux Arts",
-      "summary": "",
-      "publisher": "Le Progrès",
-      "category": "美術館・文化施設",
-      "region": "フランス",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTViTzFySXF0SmtSTl83azZkVU80a1lLZEZGejBhc1ZucjQzR3JGam1wMjBTbGFONkM5aHdlcFRiSjFDY2lTY0FZR25IZmZTMWNqb1hsQ2dfMXhYeURyTHNadkdvYnZXYlZGNVJYQzU3dDR5bnZGMjNwaTZLekZCZTM3TFdQWnlOcHpLSXFMc2JqU1Q0T0FweWJMXy1jUlU?oc=5",
-      "date": "2026-12-30T18:59:27+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -44608,6 +45079,18 @@
       "region": "フランス",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPYVh2c3d0aGNxdEpNaURvODBEODNKZG5KcU5UREhDRDh0YnZhUGlZODFoelhOZXprUUJpMnAwdGNVNjY1cWx1XzJiYjJtMXlIQm1HUzEwd0ZGank5OVhRNWlyUmlpb2FnVHFRWGVUakZSVk5ZN0xFemxydUFaajdhYmFuTFBGVzVMempjaFQzOTBQRVE5Y201QXRqUW1aZDJ4Zzg3MDVKaU1SdXhUMVloT2JaMzNGSjVwYkNJQ0RxU2s2NF9tQk8tZXBHNzFkVHFqOUtNZ1hRTk4tOTdyeXJCa2s2ZUVsT1FRWTlzYzVybUo3RjZPYnRsSU5JTQ?oc=5",
       "date": "2026-12-30T18:15:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "66aebc9dbe5fee4a82e4",
+      "title": "Exposições em Goiás batem recorde de público e Bienal leva 34 mil pessoas ao MAC",
+      "summary": "",
+      "publisher": "Tribuna do Planalto",
+      "category": "芸術祭・ビエンナーレ",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMU1fZWlSM2pwcDZQTnN1SGllQ2I5eDNjTDVTOFJCazhQaGVjZ0NBdFdyZ2R0MXJYQW1GZzgzVDkwOG1QOHB0WFZIdF9LQlBaRHQ3WXdBV0pMeEZGQ2FlQkU0cGZWYk9pU0paV1piQzlOV1FjMTZQamFlekZ0bmV6VGNibEhyajFEcVJZOW1R?oc=5",
+      "date": "2026-12-30T18:00:00+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -44703,7 +45186,7 @@
       "category": "建築",
       "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLTNoU2RGeGJOWE9SZFE2c24xeWZFZnRMN3hlTjlMQ2Q1RW5mTG1vZ0NURzV1QW5JSmo3X0tWdHdzN0k3VzRGeHNhRnlsZGRZZElLWjJremVTUXRzX1NLcDN6YmNPQlB5eFppVG1ncDZjSkJPLUlGaU9nUXFaV1RVdFBndXNzdzl4akJ4WXVjYng5TWx3N1hLd3cweV9jVzd1V0VYY3Y5UU01aUhkTmEtUUV5dDR1bHdKQ3NnbnhndnR6NUhud0ZRNG8zWWJ3TkU?oc=5",
-      "date": "2026-12-30T17:10:33+00:00",
+      "date": "2026-12-30T17:11:04+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -44716,18 +45199,6 @@
       "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZGowNFB3YlhaUmU3dEltVlp4VTIyekR1Y3N4Zk5HSWFzaWduQ29Ld1RWY0RyZVYxZHJmTVQxRGRHZmZ2TXVnTEdXbnhZUkFBMXRDbXdacHktWU1Da01iWUI3OVVlWXdpd3pHdVN4WDlOd3E3cWczbzc0T3Ntem13X2dCU2M1R2Q4eG1VOU10dFJZbWg4WktNVVh1NlJMa1BJZURGTXhoUFBIeG9rZUVKZXBmV2oxS3Z0VmNWSEZ2dWV5TC1TNk1MTml1SVRjTmlRVElUWUxn?oc=5",
       "date": "2026-12-30T17:04:39+00:00",
-      "importance": 3,
-      "collection_method": "search"
-    },
-    {
-      "id": "58edf9a3db1d6a49133a",
-      "title": "Haut-Bugey. Plan local d’urbanisme : l’Agglo fait la chasse au foncier dormant",
-      "summary": "",
-      "publisher": "Le Progrès",
-      "category": "都市・公共空間",
-      "region": "フランス",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdZbTdsR1pMUDh0WHdSRlI4OW5OejgwWWJYN0lZTnZ3eEF4SGU1WTVKc1pHQ0VJNjlOd1k4RzMzWUpIa09NTlJJZWVKRzJKVk1HNWNWZ2NrZ0UtYzZkUHpkeld2a3U5dmxEdjZha0pmS2FpUjBzWE5adi1CMUpvdS1zck5xNXF6eGNCMERFZ1dWOWdramhyeWtlb3VUYUF1Qy1wbWRJSDhqS29PeGc?oc=5",
-      "date": "2026-12-30T17:01:41+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -44768,18 +45239,6 @@
       "collection_method": "search"
     },
     {
-      "id": "aa2afd3a9ad920af8872",
-      "title": "Voiron. Au musée Mainssieux, peinture et musique se mettent au diapason",
-      "summary": "",
-      "publisher": "Le Dauphiné Libéré",
-      "category": "美術館・文化施設",
-      "region": "フランス",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUnhmcXo0WnJ2VHNVWEhWa2xoTmhtWENiZFhUMi03WENRQUNzU3VtZGNSQ3N2UU53YWhaUnhtRU9sTlVtaTZKN254OHFKY3ZyVE9LT005ejBwSmExZW8wTlpVU09jaTNmTUQ5RUd6QlFBMVdTZktacU5XR0NCLUtwQWEwYjkxSFBrb1FrQ2FVNDhYTk53anhwRlRvcEZQbE1YV2JYTk5SV1Z1NjhnX3V4SHA2dkE1cVU?oc=5",
-      "date": "2026-12-30T16:56:25+00:00",
-      "importance": 3,
-      "collection_method": "search"
-    },
-    {
       "id": "24eff16a8debe699171b",
       "title": "Cuban Artists Respond to US Bombing, US Pavilion Stranded at Venice Biennale, and More: Morning Links for December 30, 2026",
       "summary": "Here's what we're reading this morning.",
@@ -44790,18 +45249,6 @@
       "date": "2026-12-30T16:54:52+00:00",
       "importance": 3,
       "collection_method": "rss"
-    },
-    {
-      "id": "87261503bd6835b37214",
-      "title": "Museo Mitoraj: l’arte invade Pietrasanta",
-      "summary": "",
-      "publisher": "Giornale dell'Architettura",
-      "category": "美術館・文化施設",
-      "region": "イタリア",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNV9QeGNYbXhZd040WG1rX3F6a3pPekt1X1N1d3pfakt2ek9QN3FjZUt6X0JyQndNWEp5c1ltSERva1FWczdZZmZQZ1ptaXJuQzJmNnJVdllUZ3dxMHdReW50UVZRcFNzal9Fb1ZXY2JhZDdoNXFmOElzQTJ6NnpGQTVQdEk3dWsyN0RhN2Fva2FiZTA?oc=5",
-      "date": "2026-12-30T16:46:39+00:00",
-      "importance": 3,
-      "collection_method": "search"
     },
     {
       "id": "646ff8dcdd4de3694ec2",
@@ -44824,6 +45271,18 @@
       "region": "ブラジル",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWDhMWWM5cE56ZmE4TEo0eFFpZjFQcE1COHVvUl9MWExNRmxMR1c4Vzhock5uY19FemxDSHJUeG1zeVlhal9CWFlaRE0tM1N1dzRva0hCU2ptN2J1aWJTSVNES0NvbWFINnBOdkNUR0VxWDFFb1dIX3BoWU9GZzhJU1ZESWNhbVUtSW9YeUdlZnhHWFI2QU9OSE11bG1MZGgyU2FsTi1PaXhvZFZJdk9WStIBuAFBVV95cUxOOXRMYzE3R0N0VFdWM0FWQ0ZGWmRiU3FReVFDaFQwQ21zWjF5bGtoelh6TUhtVWRRNXVjeHp1VVhyTUp2bHR4TU55RjVvRU80OS1XSV9RampYNklwQzNrRnYwa19kNjZwRnpJR19MbzM5d0NDQk1ocFZjTmo2VU9wLUdjaENyYUR5QVJXaGQxanBBdGQxaWlVLWItbktXWkdkeXc0elh2STZmZ082TzVVXzdsN0NWSjNr?oc=5",
       "date": "2026-12-30T16:33:51+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "9596b7efdeb6d912e0a8",
+      "title": "Patrimonio Protegido 2026",
+      "summary": "",
+      "publisher": "Comunidad de Madrid |",
+      "category": "建築",
+      "region": "スペイン",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vZ0tVcG1Fbno4cjVPYkRNQW9QODQwNFlZNVNxdGRJSjZBZDlEZ1hBcVhJRGp4SXM3X0ZuRGlIMnl5clNQb3J0RU5pV3RyTTNKTlpvXzVqYjJqdEc0VUZMRTFud3dKTllRY3MwZ3VGMVpieWpMUTJmUzlLWWtkRG8?oc=5",
+      "date": "2026-12-30T16:33:41+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -45297,13 +45756,13 @@
     },
     {
       "id": "b34f01ba5ca5fe9d1a5f",
-      "title": "Cofalice: Trasformare il patrimonio del Molise in sviluppo , economia e lavoro. Nel 2026 oltre 4mln di euro per turismo e cultura",
+      "title": "Cofelice: Trasformare il patrimonio del Molise in sviluppo , economia e lavoro. Nel 2026 oltre 4mln di euro per turismo e cultura",
       "summary": "",
       "publisher": "Informamolise",
       "category": "建築",
       "region": "イタリア",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdzNQR3FFMDRRaWQ2azZwRzFicmFfNS1MdlhTZlFSZkV6bHNiR0hGMGRyVGZwa29ITHZWZ3BWaV9SRXJmR0EtRmpuYkZoYUdzaVgtd3ZQb0tPeWNhMlM2WHhQVW5HcTBVWUU0WWNjc2dLV2Q2SjhHWjdfa0VQaTlUQWRYX1BPMm5FOVZRbzBoZ3dTUm9uc3V0cllEcG1ZZGdhd1N5T2dUendjdUJFbzJRaWtLcWtWakpLSXgwLWhoaDdhNU1Ib1pFMHZR?oc=5",
-      "date": "2026-12-30T13:06:08+00:00",
+      "date": "2026-12-30T13:06:10+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -45351,7 +45810,7 @@
       "category": "美術館・文化施設",
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGhYcXVXUGY0S3RPRnVlUlRwc2wwcEt1MEZIU0s0cjlQWEd3TUpTcEFFckliUWNUbUFsXzZSbGdkRVJhc1hDdWUyY1hhZ1dWNVZzT2ZyZFU1TkJrSHhQVWNKeGNmTzRBQi1fQ25JaHZvc2ZOWVE5UmQ2RFlmYlpSdC1TUXo2ZjdON3J6WnNuNTl2SFRqbVVDX1pSQjVPcUpnZjIxNUM5TEZNcThHMTVEd3lYWGhtSkdvU2Z4RHV4Wi1RUQ?oc=5",
-      "date": "2026-12-30T12:39:09+00:00",
+      "date": "2026-12-30T12:39:41+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -45508,6 +45967,18 @@
       "region": "フランス",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45dEVjRGV3ZWx6QmxRaFRxaDNOb1ZIMEl0akdBcmRDN3BzYWVYSFFVcS1yZEQwWm5qXzMwWmdrQkZoRUFXQzRXY1Q4X2FCSFhPMW9XTm1BU1hzMnJnQnpNZUxYTHBlMWE1UVM3RFhaWlc?oc=5",
       "date": "2026-12-30T11:48:03+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "279338ad43fe0fc6ecdc",
+      "title": "《南宁市城市更新“十五五”规划》发布",
+      "summary": "",
+      "publisher": "央视网",
+      "category": "建築",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SOFN2cVk4R1Focl9ZeThlVWh6VTNBcjFyUU5jMGhvc1RLWmtNRG1WbnRSQXhsSFN5bVVjZWxJdkEyd1NKVW8yV0ZBV0tEQWFVcHZxZVhKbl9rMEN1a3VhYlE2WHA0eEg1R0tUZ2JjUHhnQU1aWHFMOVR3?oc=5",
+      "date": "2026-12-30T11:31:13+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -45699,7 +46170,7 @@
       "category": "アート",
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZzBXV0tPV21GdDBnNXBFU2V4VzRkdW1GalZNRVJrbmQ2VjhIWWNJMmxnWF8zTEx5U0dPUHZ3YXZsYnd2VHkxX0lMUTRYWU8tbGljR01JTVd0Q1k0b3lyYUI5d1Z0SXNlOXVaYXVvNVJfMFRMUjFHcEVEenNnWFk4dTZlMVdST2tNdlptRml3TklIb0NscG51SDF1aXFGa3BYSy15ZDBlVGl1NTFrMFJDTWlLUjdrdw?oc=5",
-      "date": "2026-12-30T10:43:40+00:00",
+      "date": "2026-12-30T10:47:58+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -45915,7 +46386,7 @@
       "category": "建築",
       "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnk5Ymp5dERteGM0Qk9mZmo0UzNIZ2VQdEM0Z083M0daOEFxcHhfSVhyRGVNZ0NJWDBtN3JpeGFSOVZNWUt5SUw3MENzeWM2Y01hdFNfTVlKTTFCWmhCaEVfNGY2NHFLNzRLU0ZqcnN2c3FzMDMyQmRqdmktVGVWUjNSWjRpUktVdlZkbFFHSU9SaUFaNGNCMkxKWF9XMzZndzlqb2tCZkxndkh0ZWR4SzgzT0hPQU5PamV5eUgwdw?oc=5",
-      "date": "2026-12-30T09:34:15+00:00",
+      "date": "2026-12-30T09:36:42+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -46024,6 +46495,18 @@
       "region": "フランス",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNX2RJUW5WWDdvb2VzN2w5b1NGeUYxS05jcFdfMk9CY1hOZ3NvQlBUTTFpLUF3dV9RQ1FZVGJNejNlYVlmbkpZVEVsSi02SjhVRjFmR0FuX1RKRkhUSzV6Z3J0andDc0tDZEdZU3RKM29Oc3hVMGJjTTN1QVdMVm11X3FKZWtFaFdEOFN2XzJVZlc1LXRHd2lHUXZ0N2NlVlo0WTZRN3NhTFdRdw?oc=5",
       "date": "2026-12-30T08:50:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "7ceadad14217891a1b5e",
+      "title": "대전시, 류철하 대전시립미술관장 임명",
+      "summary": "",
+      "publisher": "천지일보",
+      "category": "美術館・文化施設",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kd19SNTJvMnV5bmI2UGFRaVZPOVJTV1M4Vi11ajFuTFc3RnJieGRxYWhBY1NBVjh3UktuLVRRZXdUd3JDVFpISFdhbWlUOXBEZGJCWEJHeTN5UjZuclpab0xiRTN4QjNMbEE?oc=5",
+      "date": "2026-12-30T08:48:17+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -46408,18 +46891,6 @@
       "region": "中国",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE91TGQ0ZHk5OVhqR1pDLXcyOGtxc0VVOVBTUHZLYktKNlVqNGZFWUluNUIza2gzb3BGOUl0TXBwV3E4Vlh5VUpicExMallzbGE2ckxHdlZxMnhQNFlVQnBqZjNkc1V1OTJaZzBPUHlHR3hlVEZibGt6eDgxbw?oc=5",
       "date": "2026-12-30T06:42:17+00:00",
-      "importance": 3,
-      "collection_method": "search"
-    },
-    {
-      "id": "fbeb5362274a09cbac1d",
-      "title": "\"펜스만 남은 도시재생 한계\"… 천안 원도심 '돌봄'으로 전환해야",
-      "summary": "",
-      "publisher": "대전일보",
-      "category": "建築",
-      "region": "韓国",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rQ0lfa3B4RzNockhwbXNLQ1h1RlNuMW0wWmt1Q3pvWGJnQWJMUkJMcU1MM0ZlOWZXdDU0eGJLelFoYTNWZGtBWW9RRmlHb0JsSW5yRXZLSk5qNkJ3aVBFa0pvLTBIWXVPUGZhVkZxaw?oc=5",
-      "date": "2026-12-30T06:34:49+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -46844,6 +47315,18 @@
       "collection_method": "search"
     },
     {
+      "id": "fbeb5362274a09cbac1d",
+      "title": "\"펜스만 남은 도시재생 한계\"… 천안 원도심 '돌봄'으로 전환해야",
+      "summary": "",
+      "publisher": "대전일보",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rQ0lfa3B4RzNockhwbXNLQ1h1RlNuMW0wWmt1Q3pvWGJnQWJMUkJMcU1MM0ZlOWZXdDU0eGJLelFoYTNWZGtBWW9RRmlHb0JsSW5yRXZLSk5qNkJ3aVBFa0pvLTBIWXVPUGZhVkZxaw?oc=5",
+      "date": "2026-12-30T04:39:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "bd9f44e9757945288525",
       "title": "臺南藝術雙年展｜日本建築師藤本壯介的台南小甜甜圈〈迴圈/打開的環〉",
       "summary": "",
@@ -47024,6 +47507,18 @@
       "collection_method": "search"
     },
     {
+      "id": "aa2afd3a9ad920af8872",
+      "title": "Voiron. Au musée Mainssieux, peinture et musique se mettent au diapason",
+      "summary": "",
+      "publisher": "Le Dauphiné Libéré",
+      "category": "美術館・文化施設",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUnhmcXo0WnJ2VHNVWEhWa2xoTmhtWENiZFhUMi03WENRQUNzU3VtZGNSQ3N2UU53YWhaUnhtRU9sTlVtaTZKN254OHFKY3ZyVE9LT005ejBwSmExZW8wTlpVU09jaTNmTUQ5RUd6QlFBMVdTZktacU5XR0NCLUtwQWEwYjkxSFBrb1FrQ2FVNDhYTk53anhwRlRvcEZQbE1YV2JYTk5SV1Z1NjhnX3V4SHA2dkE1cVU?oc=5",
+      "date": "2026-12-30T01:56:57+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "2d07f2d56578b5f81ecd",
       "title": "中 산둥, 제4회 지난 국제비엔날레 열려-Xinhua",
       "summary": "",
@@ -47132,6 +47627,18 @@
       "collection_method": "search"
     },
     {
+      "id": "65b06f0b36df73d618a2",
+      "title": "Lyon. Des visites en famille au musée des Beaux Arts",
+      "summary": "",
+      "publisher": "Le Progrès",
+      "category": "美術館・文化施設",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTViTzFySXF0SmtSTl83azZkVU80a1lLZEZGejBhc1ZucjQzR3JGam1wMjBTbGFONkM5aHdlcFRiSjFDY2lTY0FZR25IZmZTMWNqb1hsQ2dfMXhYeURyTHNadkdvYnZXYlZGNVJYQzU3dDR5bnZGMjNwaTZLekZCZTM3TFdQWnlOcHpLSXFMc2JqU1Q0T0FweWJMXy1jUlU?oc=5",
+      "date": "2026-12-30T00:58:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "99dcea499f119c7c4ec6",
       "title": "Dinamarquês junta madeira que iria para o lixo e constrói trolls gigantes; agora as criaturas ganharam a primeira exposição dentro de um museu",
       "summary": "",
@@ -47200,6 +47707,18 @@
       "region": "中国",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBS3R1azk3OXFrVTlLcnZzYlY5VVoyYm55Uk9xQWNBaF9RajAzcnJzWndKODRFcVNLTC1mOWwzVDdLWDJqbGpQeTFlVFNWaDBaaE9Vc01fb3dUd1NsZTBpSjdwdUhMODJySFE?oc=5",
       "date": "2026-12-30T00:33:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
+      "id": "58edf9a3db1d6a49133a",
+      "title": "Haut-Bugey. Plan local d’urbanisme : l’Agglo fait la chasse au foncier dormant",
+      "summary": "",
+      "publisher": "Le Progrès",
+      "category": "都市・公共空間",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOEdZbTdsR1pMUDh0WHdSRlI4OW5OejgwWWJYN0lZTnZ3eEF4SGU1WTVKc1pHQ0VJNjlOd1k4RzMzWUpIa09NTlJJZWVKRzJKVk1HNWNWZ2NrZ0UtYzZkUHpkeld2a3U5dmxEdjZha0pmS2FpUjBzWE5adi1CMUpvdS1zck5xNXF6eGNCMERFZ1dWOWdramhyeWtlb3VUYUF1Qy1wbWRJSDhqS29PeGc?oc=5",
+      "date": "2026-12-30T00:30:49+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -47413,7 +47932,7 @@
       "summary": "",
       "publisher": "Qué.es",
       "category": "美術館・文化施設",
-      "region": "メキシコ",
+      "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1XVmdJMWczMkJRcTlLZDItdVdjYmZPTHg0Z2E2Nk5VVFFWbzhyUTN5RTRwNVRxUndhcExuRU55b0xmUG9wODZfX0tHVEpBWEZQLWo5SGZsMnpEQ0ZxZnk2S1BmMzgzVnVEdXRVdDd5a3JndF85MXFKLUZB?oc=5",
       "date": "2026-12-29T21:32:49+00:00",
       "importance": 3,
@@ -47590,7 +48109,7 @@
     {
       "id": "93841a99d52c3ec77533",
       "title": "Teodoro García I / Estudio PB.",
-      "summary": "Chacarita is a neighborhood located in the center of Buenos Aires that, due to its position within the urban grid, is characterized by a mixture and overlapping of uses. Factories and residences, warehouses and theaters, workshops and bars coexist within it. Its streets reflect the contrast between ",
+      "summary": "Chacarita is a neighborhood located in the center of Buenos Aires that, due to its position within the urban grid, is characterized by a mixture and overlap of uses. Factories and residences, warehouses and theaters, workshops and bars coexist within it. Its streets reflect the contrast between long",
       "publisher": "ArchDaily",
       "category": "都市・公共空間",
       "region": "国際",
@@ -49964,18 +50483,6 @@
       "collection_method": "search"
     },
     {
-      "id": "08bf21e9a975116f379f",
-      "title": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen",
-      "summary": "Danish architecture practice Schmidt Hammer Lassen , together with landscape architecture and urban design studio TOPOTEK 1 and engineering consultancy Werner Sobek , has won first prize in the competition to redevelop the former Horten department store site at Hanseatenhof in Bremen , Germany . The",
-      "publisher": "ArchDaily",
-      "category": "都市・公共空間",
-      "region": "国際",
-      "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen",
-      "date": "2026-12-29T06:30:00+00:00",
-      "importance": 3,
-      "collection_method": "rss"
-    },
-    {
       "id": "43ee68f13759039ab28d",
       "title": "La visite générale : Un couvent devenu musée, architecture et chefs d'œuvre",
       "summary": "",
@@ -51536,6 +52043,18 @@
       "collection_method": "search"
     },
     {
+      "id": "d7e48687c8e1b7cc78bd",
+      "title": "국립현대미술관 새 학예연구실장에 류지연…30년 경력 내부 발탁",
+      "summary": "",
+      "publisher": "아시아경제",
+      "category": "美術館・文化施設",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGNWRkQ1htU1p6MzdpYXgzemtzMXRXM0V0b1dDWnU0Z3BDZlQ5UmJyMVloc0JFRlRXQUZXMTBWR3llMnpGS0tpblI4V3hxUVJ6QkJuWnQxR2gxM2ljQ3hCMA?oc=5",
+      "date": "2026-12-28T16:57:04+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "bbefb08fef2bb3f11a00",
       "title": "Actividades gratis para familias en el Museo de Arte de Carolina del Norte",
       "summary": "",
@@ -52007,7 +52526,7 @@
       "id": "c90cb03d0597251f6c8f",
       "title": "Il Centro della civiltà islamica di Tashkent porta il patrimonio dell'Asia centrale nel mondo",
       "summary": "",
-      "publisher": "Euronews",
+      "publisher": "Euronews.com",
       "category": "建築",
       "region": "イタリア",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUWk5bDdlbGQ5eV93elFGV1NWX00wUVR2X1l0NTMzX1pxa29aalNxeGRMRW80Ml9Da1otOTZrd2w2enBuN3NnSFFEOUlGY1c3dHNvTmcwZ1N5YTl5WVdJQWZFdEFna3lPMXlYbXNXNGJfYTlaNEd3NDY1WktSUlkzM3dIUzZNVU9RbDdKX1NZckJaOTdGX0tCeGw0Z3M2OFBlNnFpMWFwQWw1UzJVbmtTeGNLYTJHSDlSUnhBTlM2TDJfRlk?oc=5",
@@ -52033,7 +52552,7 @@
       "summary": "",
       "publisher": "Hoy Día Córdoba",
       "category": "美術館・文化施設",
-      "region": "メキシコ",
+      "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQW05bkRoRDdsOTNzeGJIbjY1RlpiaUk5aEJKdGo0ZjNMNEVoUW5RaEtUMUxRd0xJZzJQRHhqdEluWWpTaXpzYWpYRldkOUwyanJ0cm40eGswM214c0lwanlhZG5GUVEtNzFGa2JHeXFQNmM4YUJ6WndQbkhtMk5mRXk2VmlXdHF6MWU2cnJUVnB2SV9LTGsycW1zZi00UdIBowFBVV95cUxPSXZfNWx2WWwzemI3blFyREd5Skh0T3RlQVJxalNXZkVKZFo4X19zbHZsbzBfMUloZmk2Qy1XNFVjdFZtTWtVSllGdEp6MFBXTkNRQ2RhZFdzalMwbEJucFRTM204eUdlWER0RTYxNkRHWjM4eWN3QUh4Vko4dC1ranJMS21IVmhTZjJUQklqaEFHdl85Q09lOGlETmZLeFpIbjVB?oc=5",
       "date": "2026-12-28T13:56:20+00:00",
       "importance": 3,
@@ -52472,6 +52991,18 @@
       "collection_method": "search"
     },
     {
+      "id": "cd213ee7235e1f57cf8e",
+      "title": "Ce musée parisien, temple de l’art moderne, va fermer ses portes pendant plus de deux ans à partir de l’année prochaine",
+      "summary": "",
+      "publisher": "Le Bonbon",
+      "category": "美術館・文化施設",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0JFQUJKWWRCWmd3cWg5R1JDT3ZKSDYyUHc1RVJOcWZNVkRkdmF1cEg3eURYYWcteW43VUhjdjNsSldvLUlnenlGMGQ1UXB4dGt3TGpJbDdIV1FSX1FjRFd1T1NrRHRDVF9QM0lpQTVsYzlCajkxNDRWNk42czBPbVVCb0YtTHdJdjUtOXllZEdhWldjSmZPd1ZhdjFVLXhrT0Vz?oc=5",
+      "date": "2026-12-28T11:04:59+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "15fc3edbb85a2b3b7019",
       "title": "Los grabados de Goya convertidos en fachada en el nuevo museo de Zaragoza",
       "summary": "",
@@ -52492,18 +53023,6 @@
       "region": "イタリア",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmxVczVReDM0M19xd0VjVzR2SWxabmF2Rk9xUHM2YTlhSkFMT29hWVZERENWbk8yaFg4MlU3ZEJHakpabkhrTVJXd04xRWxDVEhXT1ZDbGdfZ1Y3a0ItSFhGeEFqdWpNSXA4aGlEZnFWVGJDX2cwb3FGQS13QjV2VFBlR2l4cHRpWENLMHpKeU5fbUxwU2o2V2NsVWdxdXhsSGdMTUtGTXUwckd2WFpQdGNaYmJ3eEVmanhhd3VNYm9TX0lZZFlr?oc=5",
       "date": "2026-12-28T11:00:01+00:00",
-      "importance": 3,
-      "collection_method": "search"
-    },
-    {
-      "id": "cd213ee7235e1f57cf8e",
-      "title": "Ce musée parisien, temple de l’art moderne, va fermer ses portes pendant plus de deux ans à partir de l’année prochaine",
-      "summary": "",
-      "publisher": "Le Bonbon",
-      "category": "美術館・文化施設",
-      "region": "フランス",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPa0JFQUJKWWRCWmd3cWg5R1JDT3ZKSDYyUHc1RVJOcWZNVkRkdmF1cEg3eURYYWcteW43VUhjdjNsSldvLUlnenlGMGQ1UXB4dGt3TGpJbDdIV1FSX1FjRFd1T1NrRHRDVF9QM0lpQTVsYzlCajkxNDRWNk42czBPbVVCb0YtTHdJdjUtOXllZEdhWldjSmZPd1ZhdjFVLXhrT0Vz?oc=5",
-      "date": "2026-12-28T11:00:00+00:00",
       "importance": 3,
       "collection_method": "search"
     },
@@ -52537,7 +53056,7 @@
       "summary": "",
       "publisher": "El Correo",
       "category": "美術館・文化施設",
-      "region": "スペイン",
+      "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWTRybUptUkt5a29hVU5rWm51am1rT3FibGNkXzlpc3NxMk5mSU1oSXFDMlUyTWozRWQ2LUF4R1JQNkxycEdQUTQ1Ujl1dFlaTWV5d3Qza2hYQ1lESEl1S003cmNYLTlCTzFwRDFnN0JSQ3pUTXNzMEFIYVdaSk1Kekc5bTBGSEZ1enFObDNtb3JXLW1FUjJVYVY2d19SUlZHNWV1MjFia01MMXU5UVHSAbMBQVVfeXFMTjZYck1NNGxCSW9vQWM2R2ZQM1dSdkRDZzk3TUsyNWJPQzAwRnRPX21fM0VLS1RFVkdoZW95WFpkZlJXU1JVbE12bFBIMDlsZ05iUUdzQ04ybjIwNzl0R3BjcHFXWURtTV9VeHNzRjBxLUFFT0NWNDlxS3NETlhLXzRvZHpPNENMWGdqckZ3UlJwVk05Q2FtSklzenkxLWl1Q3JyTDJ6aXdsOWhOZGNkYnF0TWM?oc=5",
       "date": "2026-12-28T10:54:48+00:00",
       "importance": 3,
@@ -52832,6 +53351,18 @@
       "collection_method": "search"
     },
     {
+      "id": "9f625a6f58e944e2461a",
+      "title": "경북문화관광공사, 천석 박근술 유족 경주솔거미술관에 39점 기증",
+      "summary": "",
+      "publisher": "다경뉴스",
+      "category": "美術館・文化施設",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9FMi1uUkVGUk1VUVQzb2VacVd1dnd0a1ZIV0FlRzJXOVVRcm9neFZQZmtYV0VZNGd1NDFiWWhUc2NzREk0?oc=5",
+      "date": "2026-12-28T08:25:00+00:00",
+      "importance": 3,
+      "collection_method": "search"
+    },
+    {
       "id": "01339e1165a55290ef65",
       "title": "국립현대미술관 신임 학예연구실장에 류지연 씨 임명",
       "summary": "",
@@ -52905,7 +53436,7 @@
     },
     {
       "id": "939dfacec2ff206b416b",
-      "title": "Musées et monuments gratuits le dimanche : les bons plans de ce 3 janvier à Paris et en Île-de-France",
+      "title": "C'est le 1er dimanche du mois : les musées et monuments à visiter gratuitement ce dimanche 3 janvier 2027",
       "summary": "",
       "publisher": "Sortir à Paris",
       "category": "美術館・文化施設",
@@ -53149,7 +53680,7 @@
       "summary": "",
       "publisher": "La Provincia",
       "category": "美術館・文化施設",
-      "region": "メキシコ",
+      "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPX0ZiaHYybE1HSm5ZRzhoM0E1RUZCaElwajJOcDV3SkRDTXdvU1g0YW9RTnd2cnpCX2pKeVR4RTZxYmNNSW13UzUzNDc0OGxJcklYLUhZblpiQUl0QTRJcjAyOHJwTEpNWTBLQWF2R2ViWG0tUlhLYTluQ21IS2ZWdXFsRTJwZ9IBiwFBVV95cUxOcTI1Qzdpd1VTTHJ4UUw1QS1mcTdad1VOOXdMY3Jxbi1WQkRNWkVwLUFDcFplZ2t3MnE2NmZpeUJMNkU5MTFvWmlBUXE2clQ4UzU1MU1odTU4bnFHYmRITE1oSDNkZ05DV0V5OU9EcFEtRE84NHdzSy00dC1uOUQ0ekJha1BfS044T0FR?oc=5",
       "date": "2026-12-28T06:00:39+00:00",
       "importance": 3,
@@ -178544,9 +179075,549 @@
       "collection_method": "search"
     },
     {
+      "id": "4481f9ed94ff76969419",
+      "title": "대구 중구, 2026년 건축행정평가 우수기관 선정",
+      "summary": "",
+      "publisher": "신아일보",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40SFNjTThEeHI5YjhPNm5TUXIzMFBaN0wzZ3k5WkJnNmpXZU9yeXpqUnF2MWhpYU52bmQ4VFRjdUFnSjlGY2RoLXRtX0tmNmtMY2Q3eW1WNnhfZTdoRHVObEVrQ25mNjFKallTNjNKVG4?oc=5",
+      "date": "2026-12-31T01:44:45+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "d195f6caf4429541a9fb",
+      "title": "부여군, 건축행정·그린리모델링 충남도지사 표창",
+      "summary": "",
+      "publisher": "충남일보",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tZDQ3TmYwLTVjVk5kVHBBQWgyRzBhRDhYVW1HWm5VOXFZZVVqaVZKMkJYQlExTkpQMVpYZWI3WExwSERVTXVHV2FoOEF4WlNPLWtLNExIMmZCYWVTbFBZd3hEZms0RGVCZTBBTm5qb2hGYUk?oc=5",
+      "date": "2026-12-31T01:41:34+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "672a8d13bf7e9bb2ef34",
+      "title": "把閉館變成一場演出 台北當代館12/31免票、下午4時展開暫別巡禮",
+      "summary": "",
+      "publisher": "立報傳媒",
+      "category": "アート",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKNEZSekg1WTRGejJOTGJ3VWNhbTJWV1JNaUFpMlZLcFQwM0lLclZ3R2l4ZjJ0QVR2OUZ4bGZseW9RaEdmYzhfQtIBSEFVX3lxTFBKNEZSekg1WTRGejJOTGJ3VWNhbTJWV1JNaUFpMlZLcFQwM0lLclZ3R2l4ZjJ0QVR2OUZ4bGZseW9RaEdmYzhfQg?oc=5",
+      "date": "2026-12-31T01:39:29+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "b4eab55149fd4b4b76d7",
+      "title": "상주지역건축사회, 이웃사랑 성금 500만원 기탁",
+      "summary": "",
+      "publisher": "데일리대구경북뉴스",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EVmR6R3hhUHBEWHprRkthMmR0ZmphanlvQW5ZNThxQWJ4MDhWNzA2cEhudWhSZnAzdGx3VjlBbGd0OWVsTGhVd1RUM3RhWG1FZDJxVGUzc0ZvZDlNeGFxS2s5MTZQUQ?oc=5",
+      "date": "2026-12-31T01:23:28+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "800574784e0e086d6686",
+      "title": "“经纬织意”首届天府非遗双年展在成都博物馆开展",
+      "summary": "",
+      "publisher": "新华网",
+      "category": "芸術祭・ビエンナーレ",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORlNMODdsVlNlQkt6eGVxcTJYRzd2RUVxbWRpaldkdzlFZi1vclFPZWZydGxvdlUyeHUwUWhWLUZkRXJ6LVphNjEwQVFOOEhkSWY3X0RfZjVvNnY4QnNvNUtvNTNFck5wMDVPeXhHWHV1bkgydHluaGx4Vy1iSzVhYlFR?oc=5",
+      "date": "2026-12-31T01:20:58+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "13ec678e5a04a115c4b0",
+      "title": "台北市建築經營管理協會拓展戶外交流 明年成立遊艇隊打造跨界學習平台",
+      "summary": "",
+      "publisher": "理財周刊",
+      "category": "建築",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IM0JMb0I5OUU5dGtEcFpJanJxU0wybDBDRlZ2TWF6WXFaaG9tUm1SV3FNVXNmR1dRbkpMZjNGMFFWcWFFWWl1VmhnT3htY3N0ZXZwbTFTY1RBa3cydjlka0FBX0tvZ2xkdThVdDl5aw?oc=5",
+      "date": "2026-12-31T01:16:13+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "e4c17a93d0efc2343869",
+      "title": "Urban infrastructure upgrade in nation's development focus",
+      "summary": "",
+      "publisher": "China Daily Global Edition",
+      "category": "建築",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObDVuX1BmTW8xLWxmZEpkNHVWaU9SMGVmdTlZQk9DdzVhelZFUzEwQ3E5WE5qR29pLWZaTzRVVTVZZ0R2dENOV1p0enptbElkeXN0SVhDMVlhdnJYV3gzcmZSZldKYUlJclhxbXZXZDREbjlId1VVRDdBXzJxTEJ1dw?oc=5",
+      "date": "2026-12-31T01:08:28+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "ef33ef39df1020c5f8e3",
+      "title": "主动ETF最新加仓交通银行、中国建筑 新进岱美股份、若羽臣",
+      "summary": "",
+      "publisher": "东方财富",
+      "category": "建築",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBka2llNXVBTTVpNjlMLWFObGhRMEhtWDk3QllRNmVfdWd2dEc5Qm1oQ3I2RHl2Z0hQREcwME1SQnIwQ3loNU9wQ19sVXhFZ3ktLWVDa1R4ejhvZjZMR25sWXlNZjVNQQ?oc=5",
+      "date": "2026-12-31T01:06:10+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "5feee16641cc9c62c505",
+      "title": "Building a Revolution",
+      "summary": "",
+      "publisher": "MoMA",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kUkx2VzVKdzdRellERnZyb0ttRXZIX2hhRmdjQmFmNHBRaEFuUW1jMkRTQnhPa3ZId3BGbVJteHltU3NRaGM2MzhtRS00MFMxMUw4VjNR?oc=5",
+      "date": "2026-12-31T01:03:21+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "c86fa800a7b75196a720",
+      "title": "2026年12月、もっとも見られた建築・インテリア空間は？「PROJECT」アクセスランキング",
+      "summary": "",
+      "publisher": "TECTURE MAG",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCREVQaGE5UlRtNEx6TUZqdUFVRk5Fdnk0OHRDU3huQWRWTHREd1NWUWU2c1oyaHZZa1dUWUwtSGc2Y05XVWZKRURHZVl1cG9mUm01LXA3OHdJX0k?oc=5",
+      "date": "2026-12-31T01:00:32+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "7451c7cd21f02c264d57",
+      "title": "美国近三分之二建筑商12月推激励 平均降价7%创近三年最大",
+      "summary": "",
+      "publisher": "观点网",
+      "category": "建築",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKeEJFOEJsTWtyLW1VVGV3aGh6TjZud0N4THZzM2tQX2xISndKaVVwQVZwOEN6SmpXbzM4OFM4X2hfd2I2cG5HbWxJaXRYbFJ1bE1TeXhBYzdoUmZyamlrN0Rn?oc=5",
+      "date": "2026-12-31T00:46:30+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "1416f2415e2f071c27e2",
+      "title": "부여군, 건축 분야 충청남도지사 표창 수상",
+      "summary": "",
+      "publisher": "충청메시지",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ReDlOSlRpR0VJUVhBNTUyZ3k4aEM4TDhQUWFYVnNEYTNzZ2lPSVJtY2poNi1rTGRKTHFNbWpnektnN3hVNjlXWi00bS1kOWdNRG16Z2pRNGpKRHNRaTd0djdUdEdRcmR4ckZn?oc=5",
+      "date": "2026-12-31T00:39:17+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "c6d2b98a199b80042250",
+      "title": "وزارة البلديات تُحدّث 105 نطاقات إشرافية على مساحة 186 ألف كيلومتر مربع لتعزيز التخطيط الحضري",
+      "summary": "",
+      "publisher": "صحيفة جدة 24",
+      "category": "建築",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA0X1hWc1VDbVBWS210eE5nOVN6WWlwRV9CTFBJVW5INnVEVjVwVmpSMzlDcldQZFRBNUdNdUE3RHQ2Um5kYl9DTkRYcUViNEZs?oc=5",
+      "date": "2026-12-31T00:36:09+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "18c1c2bd504db5cd896f",
+      "title": "2027年租金補貼，符合條件者可於起租前提出申請",
+      "summary": "",
+      "publisher": "vocus.cc",
+      "category": "建築",
+      "region": "香港",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSY0VCRWNNSU1nX3RSU1RMWWNuTmdFbEVzSVN3UWx6OGdHOU51aDJZX2NaU2xfMjJ6ZlF5SjhMOFBBdVBKSFF4OWM3SlhIbTdPV1pUekQxRGR5eGRXRG41RjlHMDRHQWotOGhBSlJQcVBlTVlrS1NBddIBeEFVX3lxTFBSY0VCRWNNSU1nX3RSU1RMWWNuTmdFbEVzSVN3UWx6OGdHOU51aDJZX2NaU2xfMjJ6ZlF5SjhMOFBBdVBKSFF4OWM3SlhIbTdPV1pUekQxRGR5eGRXRG41RjlHMDRHQWotOGhBSlJQcVBlTVlrS1NBdQ?oc=5",
+      "date": "2026-12-31T00:34:12+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "8bea214da50531612937",
+      "title": "link - UNESCO",
+      "summary": "",
+      "publisher": "UNESCO",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9HWWxubV9Yai15S1FVLXdiWDdvQ2ZCdWxjX3lITFFraWdWRHJ2RlBGR2dBYnY4Z2drVFE?oc=5",
+      "date": "2026-12-31T00:30:24+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "38562a6d285b58e3f09c",
+      "title": "윈코, 패시브건축협회 초청 생산시설 견학·기술 교류",
+      "summary": "",
+      "publisher": "나무신문",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pMVZxTnJvY3EyUzU4VVltM19FMEVFQmt6dkFQU2NHbzk1WjUwdjJGVU5sZ21aQXJqUE9ZT3JYVENnNjdscEZNaEdrRFE1cEV3UldEeUFWaXYyZHp5NGM2OXBHT0lJS3RILVE?oc=5",
+      "date": "2026-12-31T00:30:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "649f11a7db1f7e724925",
+      "title": "Top prize-winning architects, design leaders, and academics of 2026",
+      "summary": "It was another busy year for architecture awards, with 2026 bringing no shortage of big wins, career-defining honors, and well-deserved recognition across the profession. Here's a short, curated selection of some of the year's biggest award winners and most talked-about figures, highlighting the arc",
+      "publisher": "Archinect",
+      "category": "建築賞・設計競技",
+      "region": "国際",
+      "url": "https://archinect.com/news/bustler/11261/top-prize-winning-architects-design-leaders-and-academics-of-2026",
+      "date": "2026-12-31T00:29:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "1ddb930efcb855464820",
+      "title": "營造業缺工逾4.6萬人！以後蓋房子可能像組裝汽車，建築工業化迎來轉型機會- 生活新聞",
+      "summary": "",
+      "publisher": "PChome Online 新聞",
+      "category": "建築",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQkZ3M3BDU2Q5V2xrX3BwbmFuNmhNd01uQWRPNzFmLVpiNXBjeWZQVm5Nc0VBX2JLS1VpbVhFRlhQb0N2dWlDekVVM093Vk9WbjhoamNrMWlaUnNVS29PNXlaM3U0UkFkMHBYTG9Kc0p0c2VJZkNaczE1T2NtTWVxeTEtRmN2ZzE0?oc=5",
+      "date": "2026-12-31T00:28:54+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "1a80caec9b2d4c43f813",
+      "title": "وزارة البلديات تُحدِّث 105 نطاقات إشرافية على مساحة 186 ألف كيلومتر مربع لتعزيز التخطيط الحضري",
+      "summary": "",
+      "publisher": "https://alsaudi.news/",
+      "category": "建築",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82ODM5WUlzdTVKWG00U0stbko3OTR2MXN6cWJuTFVCcHFudm9hVkVnbk5xbFFPdXI2dVVrRm1VVTNJazFLQ2t4RmtNOVIxODBz?oc=5",
+      "date": "2026-12-31T00:27:08+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "d5e10cddeac415d501de",
+      "title": "부산시 동래구, 대한민국 건축행정 평가 ‘국토부 장관상’ 수상",
+      "summary": "",
+      "publisher": "메트로신문",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pMjVKMnhaM1NSN0EtaG9BVEVNdHJYLXR0cFh0LWFyV29VMFZjNnUzY05EbzFMTGJ4SF9YYzJEUVc2MUhZT1pTbmo3S1Rac1hobXhodjl0OWd1RnhJcmZfSw?oc=5",
+      "date": "2026-12-31T00:12:31+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "895cffb326f01f0bb727",
+      "title": "Urban Streams Reveal Chemical Fingerprints of City Growth",
+      "summary": "",
+      "publisher": "Mirage News",
+      "category": "建築",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNHI0VGlJOWhZdDlkWHhoYkFxYmRfN3ZOa2hjeTVKVmluOWxoODU0Ul9UY3lzaVVSaDRpQ25ZUnVDRzltSDdTcGtla1A5RFU1VllqVkhmbF9VUXZ1eThFUllrUXg5RmttVnBMTlZVWHJodll3dUEzdUlNYS1Cd3hnbWpmSkxWa2Jj?oc=5",
+      "date": "2026-12-31T00:08:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "8ca2346a80b086e8fbdc",
+      "title": "How Do I Watch a Downloaded Facebook Video on My TV?",
+      "summary": "",
+      "publisher": "ARQA",
+      "category": "建築",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBULXJvWGZ5aWJyZkpxLXRtME0tNHBhaWxHSmVTRE1ieUZoMmRNZXpZSVlteHZVbEhXckJYWFd4eDlXWFR6bnVJVE41ME9raUJGazl4OVRn?oc=5",
+      "date": "2026-12-31T00:04:37+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "2368a727fcc98b7d713c",
+      "title": "ZⓈONAMACO 2027: Mexico City Fair Adds Photography Section",
+      "summary": "",
+      "publisher": "MutualArt",
+      "category": "アート",
+      "region": "北米・国際",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZmZmMFAyalJ2TVN0UkRCWGR2M3FZNnppLVVYVFpQYV9yTk1wamhqcEUzZ29jdXZzYTZSYl94eEdsc2xYTldodkJJR0NSNEtiUV9BMV9LbnY4dmMtQ1cyM2dYVWIyaVRMZk9pVUdwbVRHb0RJS3FrM2IxZTE1LS1kc3RfY25HYzNaM0paZDA1bUkyRU0zYVE?oc=5",
+      "date": "2026-12-31T00:01:08+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "31d5f79dcb05aed60112",
+      "title": "대전시, 건축안전 유공자 2명 시장 표창",
+      "summary": "",
+      "publisher": "신아일보",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBja3llbEtXeUJ4U1NPYVNTVldKR1d4OTJxbEtXMU9Sd01tQ1VIMDhpZlNIS3N2LVY0c19ZMC1jd0xhX2xfcDBSN2RGa3FLUjYyaVJTY3VLWGFqNG84TGJaQnRHRVY1cTRSbG5mS2RXaGQ?oc=5",
+      "date": "2026-12-30T23:41:23+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "513fde7c1372d67e6077",
+      "title": "Bosa cierra el año 2026 con más de 95.000 m² de vías y espacio público intervenidos",
+      "summary": "",
+      "publisher": "Secretaría Distrital de Gobierno",
+      "category": "建築",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWkVZQ0RhdU5mc0tZUndMQjhiMTE3X2lPT0wyOHl1WXJxVXMzbHNMdV9fcmVsb2hwMXhVWEw4c1o4UUNkM1k1Wkh6UWRCaWpLUGRfSWNrb095bnI5ME1ZMFBQVEdmVmJhVjBOYU9iRkkyTko5ZTFUMTJqeExMS0NJaHZiM2ExUkU?oc=5",
+      "date": "2026-12-30T23:38:20+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "09cd83f5a438edab97be",
+      "title": "International art exhibitions to see in 2027",
+      "summary": "",
+      "publisher": "inITALY",
+      "category": "アート",
+      "region": "オーストラリア",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNa25xQXhvRFFSYlJtVTZ3T2ZwTTd4cVotQXFqRTV5MlJHTUZFMldSdHpaaV9NT2plcmQ0OGR2aDBWbzZNNXhXMVZDZXdYTEpkM3dJM0lfd0ZSTVRPSk01eFhNWE1WVk1UZmdXWlRrWmszX2xqRzBVVUxXdFRLdm5HRUJod0p3STg1Q0tVU3Z5T3B1cTNFcWM1Y3FtZw?oc=5",
+      "date": "2026-12-30T23:28:46+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "a28bbada771f16680383",
+      "title": "La Fundación Sandretto tendrá un centro de arte contemporáneo en Carabanchel",
+      "summary": "",
+      "publisher": "ABC",
+      "category": "アート",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPODlweUlQTkZSVVJ2aEFrU0M0V1BRUXhoQmNLLUpzTkhoVDRMRWZrdV9LZWJtQkV0U25URzhFeU5taWh1bzZ5ZHNTN0gtRmZFcXBQN04yYXlxUWJCNU9JdHhmLWNwY2w0YnpPT3BxSmlBR2pjRHhlS2h5d2Zhckt2SlJVMUdBTTdEZkxsQnUzaUtTNUREZkp2c19DUFktMEVteGM1NEc1aHRqbnNYR3E5Ykdn0gG3AUFVX3lxTE5qbkFPakh1eE1YdFFLWHhqZUxCaHhZTXc3V0dqZDdRY3dKaElreWdCQ1V4LW4zTU5JQ1dheDZzTVR0VEs1a2MyOEIwSk92MmFTSGxuNG5OVEFXaGRLTTZuUWdNeE1sWjYwUDVOVU5xS1M4TUY4anJrbHNYVGxPUXNSaGp4N3ZGSzN1RVdpdzJHSUJVT2pFU0x2OHpxUVBVZG5mZkF1anRZM1d1Y3ZQYkhJYm5xT21tRQ?oc=5",
+      "date": "2026-12-30T23:23:46+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "5e7214d3789ef7256f9b",
+      "title": "Caminhos da Arquitetura celebra 10 anos com Festa do Branco",
+      "summary": "",
+      "publisher": "spriomais",
+      "category": "建築",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQczJGR2lrQkoxQWFiZGNoM1Y3dDJGeTk1VzJFYmhPZ3ZHdy1GaFA2X1drVWMtUHNBWU9kSXE3cTJvb2xmZ2hkSGVSbFY4UHVGVXNfRm9Yd0NvY196SmRhSDQ0cWhLUFlCNmdMb29Rc3NHZzFIZ3FBUmFRazZiMHgtdDBIeWxHYk1lVXdHQ0cxREpJYVFVbFBSOHNNU3Q?oc=5",
+      "date": "2026-12-30T23:22:57+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "18bb09fcfbfcd8003917",
+      "title": "PRIUS Caserta, \"beyond the palace\"",
+      "summary": "",
+      "publisher": "Europa Campania",
+      "category": "建築",
+      "region": "北米・国際",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBqS0J4d1YzY05WUW5PRnZZNWFUYXJIVWxFQVVIMU9aVTRwYV9hRFJfX0dOeTdPTm40LS1sQzRMdXJnZ2pJelRZRGwydVdIMkRMQXBJWk5zMWYxNVgwbWljeTg2b3pWdXMwSmtVbnJHQjhLREF0cDZwTQ?oc=5",
+      "date": "2026-12-30T23:22:24+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "861b9374c740d6c809d9",
+      "title": "ZsONAMACO 2027: fechas, sede y secciones de la feria",
+      "summary": "",
+      "publisher": "Maya Comunicación",
+      "category": "アート",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNnc5T3h0VDBjRW5tUFVVRlJMUm9VWDg3Uk5HVVJVdkFzZGMxVkljRFdfVUV5WWhaOTV5ZjdDVjlIejdLQ2RjQUtjdWNEOVRzRWV5Mnl6ZnptakszMTRJU0pGVHlKWko3ZEFXQ0pjNUptdFo3bFhYTEN2MV8wSE1tbWQ1aGtGd3Uwdkdn?oc=5",
+      "date": "2026-12-30T23:22:07+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "8ce7b57e849f2476860b",
+      "title": "Raggedy Ann & Andy: A Musical Adventure. 1977. Directed by Richard Williams",
+      "summary": "",
+      "publisher": "MoMA",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JMWlLSlpCWXR1SkZjOXBsbDE1ZVNpWmNEMTFzVktaRUw1ZHN6d1pLcGdTZHktMWd5LWZlMVhqYThxSFp1RHBwN2dxYU9qV201NHNQUQ?oc=5",
+      "date": "2026-12-30T23:21:17+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "2a84fb14a87f4b809df8",
+      "title": "평택시, 1월 4일부터 건축·개발 인허가 사전상담…필요 서류 한곳서 안내",
+      "summary": "",
+      "publisher": "뉴스투데이",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tUnhkQ0VpZGFsWlVrZWJrVko2Sy02eXRZZEltYUhoZWZ4NGxyeVBiUE5WYmE3VlV0SW51djhXbFY0YTF3a2RkRHJMRU05emVyQVBzVlNjS2ZYRDB5UFE?oc=5",
+      "date": "2026-12-30T23:13:36+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "6d5f29671071f01a5370",
+      "title": "Job Ads | Sabin Viehland Interior Design",
+      "summary": "",
+      "publisher": "Archinect",
+      "category": "建築",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kaHhWTUF0M2djUDVmeUY3Xy1Bd2JQQ3lXZ3d3cXcxZ1lyb2d0RVNKMkdabEg3YnV2ODVLUkpVbWZ6TlBKa0N3c2p0TGV2alVFcHVzeGZPb1loclpkRXNSSXhoTDFQb0NXcDllZDI1ZVVDSk93cWZQa3JyQjBpQQ?oc=5",
+      "date": "2026-12-30T23:12:50+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "28a298c63b63b740c48a",
+      "title": "Ru Xi Restaurant in Beicheng by HOOOLD",
+      "summary": "",
+      "publisher": "Archinect",
+      "category": "建築",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTHFxdWFRdUxyc3pnQ3dYUmhKaGtkVTZIUk5PZzdJd2twVGFFX3JBcG1mRkxpSmpkVHh1YXRUOWRjdzRLei1MU29BeHFUUUc5TXFKTUpXanliMnZTVWlkQXMtWWNFVTY5Mjd4clVQVVNzcGlPb3ExUlJ4Yy1PdFpBNnp1UTBHX1JQbDd0MWdrem9WeDJ3MHpicENn?oc=5",
+      "date": "2026-12-30T23:04:18+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "0cf1cd7e722cd7915611",
+      "title": "El Ateneo de Madrid recupera el espíritu que vio nacer a Antonio López y abre sus puertas a nuevos talentos del arte",
+      "summary": "",
+      "publisher": "infoLibre",
+      "category": "アート",
+      "region": "スペイン",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMmlCVkcxMk9MdzV5U3BQZ0wwOUVOTVhITlgyMVRuTC1zOWZiRFkzUHR4Sk9VZFV5d05Cb2xseTYyaUdwOG5CV3J2SUpjbW44dkVwSUlMc3RwRkE5SlRvWm5hMXRMWUZ1aWs3VGZ4M0tCS0RGZnZTSXg1dlN0MG9IbDdqOGQ4RUVjSnJpNy1OYXBNMXpnQWViemRTeWpwQXRYaG1ONVVBMzJqcVJqalJSX0RDUndJRDczUWE4WGprUGR0WUhXc2RXajZuYlN5Yjk5WVFPbXpwbVJkYi1aSWFJRFY4WWtwREtGNXc?oc=5",
+      "date": "2026-12-30T23:01:35+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "d42e0aeb5ff8e577477f",
+      "title": "معالجة للتداخلات المساحية لتطوير التخطيط الحضري للمدن",
+      "summary": "",
+      "publisher": "جريدة الرياض",
+      "category": "建築",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBieFNXTG9MdXdqSGYtV2lqMXhBVGQzV2VuSkE0RUdZRTNsUzBBeTlHTmZXN1hoa2k5V1ItQk1lSmFWcVVYT05n?oc=5",
+      "date": "2026-12-30T23:00:32+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "9d33c3468c9d893a0038",
+      "title": "MVRDVによる、台湾の「サン・ロック」。国営電力会社のオフィスや作業場などを内包する施設。国のエネルギー転換に向けた“マニフェスト”としての在り方も意図し、全面を“太陽光発電パネル”で覆った建築を考案。形態も日射を効果的に受けるように考慮",
+      "summary": "MVRDVによる、台湾の「サン・ロック」です。 国営電力会社のオフィスや作業場などを内包する施設です […]",
+      "publisher": "architecturephoto",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://architecturephoto.net/261821/",
+      "date": "2026-12-30T22:48:01+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
+      "id": "d5a3334498087bf2d52b",
+      "title": "Syed Hasnain Nawab",
+      "summary": "",
+      "publisher": "Artforum",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ia0w1cVh5YkdXb2xBWUxMODUxeUdVVkk5Vk45cEJOWjlRd2VjN0Zwc082bEU4Z1pjOThYcmQ1V0l6MTZleF9XWnczWmRBSThvdU5SZmtkdkdIZl8xUzNMUw?oc=5",
+      "date": "2026-12-30T22:40:27+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "ef4ecc0309eaa16b9122",
+      "title": "The Baghdad Modern Art Group: Inspired by Tradition",
+      "summary": "",
+      "publisher": "Artforum",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeEpTdmVJNl9MRURPVV9sMXBla3FMOFRwQnNaa0RyZFIxeGZQSE4zTXBxaEhuTGhKVTdGQ01uMEVxbnlxeDl5U2tCdmN3bkJXNW1WcWRtRnlpeU5Bc2VnLUs5NGZaaEpfdkdEVlRyLUIyMTBuTkI4TGRSZnJfakN5MTM3OThPVm5obmY1bFFjYw?oc=5",
+      "date": "2026-12-30T22:40:27+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "d0cd30c9dcd0277dfdcf",
+      "title": "台中老屋再生累計46件案例！州廳舉辦交流論壇從建築修復談到空間經營- 生活新聞",
+      "summary": "",
+      "publisher": "PChome Online 新聞",
+      "category": "建築",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU9ja0k1dnRDaVdxQ1B1V1FGOGF3NVE0eFNFUVl1ODdmQVRPbEQteGhmREgxUThFN3F0dU9ZM3B2WF95RkdYLUZwbDZsbUt2NUhiOHRaUFVBQkZ3a0U2WTFrVFk1ZkZwemNnOGNDeFZ3MDh5VVg4ekRUQnpLbFdzVDlISWpLejFw?oc=5",
+      "date": "2026-12-30T22:39:40+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "cae71097ab41365556e6",
+      "title": "LA Art Show partnering with GLAAD for January 2027 edition",
+      "summary": "",
+      "publisher": "See Great Art",
+      "category": "アート",
+      "region": "北米・国際",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQjV2U0ctNTc5SkZmRjIydWtqczlJRURsenhLUFpoV05nWWV2Nnlib2tjZDhwTm5wMkpCU3JnaXNnUEJrQ2x0ZXdWWU9YWlkzcGFOaFhRZjBiVUhHWlFxU0pCbi1jMGxwdGR3cEdhWmZkcUVIenNPcFo4QTh4VlpwS1lLWG1WQUdtLUxfWVMwTVU?oc=5",
+      "date": "2026-12-30T22:39:37+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "4a3be2d7dd6d0f30064f",
+      "title": "Le Zoo Art Show prolongé à La Défense jusqu'en juin 2027, avant Lyon : nos images",
+      "summary": "",
+      "publisher": "Arts in the City",
+      "category": "アート",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbFhKcDFJTkFwY2NDOHJSdjA5OFotVkdhclphaXItVkhkY0ZaMkdhRTI4QkdTVENKRUdMZ2lvejc5d0tYWS1DbjJ6VUY0SHctdTVRNVV5QVMtMGpmT0R2MGZDZnlnc2JPNjBOS0poRXMtUWxnU19qSE5yMEIxZTl2em5QSWlMVTc0eWNobkpjVTV5ZHdYRklfUzRlTklRUTg?oc=5",
+      "date": "2026-12-30T22:28:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "e14f0c5a38fcd2715239",
+      "title": "- Tate Shop",
+      "summary": "",
+      "publisher": "Tate Shop",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFanU4M2tzemxXNWFfWFJJZGNOODJOZkdDaU8wOVdQd0dWQ01Va0hKeVp2VkkyaVppNEczT014N3lWMEN5dWhKMk1uMXBwaUh4Zkc3dGtfOTZhc2Ry?oc=5",
+      "date": "2026-12-30T22:12:46+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "ff39bd569b217e6af0cc",
+      "title": "The Sand Castle. 1961. Written, directed and animated by Jerome Hill",
+      "summary": "",
+      "publisher": "MoMA",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZT0x4aUJPaFpFVlU5a1kybXhyaGp0OWhkMHVmMWNHYlpReThkZGFsUXptcmFPOFFlMkViM2pPdmNCT1hFTHBUeG81UVFzSDhMV1pmTg?oc=5",
+      "date": "2026-12-30T21:54:46+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "1c33f7adfcfd74d6e507",
+      "title": "CAU/BR avança na integração profissional da arquitetura no Mercosul",
+      "summary": "",
+      "publisher": "Conselho de Arquitetura e Urbanismo | CAU/BR",
+      "category": "建築",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMElJcWZQSmRBbjdPS3VfNFE5SkNBMEtJYmw0UG1zVTRSakdvMG9qN3B2M21Nek0xZ0gzdjFDbHZFbnZCTzVGMTQzYkd1MGVPM3NTU1JZUl9WSEhROFZvN3R3Vk5QM1cwYjUzRjNWbVNGVWU4bExuQzhaMlB2cnVfcUpfV2xrMmxZZWhrYlk2V1lYcUk?oc=5",
+      "date": "2026-12-30T21:50:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "411914bda44e9ce68470",
       "title": "Jeddah Tower is now over halfway to its 1-kilometer height target",
-      "summary": "Construction on Saudi Arabia's Jeddah Tower project officially passed the 500-meter mark earlier this month, bringing the long-delayed megatall skyscraper another step closer to its ambition of becoming the world's tallest building. According to a recent report by Arabian Business , the tower had re",
+      "summary": "Construction on Saudi Arabia's Jeddah Tower project officially passed the 500-meter (1,640-foot) mark earlier this month, bringing the long-delayed megatall skyscraper another step closer to its ambition of becoming the world's tallest building. According to a recent report by Arabian Business , the",
       "publisher": "Archinect",
       "category": "建築",
       "region": "国際",
@@ -178568,12 +179639,24 @@
       "collection_method": "search"
     },
     {
+      "id": "1685ef0d177284e696c1",
+      "title": "Prince Dr. Abdulaziz bin Ayyaf’s Publications Remain Relevant to Urban Planning Debate",
+      "summary": "",
+      "publisher": "EIN Presswire",
+      "category": "都市・公共空間",
+      "region": "北米・国際",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYWl5dGwyS1lDSU1ZcFFsM3FpN3RYUXNaUDhjclluaFJiVTVWQUE3UmFUNi1hdFFVOGx3bVFPNjJPMDY2cllPNFplYm0yRWZBdzQ0ai1yY1JCcVI0d0x6LVpzcXRFbTBNMnJ5UzBtenNIUkhIUGFVZGVQYUYwdHB0bGNEbzRzcEtTcmpSQ0s5NktCdUxGeXdFM3VoT003ZDE2c3o5c0I3UnZIcF9sSkxHS09vZHlXM1NVTVoxQl92ZXh2YlEtWUxzaVoyOEU?oc=5",
+      "date": "2026-12-30T21:14:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "de4efb793fca65080d00",
       "title": "HERITΛGE launches project to safeguard earthen architecture in Sudan",
       "summary": "",
       "publisher": "Popular Archaeology",
       "category": "建築",
-      "region": "南アフリカ",
+      "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ01Jb3cwRllWVzQ1MmVmNFJlR1pFZjUwN0EwamRjRzNvcU10bXM0ZTJZN1hIUU1RT19GYUJmdEN1OEZ2bEt6ZERWeVVuWC1MOVVjRmY1WXJ5X2YwcjluZXRFUEhKSmRaMFJQbERtbnNXWTVuUmtQZU1sYUtqd0ROSnVSNnFwNERtakFNWnVLVFdVWHFQY2ltYTVzeHFBLV92ZlpoS1hFcFpZdWVSWWhjM1lFWGw?oc=5",
       "date": "2026-12-30T21:10:55+00:00",
       "importance": 0,
@@ -178600,6 +179683,18 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWGxvRnBPYlliOXlmdmNsNHkwdlZwUXk5a1BCQTNOckw0Si13NDh3MDBUUkpaQlRmM29TX2w1N1pOcnFNOXZUbjlLQTBlWVJITTViTVVB?oc=5",
       "date": "2026-12-30T20:52:42+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "f0c791ccd455317608ef",
+      "title": "画廊 巴塞罗那 Roca 美术馆 / OAB - 16",
+      "summary": "",
+      "publisher": "ArchDaily",
+      "category": "アート",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcGNfZWI5YWs5ckFTLVBZMG5LNWtGWTVwSFFlcjNzYXRGbUs4Y0lleEVKcjZFQnF0TjN6ekRiejZFcGdkaG9qbmVtTGRLcGxiR1dmNTdsYmpBY3VFNmhqa1lhcEFManJSXzNNdVNBV041T2JNTWhMZldoeU1aNjMtTUhIN2t6aERzcDJwUDdkZFV6bE9rVUxyS1VXbVFvUGRJTVNPcWhkRndBZXNJbXNxa3VHcm90YVBNdUIwdlVqMWFTLU5na2xXLQ?oc=5",
+      "date": "2026-12-30T20:49:52+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -178647,7 +179742,7 @@
       "category": "アート",
       "region": "イタリア",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkkxSUVvdXp5cmszZTMtRV9tMjNvYl9RVDNaemUxcnJ5THBQdWpjcV9YdFhQdTRUSDc1cndFRUpIcmpNRC1yS0NHWnRnVGJteHRLVFJWUFVIbUU3M0RIelpqQy1pVkZDaFVoOHFaX3FybGpvQTF0Sk9wdC1vY3RzNmdvX0I?oc=5",
-      "date": "2026-12-30T20:45:34+00:00",
+      "date": "2026-12-30T20:47:12+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -178688,6 +179783,30 @@
       "collection_method": "search"
     },
     {
+      "id": "0339bc643138ea995cce",
+      "title": "برنامج زايد للباحثين في الفن الإسلامي.. مبادرة جديدة محورها قطع إسبانية",
+      "summary": "",
+      "publisher": "صحيفة الخليج",
+      "category": "アート",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxOZ3ppRmNVOXgwZUNNS1EyQXFRWHZPemFHMjdoYVVldndhVm1Ldk52ZWg2U2I4QXF0QlNKcFlJOEM4cE9nZ1ZydTljVElpenNVY0V1Qm1lU0hPUFdaSjhCNS1lQ0w2OHpkR0M2cktiUENwcmV1YVpGcTBobkdyY19KWV9CSVlySkM3dEVGdVVlTGdsWWtrSjZmSEtCWHVDT0l0dndZSmQtUG96dmk2M2J5OGw3bUlSdnlWeU0tV2pfZ1haa3dHMjBTcXF1ZVJGaHgyUjg4NEVQRVhSTEFIMkRnYk1oTmxuVmx4dF83elhLVjdHQjdvRzZBZ3FPLVowbktRbl9JWjlFZkk5R0VPT21lMHlFeTBidkQ3S0JRSW1KT3YzSl9WUDBfcF9pb1pKUlowNFlhalJIbTd2a1ZPd3BDUS1tLThJcXBtei1KVFRpbVZ2OVdfZXBLOGZJOGREdFE4MFQ2VGl6ZDlPeERlWmMtWlJaeWx1SDRmUTNWY0pjdjUyQ0ZHSVpIWEdhM21yYl9XNENjS3FUdzFBZnBDQ3FRblRDMkd5RnVYV1ppSThPak44V0ViQzdLTDY0b2FMaHR2TG5tQTRnSGhPa1lqa1FQQjB1WkJLUS01RURMVVJJUzN6R1FUNVYtSGdpT2FsNEdOSUdBZHNSczN0QkgzRFJpUUpYNXBWTGFVMVNNaW10UDktZXdmM21kc0lSQjZBQWY0dlh4X2hIdTd4VDgxN0FtUlNBMnZENHJ0YXBVTjZXRkFKUThpS1ZnZndVX18zR1pod0tkOUlKZ1Z0d1ZKWXRMa2FZV3FfR0hIdmJ1T0FieGwzU0JYUWFadUs0VFhNOFVsbi1kRWtrYUJ6VHRBRUpmZ2pTczhEQm8?oc=5",
+      "date": "2026-12-30T20:15:13+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "8c8a67c2a5b5525e4af7",
+      "title": "Venezia Mestre: Damiano Fasso. Play the Future | Nuove forme dell'immaginario digitale",
+      "summary": "",
+      "publisher": "Itinerari nell'Arte",
+      "category": "アート",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQd1FaWm1ObXNqN1poU3NnYlVGSmFtMWh4SjNpeHdSdC1Ua1RVbmlEOHp6dno3NGNlenJaRm1RWGYzcVhjNC1fRFdHOG1rQU5vTzBMZDJCWWRSV2xrZ3EzSGlFUVp4cVBEYmY3NlByeGNfNWs4RHZ0YWJMcm13bDBVUDhYWEE?oc=5",
+      "date": "2026-12-30T20:12:10+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "927e900b8ed6b6f4ef72",
       "title": "‘Ladies First’ gallery at m.k. contemporary art features 6 Santa Cruz artists",
       "summary": "",
@@ -178708,6 +179827,18 @@
       "region": "イタリア",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT3hfNmxtUldtTWhtbWYybTc3VzZvalZObEx3VTlQOXlkRWlVaTVlS0w5Q0lxckpwMWxrcjhyY3AwTDhOVHhYMWhXZ09nRmM0TVBGWkI2MkkzNnAwRVU5cWo4N3VTMWRvWWVfV3BEM0ZRUUR5U05jZ1pJNk51eDlhaURhMlZVTmF4cXRmUmwwQUFmQQ?oc=5",
       "date": "2026-12-30T20:00:56+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "6835d2e2a2f9e8e11606",
+      "title": "Director of Interior Design at Payette - Boston, MA, US",
+      "summary": "",
+      "publisher": "Archinect",
+      "category": "建築",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DQ2JvLWJUU0p1LTlTekVySkVSYzdWM0toZ2thRVhSOWZhQW5PemtFTnMzcTZSX0poNmMwdDNuRG94ZWFCQml2a3ZaRG5JcEFFLWVHY2ozeTZYS0JNdHd1NE5rQVVqVkpIXzJYSUhMajUxM2p0dUFzeC1B?oc=5",
+      "date": "2026-12-30T19:59:36+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -178756,6 +179887,18 @@
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10bWpkR0FPZk9tR25ucHV4Z3VjTVdXdG1Cd1E5ejFvUWgyMFk5bWt5UjdtbmlFT2tQWUxobGpXRzJNa2xqT1EwWGhfM19tWmxURV9MRTFQSTRqc0c4WndpbURtWnM0Y2pnQjdkMlhlSnVlR3BZaVdDOQ?oc=5",
       "date": "2026-12-30T19:54:01+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "dd7b845b024120960f72",
+      "title": "Hufeisensiedlung in Britz: Architektur-Führung durch Bruno Tauts Welterbe am 14.01.2027 in Berlin",
+      "summary": "",
+      "publisher": "Rausgegangen",
+      "category": "建築",
+      "region": "ドイツ",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2luSnNpU2dXVHFCQ0tsRjlOeDd1WlZnMXNDNG03Q3ZNTlFNVXFKdmZvWUpHS2FSZGtIUVdJdWZmRU5hSmx2ZHFZY3ZnMHVCVHo4X0JsMHowVFVPZ2p4QlhhbkljMVQ5TzU3SGdWMnRrSl9EZHBVc0Q0VmdzLUE0TmpteHRrV205eTFXRGg5aVhiMS1PZlJlNUNaaw?oc=5",
+      "date": "2026-12-30T19:42:41+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -178820,6 +179963,18 @@
       "collection_method": "search"
     },
     {
+      "id": "27bd5431a16333063086",
+      "title": "Cerro Norte tendrá la Plaza Conexión, un nuevo espacio público diseñado por jóvenes del barrio",
+      "summary": "",
+      "publisher": "Telenoche",
+      "category": "建築",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWFR4azUyd254N2JDZGpQM21kWWVxcS1mVEhjZWwyUzZqSU5HX1JSSGNHLVBzZTVSSW9JdTRPWWJESlRYTGR2YUs0ZFRKZDhMWE9PTlYwQzR0OHZfU2ozVW1kNjR2LWhweFRpYXZVWmFlYTFEcEVtOW4yNVpDanc3N0d0ZW5rVzhJUjVycnNwM0JFakhzVVFsLU80VklUZ2hvM0QxNnZUZlVkdm83RFpkLThfblVmRWlyTzcya1I3OHRCbkM1bWtBMV9GeEFqeVZJak1QbdIB2gFBVV95cUxQVG5QZktNUWJNdzRVZ2swTWNZUlB5VjBZNGFXN1pnQ1VtdDZ4LXhZdTRzRUhtZDlMbERWb29ydDlyeTJkLTE1aWJhSGZFa0FtU0p0N0NDZE1nNF9xLUdlTEpWWVB5M0VLbFd5STFVaklic2stQ1luRWMyWUp0T2RUakE5Q25tSjdTb1ZiSFBzRl85c3BLOC16X2F5ZXZkR0lqd0dkdlpjQWZkVUxvempyY2pEa3ZSQ19tbkY5RUVxTkN0eGw1Vks3clF3cFloa3kxRGVSRkpJU2Zndw?oc=5",
+      "date": "2026-12-30T19:29:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "b222ea1f83871ff97d05",
       "title": "建築師協參全國學術年會",
       "summary": "",
@@ -178844,6 +179999,18 @@
       "collection_method": "search"
     },
     {
+      "id": "91309dc338dc0325ad55",
+      "title": "Gobierno de Yucatán recibe Plan Maestro para revitalizar Paseo de Montejo; ¿qué cambios contempla?",
+      "summary": "",
+      "publisher": "Diario 24 Horas",
+      "category": "建築",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEJNbDdsaVRQMmlSYjRHWnc3ZFVmYm1yVHI4MGE4RHQ0Z3QzV29GOXlmUHNBYTczcVNpeThpZjRwbXVHaWFGZHJ4XzZoYndhNkZEN1RMZkN3d3NYa0tNX0ZyRWhCNmNFQjkyM3BLWXNnTGR4ZlAxeHg5blRBQlQ0Q29jbnJLRHpaaWFjdmV2OF8walJwbU1kMGZoRzhmSWZmSElydkJaUnRJUlJxcHpQQlFLeFJHTm9UVXBlX3czdWFtdw?oc=5",
+      "date": "2026-12-30T19:18:09+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "9af1b49c935ad7631775",
       "title": "Salamanca dedicará una calle, plaza o espacio público a Sebastián Battaner",
       "summary": "",
@@ -178863,7 +180030,7 @@
       "category": "アート",
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ByTHlDeXJ5WlVHN2N4ZVJiU3VnV3dqUkFCemFaanNiUm84M0VzZ2NhYUpnc3VzamRQZl9LeTF0Ml9QeVgxOFZkcG5GNTh0NjNMZjc0SE1GN1pnaS1Nb3ZkYTZVZXZrZHFKRmVwYVkxdHpKTjhUTW80SGoyZDRrTUZrei11Wk9fbzJsOXc5ZE1ZaTFKbXJvQ0JWbHVMWHFwSUlsNG5NZHBydUE?oc=5",
-      "date": "2026-12-30T19:11:56+00:00",
+      "date": "2026-12-30T19:11:02+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -178892,6 +180059,18 @@
       "collection_method": "search"
     },
     {
+      "id": "a3ffd6a8c5df68166753",
+      "title": "ONTO Álvaro Obregón / CRB Arquitectos",
+      "summary": "ONTO Álvaro Obregón is located in the Roma Norte neighborhood of Mexico City, on Álvaro Obregón Street. This area is known for its blend of locals and foreigners, as well as its vibrant social life.The building combines units for sale and for rent, the latter under a hotel-like scheme where investor",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1191124/onto-alvaro-obregon-crb-arquitectos",
+      "date": "2026-12-30T19:00:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
       "id": "6c114aacda797c5b6f78",
       "title": "UNESCO Chair on Water Diplomacy, Water Resources Management and Environmental Protection",
       "summary": "",
@@ -178904,14 +180083,26 @@
       "collection_method": "search"
     },
     {
-      "id": "e14f0c5a38fcd2715239",
-      "title": "- Tate Shop",
+      "id": "511cde2b270dc875f861",
+      "title": "باريس: ملحق مدرسي قديم في حيّ الماريه سيحتضن جزءًا من متحف الفن والتاريخ اليهودي",
       "summary": "",
-      "publisher": "Tate Shop",
+      "publisher": "Sortir à Paris",
+      "category": "アート",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNM01ycTdTQlduLVVtaHJGUHZXT01ra09RcjExcDhYaXVWbXR3MXpoSkhnSWZ1Tjk2NlJiYjZRTi1Bamp3M1NVbnRMcmEtOUtrb3FhcE9zXzV2d0FSbUVhQTFfMFVWdW5GbWw4UlQtYnFwOFA4cTBKN2FneDhJNWJvX1J3MkxITmczUDN6eVBxbE83Rnp6UlJHMjlFQUhpWFZfVGdnR2pHV01rN3hua2dOZVMwSXhDWlpBR29BcnFETGJkX3lsMHBFME5fSkdHalhxaTY5NEJSMXEzRUhTVlExMGVMdDE0cWRBalBkR1ROcTkxT3g0a00yZw?oc=5",
+      "date": "2026-12-30T18:49:11+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "d4f23a469585bfa1b8e3",
+      "title": "A Selected list of periodicals (of the UNESCO Regional Office of Science and Technology for South and Central Asia), 1, 1988-",
+      "summary": "",
+      "publisher": "UNESCO Digital Library",
       "category": "アート",
       "region": "専門メディア",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFanU4M2tzemxXNWFfWFJJZGNOODJOZkdDaU8wOVdQd0dWQ01Va0hKeVp2VkkyaVppNEczT014N3lWMEN5dWhKMk1uMXBwaUh4Zkc3dGtfOTZhc2Ry?oc=5",
-      "date": "2026-12-30T18:45:47+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mLTBENEhZRnFwSDYyUVloZEhKdl83bEFfZ05sWjQ3aHR0OXBTcGNyMllOWldKd0Y4YndXMmNJODBzd2xFNmNucWxoanJSX01Td2kycVJmOE8zV29BbTBz?oc=5",
+      "date": "2026-12-30T18:37:19+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -178952,6 +180143,18 @@
       "collection_method": "search"
     },
     {
+      "id": "f9e15f15b25e2ffa275c",
+      "title": "韓国国土交通部「再建築負担金の改編は国会決定」…ソウル市の「10万戸供給支障」主張に反論",
+      "summary": "",
+      "publisher": "BigGo ファイナンス",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNa0RhbTRrSzB2NmI5blVlcnZndG9Fd2Qta1dGR3E5VE9VcWhSU3F1eURRTTJQX1VPZ2FFQkpwQVNMNWNsc3ZqSFh6dGozcXh2MVhaTktkR040akJTZ3JRdnQ1V2FzcThxeGk2UGZoU2lJeHZv?oc=5",
+      "date": "2026-12-30T18:15:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "dd2225941c8ea0599def",
       "title": "Música, ciencia y arte contemporáneo en la agenda cultural de enero en Castilla y León",
       "summary": "",
@@ -178976,14 +180179,14 @@
       "collection_method": "search"
     },
     {
-      "id": "66aebc9dbe5fee4a82e4",
-      "title": "exposições em Goiás batem recorde de público em 2026",
+      "id": "561f9f7658f0502657bf",
+      "title": "Un Cielo Apagado En Cavancha: El Costo Social De Renunciar Al Espacio Público | Mauro Zarricueta Rojas",
       "summary": "",
-      "publisher": "Tribuna do Planalto",
-      "category": "アート",
-      "region": "ブラジル",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMU1fZWlSM2pwcDZQTnN1SGllQ2I5eDNjTDVTOFJCazhQaGVjZ0NBdFdyZ2R0MXJYQW1GZzgzVDkwOG1QOHB0WFZIdF9LQlBaRHQ3WXdBV0pMeEZGQ2FlQkU0cGZWYk9pU0paV1piQzlOV1FjMTZQamFlekZ0bmV6VGNibEhyajFEcVJZOW1R?oc=5",
-      "date": "2026-12-30T18:00:00+00:00",
+      "publisher": "El Sol de Iquique",
+      "category": "建築",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMDMyNHZHY1EyT2lEMGxqUVQyNGp6UmFRV2FlN3hXMXlIM3JhSzhsNkNmY25LSzRWb2NtUmZXajB0SWg4anMxNlZsYlE4M3pXQ2hpem52c0RfQ0Fjc3lTd3RxaHA5NTl3OWFLVWVFY3BZMEpzN3RISVdhaUcxMUYxa1BldVhYdjVBdWp5YVVmck5Gc3IxdF9QWEpMTWFKei1Zel9OdE1LOHFwZkx0ZUlBWGtYVWxxNEh2ZVg1RHFzMUNhR0hI?oc=5",
+      "date": "2026-12-30T18:02:06+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -178996,6 +180199,18 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQjRfTHIwQ2lOeTFtWEktZ2lRejYwbFV4UnJmc2tSR0VDM3kzd1VLbU5EWlFiaGt0dnR0ejlkTC1OVjNiTm0wdE1iZnR6dXVtZGJ0MUJKTjY2VUl3VnBVTXNtV1NUY1pmemw1ODRuel9CSF9pNk51cWkwZ0dDX2UtS2JwV1dvdk5uSUFQSVpvdmY?oc=5",
       "date": "2026-12-30T18:00:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "0f86cbba1efee9669eae",
+      "title": "Nueva convocatoria de ayudas para el sector editorial andaluz",
+      "summary": "",
+      "publisher": "Córdoba Buenas Noticias",
+      "category": "アート",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa1ZZY0lfVjJMbUtpa2xhaXhzY3puSTZrNEQtQVFOY0pBWGduYllLSFVNamNsUzhpMzR4M0ZKNHpxZ0lMVG8xY0VYclprSy16VWdBcWVPTE81TXVLSGpOejJfdzRpYXZ4VTBfS3A0Ym5NcmFiTWpVYU41ZGVReDl0aGZPcnp1SzRNWk9tUjViRWF6aGFlTmxOcnVfakdJZVhxeHF4THRmb3hnNHJKOE52YkVjeWU4bVFoZDFtYW5FYk9OdHdKNGJseTRvM21hdVVFWjlRMEJCTdIB3AFBVV95cUxOQlYzTEZiR3FaV3F2d183Y3ppSzZSajFZam9COUdZN1dieFluQ1pmZ3EtZFhhcnVhWTVpRkM0ZFZ6bVdrYkZKd25RSmdXSnVyZUtIZ3VjVG9rcG0yU1dDOEpmT2JJc21mUDZjamNZNkI2YUdDQnowYWpLeTRFUm1IZEFOT216eVE4MFQ3NHJkZVYydDRvUFZMblpmSnFTeTZ3LXdVNVVzSFpRZWRTd3lHV0N2SjJhUmFlQUdJUXlsaERSYlpiYjYtSlJBU1JtOEFBMExvM2RpOTFCdk82?oc=5",
+      "date": "2026-12-30T17:57:32+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -179132,6 +180347,18 @@
       "collection_method": "search"
     },
     {
+      "id": "945fa35b5d75060091d3",
+      "title": "La force singulière de l'Art brut, fêtée dans deux expositions",
+      "summary": "",
+      "publisher": "La Libre.be",
+      "category": "アート",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb2xyQzNial9neGoxM3ViYmwwVmdxZUxmcnljaUQzT0hXc0JlT2xJVGlMeGZCSUxPQko3ZWdyNXJGNDFBNkVpMm9PcXBPc2tFa0pIZWlWdnlCUVFNc2tXdGZSZGtXamlOZG1YZkJfa3k5ZjVObFlfR0NDd2Q3bFVFd2NfUXlTTnNpdmZmVzV5SXphNThCQzZtOHZMbU5ZeW90UFNhUTVFbm82RC1WWmxybmJ4OHkyN3lLNmJvZURrTGNycjQ2YkhDaEFIY05tMmpY?oc=5",
+      "date": "2026-12-30T17:12:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "5c56f49d8a2b0134df55",
       "title": "Family Art Making: Shape, Carve, Sculpt",
       "summary": "",
@@ -179144,16 +180371,16 @@
       "collection_method": "search"
     },
     {
-      "id": "96ff46c2794f36073a8b",
-      "title": "Judith Elkan-Hervé, gardienne de la mémoire du photographe Lucien Hervé : « Il s’intéressait à l’architecture en tant que projet politique, philosophique »",
-      "summary": "",
-      "publisher": "Le Monde.fr",
+      "id": "2030aeded2bbcb1e1a95",
+      "title": "Prism House / PS | Pascali Semerdjian Arquitetos",
+      "summary": "The urban disorder felt when walking along Brigadeiro Faria Lima Avenue gradually dissipates upon entering the adjacent residential streets. It is within this transitional context that Prisma House is located. The main facade draws little attention from passersby, revealing only fragments of its mul",
+      "publisher": "ArchDaily",
       "category": "建築",
-      "region": "フランス",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOYmQ0MDFSSXM3ZmJ2Qkcxd0NrUThWYjdRWXZSR1Z5NGp5UjBKMFpyWjlrVG5saE9lTXlERXV0TUgwTkdINGJmVDhFdHN4QXZHeDlCb0NDSFFiYnA4TWtWdWhFR016Ym1WMFdwZ3NsVGEtX3VGLTIzNktJV3V1MGxMSEkwNm0xOHRoUjdrb3MxbUVpZTQ2bWVwb0ZLQWlPRThoV0lBYnl0MHladTFRZFd4R2szZ1hqd1ZyU0VyZEVIc1pTaTlic19xQnU3SUpzRUpnMi1Xd2tRelBRdU82WjBoOU44VWZ2VmZFVnJobW84R2JWRjhWUVladDc4Y1hUaWZ4UlF2UG45V3JoVHZyeFlQb1pXYkk1dC01WVpjY01sZzd0TjE1MDFZVGRpWWhQZUxiMW1tZzFRZFZJUDQ?oc=5",
-      "date": "2026-12-30T17:00:09+00:00",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1191026/prism-house-ps-pascali-semerdjian-arquitetos",
+      "date": "2026-12-30T17:00:00+00:00",
       "importance": 0,
-      "collection_method": "search"
+      "collection_method": "rss"
     },
     {
       "id": "df9a2ea36a11202444fe",
@@ -179265,13 +180492,13 @@
     },
     {
       "id": "77bf6060eb26e625bf9c",
-      "title": "Place-Based Designer at buildingcommunityWORKSHOP - Dallas, TX, US",
+      "title": "Place-Based Designer at bcWORKSHOP - Dallas, TX, US",
       "summary": "",
       "publisher": "Archinect",
       "category": "建築",
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxd1dSTVFCNGlmWUR0anBDRFlCSXdOUWkteFAybXBtU25JRDlZV2JrVEFfdk1tRjlWSWo1MFZaQk1XR0tYRTc4V29FSG9sUTg4Z1Zhd0ttRUtTalBlZXNpc2pkd3c0b1V1T2JIZDlBb3Q?oc=5",
-      "date": "2026-12-30T16:35:44+00:00",
+      "date": "2026-12-30T16:36:53+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -179288,14 +180515,14 @@
       "collection_method": "search"
     },
     {
-      "id": "0339bc643138ea995cce",
-      "title": "برنامج زايد للباحثين في الفن الإسلامي.. مبادرة جديدة محورها قطع إسبانية",
+      "id": "c417542f19a9853b2759",
+      "title": "Un nuevo avance permite reproducir la compleja arquitectura del músculo esquelético",
       "summary": "",
-      "publisher": "صحيفة الخليج",
-      "category": "アート",
-      "region": "中東",
-      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxOZ3ppRmNVOXgwZUNNS1EyQXFRWHZPemFHMjdoYVVldndhVm1Ldk52ZWg2U2I4QXF0QlNKcFlJOEM4cE9nZ1ZydTljVElpenNVY0V1Qm1lU0hPUFdaSjhCNS1lQ0w2OHpkR0M2cktiUENwcmV1YVpGcTBobkdyY19KWV9CSVlySkM3dEVGdVVlTGdsWWtrSjZmSEtCWHVDT0l0dndZSmQtUG96dmk2M2J5OGw3bUlSdnlWeU0tV2pfZ1haa3dHMjBTcXF1ZVJGaHgyUjg4NEVQRVhSTEFIMkRnYk1oTmxuVmx4dF83elhLVjdHQjdvRzZBZ3FPLVowbktRbl9JWjlFZkk5R0VPT21lMHlFeTBidkQ3S0JRSW1KT3YzSl9WUDBfcF9pb1pKUlowNFlhalJIbTd2a1ZPd3BDUS1tLThJcXBtei1KVFRpbVZ2OVdfZXBLOGZJOGREdFE4MFQ2VGl6ZDlPeERlWmMtWlJaeWx1SDRmUTNWY0pjdjUyQ0ZHSVpIWEdhM21yYl9XNENjS3FUdzFBZnBDQ3FRblRDMkd5RnVYV1ppSThPak44V0ViQzdLTDY0b2FMaHR2TG5tQTRnSGhPa1lqa1FQQjB1WkJLUS01RURMVVJJUzN6R1FUNVYtSGdpT2FsNEdOSUdBZHNSczN0QkgzRFJpUUpYNXBWTGFVMVNNaW10UDktZXdmM21kc0lSQjZBQWY0dlh4X2hIdTd4VDgxN0FtUlNBMnZENHJ0YXBVTjZXRkFKUThpS1ZnZndVX18zR1pod0tkOUlKZ1Z0d1ZKWXRMa2FZV3FfR0hIdmJ1T0FieGwzU0JYUWFadUs0VFhNOFVsbi1kRWtrYUJ6VHRBRUpmZ2pTczhEQm8?oc=5",
-      "date": "2026-12-30T16:29:44+00:00",
+      "publisher": "IM Médico",
+      "category": "建築",
+      "region": "スペイン",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdlF4TGg4RUJxZDQ1aUx0TGotQVJlNTdFbEoxekVYVzc0bWtDMmNqMWhJYzk4aHVyd1RJaVJRTjlLaWRXOFJkem5JczlHcnhsaWRQc0dtQVpSejJ0cGlkS3BvVVkzcVdnbC1sQVJSTHJVMnBjbmQyWW11QklSTHpJSXVpNEtPWTdTUzNhSjJqTDRTZjFjaldKSkN6VkVGdDcyOFBOV1ZTY19iSVNWZEFVUmFZUHRDcE1tcGZra2RXVnhaZ9IBvAFBVV95cUxPTm5SZjVHdXdMa0V3ZWFPamM0dGh1eTBLOFktbFJqRHNVQ05scC1rNTN4ak5ickdOZzNCREdYRGtWdWsyUFNfOHBYODhUdHRpUzB3ZHkwd0IyeDc0UHZZZER6dzlBcWJqc19mcnZtNWE5WkRpTmxzZzFocGMxN0pYc3NHb3c2a3BkcldvQTRvMTRtWmdaTklFVkpVd0FFNnlpZ182V0FHZ2xPOG8xemtvUHp0UENNalRDYWMtTQ?oc=5",
+      "date": "2026-12-30T16:32:00+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -179324,14 +180551,14 @@
       "collection_method": "search"
     },
     {
-      "id": "4a62ba009f7b7135c9ed",
-      "title": "- The Architect’s Newspaper",
+      "id": "2d871aeb687fb3a5632f",
+      "title": "Buscar | International Institute for Capacity Building in Africa",
       "summary": "",
-      "publisher": "The Architect’s Newspaper",
-      "category": "建築",
+      "publisher": "UNESCO International Institute for Capacity Building in Africa",
+      "category": "アート",
       "region": "専門メディア",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRjR5dVEyLVR3S3ozeUJOTF94VWVjRnpYVTdCeVU0QTFQVTlOZEFlampwcHhCX1ZFNmluTzFPQXlhWlJIRzFkczlOTEtXV3k5Y1gwNlM5Szc2dFNJell6RTNmaVpoMGVlZFF6ckFWZUlCdmRXbUtrSmM4NVQtX3BicGZwM3BrcDlldXJmUVoyZWU?oc=5",
-      "date": "2026-12-30T16:25:22+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPMWlKMGV2a3BRYzBJRm9Gd2s3aHBNVnhvY2NhR1U4cXM4YkFLQVBpOG90ZnJLUXZvcnhnZ0hmMVJDdFZVT0t5NWx6d29jZWN2NWM0V2ZIbm01RDBlcXBhZ1NOVDlZU2JuN2s5Q0xfdkdlZ092OE90U2g4X3hZS2xFcE9aWDQwOVdBSE5hRklPX0pXRm14V2lROVpSY3hTSkRmTks5a190VVRHdXQ1Y0hpUGd6WEI2NnViek9lZm9aYXJLbWdiUmtPZkVWeU84dmcyb21WOVpKU1U2VzZ6TXdMSVhHV3E4MDdEd3VGN0doX0pqQzVJTnFmLWpaeHc4bUJWemgxVVd6cEtIa19mNFdPbG9INHNVazd6UzVIMEY0aEs1TEhNWjZtMUR3?oc=5",
+      "date": "2026-12-30T16:14:59+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -179444,6 +180671,18 @@
       "collection_method": "search"
     },
     {
+      "id": "20e38d1531c4d7a2aa67",
+      "title": "Auctions Oct. 12-18: 19th century art, modern art and photography",
+      "summary": "",
+      "publisher": "Finestre sull'Arte",
+      "category": "アート",
+      "region": "オーストラリア",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWnktcHBLSnhIdmQ2ZlViV2lWbHJwVDhPcnlsV2FPcjJtdl9qNjdnQmwzWGJESmszZ3d4ZlJxRlQwR1pjd2pZdHRWS2wzd284c3FzMkF5cGNaTm9MdS1tMmY4UnlRV1dHZ29jWU1WandEZC1lUFZ5WUhmZmFmcHc5aWR1dFk0bnQ1ZTkyMEQzYkNtMjBvdGR5S282OVVvZ1BrTERyUGtreDBYaGdxUTZRLUJrbVc3Z21EWjN1MGREZw?oc=5",
+      "date": "2026-12-30T15:43:21+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "d7d4e2b57deb983dcfab",
       "title": "Intel Arc : l’architecture Xe4 Druid ne serait pas déclinée en cartes graphiques gaming",
       "summary": "",
@@ -179492,14 +180731,26 @@
       "collection_method": "search"
     },
     {
-      "id": "a6402f42a0b8548416d7",
-      "title": "Lucien Hervé, le photographe amoureux de l’architecture",
+      "id": "7756c8915e011da25f19",
+      "title": "Mossel Bay’s rarest plant faces new threat from urban expansion",
       "summary": "",
-      "publisher": "Le Monde.fr",
+      "publisher": "thenational.co.za",
       "category": "建築",
-      "region": "フランス",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYjNZM0pvVGczbTBuWVhrOXNiR2F5NUJYUXB2eWxVblpZWGswYVBzdHdXZXRmNVRqV1hFbjVPakxVUU1ZQVhrNVpwNm9QWFotWEt3a2FhbjNDSjF0a1VPRjFKWDRlRm9KekZwMXBNSVlsMTBLRURxOGQyYmU2YVZlTlB2cGdWYk9yaWlxc0x6d1BNaDhTcWlaNFRlbFNCQThoRW5kcDN4c1NYLWJ1SlZzZGU0SXROclo5VnVVdE43TQ?oc=5",
-      "date": "2026-12-30T15:30:08+00:00",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczRsRFRCQWczTV92QXRlNnM2WUxvVU9sMTItaXRyZEUtNERpc0dRdTZPYlZWVlh2OHJUTWxZNWY5ZFRCSVpzZHkxbnBNVktHUlZtNEM4RExSVXgzQnFCN1NjWVI0OWZYald6LVlRZF93ZU1lODNUWFZlZ1pPWnhkMFA3SHVoREtpdmVyX09oRHlEY2FFSWdVQ2hRNlZfZE1TUWVsX1N6b0VfR0dIYVQtdw?oc=5",
+      "date": "2026-12-30T15:30:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "cd5f65152f1725f9a9b4",
+      "title": "Manipur CM reviews Lamphelpat residential complex, other urban development projects",
+      "summary": "",
+      "publisher": "Northeast News – Northeast India news 24×7",
+      "category": "建築",
+      "region": "オーストラリア",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmJOVFd4SEthZFdmeFc1d3c4cXZXMTN4SVlBdVJwM3A4bUN1U2swbWZ1dEpYa1FTc1F1Z1VZb2ZZeXpnLWxTSTQ2dzFIMGp6a2F5T3lSdnpUZy0yVjZFaUJHZmNYYU14SDMyWE5HNDB0VzhLM0hxcVNPSGVpMU1oNDNENklrUzZIc3BJQ0Fic0I4eTVoTENWZ3JFVHhRY2M4ejBYOTgxY1I3LVExRThaR0VKaWl4Zw?oc=5",
+      "date": "2026-12-30T15:27:29+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -179600,6 +180851,18 @@
       "collection_method": "search"
     },
     {
+      "id": "f1ff5de3558eb6d9d10d",
+      "title": "Autorizan a ADYC a construir tribunas sobre el espacio público",
+      "summary": "",
+      "publisher": "Estación Plus Noticias",
+      "category": "建築",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFpyU1Zqd0NJQ1NjX3RoaW9sQUlsSHZzSGdGMW9uVnJKdXRfYS00Rmd1cHVwWnBCX0wwNGdQSjZfRHhrUzI2ZV9YZlR3akJCN2stQnFfRTV5UU5vVjlUVWxVUjVRVEZobXJ3SjZZWXdQQ2dxTE9yaWFDNmNZeGhodFhQTEROdEk2QjM0eEdyZy1zMF8tMlNCQ21pUXVsOVNZbmFwYmRUSzRXUQ?oc=5",
+      "date": "2026-12-30T15:00:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "1c30aebdf9858639b639",
       "title": "Thapar Contemporary Launches New Voices, Showcasing Diverse Perspectives of 16 Emerging Artists",
       "summary": "",
@@ -179612,6 +180875,18 @@
       "collection_method": "search"
     },
     {
+      "id": "f616b170ff1f819eb42a",
+      "title": "为一个展爱上一座城，2027申城美术馆大展上新了！",
+      "summary": "",
+      "publisher": "搜狐网",
+      "category": "アート",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdEZtYmhvUV82NXV1TFM3R1FPU0xzVXdURnJTa2tZZC1OVFlxbWdIQThYckpUV1JTMUt4N2x5M09sLXFpekxjd2dab1Y3RjVCcF8wSGtrcEdVNDM1S014MzlrRm9DMEVPR3FidHcyOTFhT3Fta3hRU1pWRXI3bWNIS096Z1hQcmNMRFFYVA?oc=5",
+      "date": "2026-12-30T14:52:38+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "2d041eb152d7501f92ad",
       "title": "5 Fakta Brescia, Kota Italia yang Menyimpan Harta Karun dari Masa Kuno",
       "summary": "",
@@ -179620,18 +180895,6 @@
       "region": "インドネシア",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcERHVXgxWVpUZW1sZzlRVlp0aWhvRFRUTlgwSW0wNG5pZHg2REpFSFo1UE14LWVZbldONkxpT054RUxQZUhQX3lKVG1COVZOREw4ZHNCOXFFOEdlQW0tZjh0UGRJTFc4a2lMM2t4MzhtOS1ZLUplSV9ZYVVlSUdicmI1NW8xdjY3bEQ5WWpNeFlzUUZPaXFIQ0I1NHNRMmVJeTZSS0dqb3ZoaFhsa0VrWnc0cHBtNkh5Zmd4TEFPdVdhQ21mUV9lX0t4MTJPQdIB0wFBVV95cUxOb0RueGk1Y0M4UDllLTRxam5RVHNpaDA3OG9hTklhSEFSM0FGN1E5WVJuZkhza0lsS25EWlAxclZLNjZNMXRCVXROTl9YSlNicnYzOXdCSDhBbHV4WVpqdEsxRWI1ekVZSFRTNl8wY21TLWdDMDUza0FnMXdBR09vM3JBeTdNaHpsbG1BNEJLOFRDQ3dIM21XLXBuNjlSbzZiRzJwbDNJZzlET3NRcU02WjJoN1NvU3FfTkt5VzExM3VOZVRLbkYxQ0RkNmgxY0l4bDc0?oc=5",
       "date": "2026-12-30T14:49:00+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "d0cd30c9dcd0277dfdcf",
-      "title": "台中老屋再生累計46件案例！州廳舉辦交流論壇 從建築修復談到空間經營",
-      "summary": "",
-      "publisher": "PChome Online 新聞",
-      "category": "建築",
-      "region": "台湾",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUU9ja0k1dnRDaVdxQ1B1V1FGOGF3NVE0eFNFUVl1ODdmQVRPbEQteGhmREgxUThFN3F0dU9ZM3B2WF95RkdYLUZwbDZsbUt2NUhiOHRaUFVBQkZ3a0U2WTFrVFk1ZkZwemNnOGNDeFZ3MDh5VVg4ekRUQnpLbFdzVDlISWpLejFw?oc=5",
-      "date": "2026-12-30T14:47:27+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -180284,6 +181547,18 @@
       "collection_method": "search"
     },
     {
+      "id": "ccd8dc0a3b544bcba798",
+      "title": "“fare, rifare, mostrare. Le storie del Castello di Rivoli”",
+      "summary": "",
+      "publisher": "Spazio50",
+      "category": "アート",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3dldzFjOVFPOVhZZXktVndJeFlvdGxNY2pTZWlIdzllUXJIT1U3NVdYMzMzUmpDbjMwNDZRdVFmMHBUT2NrclJSQVpPSnJJRlJKQlBqMkw3eGFCemFnMHBCeUNTcWtJYmoxQUR6X1dOQzFTcGdjSWIxNXF5WTk0RGF4UEk1OTdYNjdPNl9aQQ?oc=5",
+      "date": "2026-12-30T11:41:26+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "f54c10761ce757260061",
       "title": "‘Anupama Kundoo. Building Knowledge’",
       "summary": "",
@@ -180292,6 +181567,18 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0U0dEQ0OS02MC1HRk1wZzZrX2NEU0N2SmZ4X2Y4Sk9NYWg5R0FsZG12RlpaVnBRUWZFR3hHdkdLUFVYLTZ5dVRtM045RC0wbFZlVGUxNlNxMnJlaUJjbVRtWENmamE4QUotQUdXRjAtYUdGVndXb19nSFpWVnpxME1ua3M?oc=5",
       "date": "2026-12-30T11:33:15+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "0d46bb065027bb902a10",
+      "title": "港股異動| 中國建築國際(03311)尾盤漲超5% 房地產新政利好裝配式建築MiC相關業務有望放量",
+      "summary": "",
+      "publisher": "富途牛牛",
+      "category": "建築",
+      "region": "香港",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFJ2N2hWMDdfdDlzZ2E1bmRjZ2JoUmZXRmVqYUMxVjVvN3NHN1J2T1RnUUQ3ZVdESzRSNlAyd1VKMDlLMjNTd19VUG1QV2ljOHc3Y2JqNXVrTk5USW1lNGZyMFQ5OTNZSXBiZmRJaXRXS2REOHFpcGhydXRKYUdGTUl2Qm5FenZWckx3QWFpanRhbUEzalBjYzVrRVJDSGg0b29XWEVpZ09fRE9RREJqTHoyQkdmNjQ?oc=5",
+      "date": "2026-12-30T11:32:16+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -180328,6 +181615,30 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYlhVSjluSHFOYUt5aVlBTjdNUlhncjdSUXNkOXJpbGd4X1NaZUdiblZ0VjhFb3JNaW5hMFlsTURSVzJzLTJ5V1FpYnh2czBnaS04Qm0yYkdpTXc5SDRfaWZfTlJVVVNVdWNJX2lHNzFHWjFFS2tFT29wLWhDSlAzLVEtSERaM3BxOVc3V0RjX2w0b2xz?oc=5",
       "date": "2026-12-30T11:25:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "c49da098a3f79bc55cf6",
+      "title": "تخطط مقاطعة تشاو ثانه لتطوير منطقة حضرية جديدة تزيد مساحتها عن 10755 هكتارًا بحلول عام 2050.",
+      "summary": "",
+      "publisher": "Vietnam.vn",
+      "category": "建築",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNek1Ia0NDQ1U3ZlpYRTljbmFTVVVnSEE0bWtvVDMzOTZwSjJOeFNGdld1c2FOWGQzMDdhWXBHNUZrYlRpdkpCVnlpQ1BnS0NJVW90U3EyM2NHYjFrZGFxTm5aN0xEdFZfcjJTVG1SVVNEMGxybGE3c3FJd21ic2J2amFMVEpvOUd3RmJV?oc=5",
+      "date": "2026-12-30T11:23:36+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "320e5c6c5a5bedcee82e",
+      "title": "台北當代藝術館從修冷氣升級至全館整修閉館3年後將全面升級| 文化",
+      "summary": "",
+      "publisher": "中央社 CNA",
+      "category": "アート",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Xcmh2TkRxZW5xbVE3Z3FjQXJwZVIteEFEVlVhNFY4Y09LOGtQSjd5NEhPNFB0bS1TQjNONHc2emNRT2hKZHl2eHFPMTlWNGQtRVhVUFJqRWRLdTN6WVo4?oc=5",
+      "date": "2026-12-30T11:20:00+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -180376,6 +181687,18 @@
       "region": "イタリア",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUndWVGNFSWxaMnpKdGhhN2dSbnFkbzZYb3V3elMyRmlHdzgxUFEyRnVPWWxUME5yZGtJbThCUWczQ1dGUGlzZTFvMDZDSEtLYzRBS3ZubkJ2RTN4QUdQWFNLcVYza1k0QnBQWERIYTlCbDU4OHpVMjh1QXczU2xtb0t6eTdMSUNnWjQw?oc=5",
       "date": "2026-12-30T11:16:03+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "8b1eaff339f87adb4f86",
+      "title": "Piano Casa, l’assessore all’Urbanistica: “Civitanova affronta la situazione con responsabilità e trasparenza”",
+      "summary": "",
+      "publisher": "Vivere Civitanova",
+      "category": "建築",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1NFRllVdVFrc25kYVA5dlJOT3ZkNk1KZS1TVUtaNGIyMDZIbWkyM0x1RklJWFBZMnpxcURsOFJfS1B2dk5leTlFdHo4WVkzdDltaDFCclB1MU5SS29peDZwMFpIOE45cjh2Rks4WkF0LW1ZTDhpYTE5NEU2SWgtOEFSTDhMcktJUVlNOUxMN2RhcVhnVnplQjRZYnUtamZjbEZjODYtT24xZWlXMmJUdGltNVQyWmZDR1BrQzZwa25aeVhIVkdKanJxQmF2aERiTENJTFJfY3JQdEF4bGhYTjFieGo4Yk1v?oc=5",
+      "date": "2026-12-30T11:16:00+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -180484,6 +181807,18 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkZXVVdVMxRWVqcW1zT05FQzRDdWwwc2xqQ3RQeC1PckZOb2FFckpqNjl2N3RSRE1pdVhzb2tLcDFxcWJMRFg4QUtsLTYySXB4dVluZzE4U2lZejd0S2FJY0FQSQ?oc=5",
       "date": "2026-12-30T10:59:18+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "f5538f409f31bb4277e5",
+      "title": "中國建築：近期獲得重大項目金額合計197.3億元",
+      "summary": "",
+      "publisher": "TradingView",
+      "category": "建築",
+      "region": "香港",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wbS1waThuRGlabkhOeWhQQkpsTVpsc2pBZGpRUHlnSVZ5Z1lUQ28wOGsxQVVnQzMyM2h4V3VTZ1dZTWZlUkRLNkNnc25DdjVYc29nMXFFOGt0cVNUS1BBOERDYzZNSnZKLVUw?oc=5",
+      "date": "2026-12-30T10:55:57+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -180680,6 +182015,18 @@
       "collection_method": "search"
     },
     {
+      "id": "692454a4189a23075130",
+      "title": "창원시, 국토교통부 건축행정 평가 특별부문 장관상 수상",
+      "summary": "",
+      "publisher": "시사코리아저널",
+      "category": "建築",
+      "region": "韓国",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bHVDMUU5d1VkUTRvalloenlERm1INFdBNlU5RWpjTHRQZUFHYWFoN2l2cEJWUEtsYUpNTXhmWTlnY184UDFKWFQyY3lKcU4xb2ZTOG1zV08yMk5SZVRNY0VmNkM5dUlK?oc=5",
+      "date": "2026-12-30T10:07:28+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "e192790dc31178fc3c8f",
       "title": "台北當代藝術館將迎3年閉館整修期（2） (圖)",
       "summary": "",
@@ -180812,6 +182159,18 @@
       "collection_method": "search"
     },
     {
+      "id": "04c5df02dc525fe058fd",
+      "title": "BUREAU-URBAN-DEVELOPMENT",
+      "summary": "",
+      "publisher": "GazetteXtra",
+      "category": "建築",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeHZiemJoZ0s0Xy1ENXIzTDVRTTgxQ3prM2lONklpU1hMUW5GRGJaZ3h6eGxjYzN6Njk4YVRsSElIdF9hSnZWLTdfQ2N0bU5lNW50SnVYZndNRHV0c3djeS1PNjVuWXhUV2VxQTRTZjdteHF0aWhUTjNMYUIyWng0YjhkWTVTRXJLZlZERUdLc0dsUmlKZG1qdF9pcTV1QTdVbkZyMVhYR2pUMmhsN3FiQzQ3TDFvSjNWenc?oc=5",
+      "date": "2026-12-30T09:46:09+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "6e0386b9b3d564c0deab",
       "title": "Makkah's Distinctive Urban Landscape Enhances Visitor Experiences",
       "summary": "",
@@ -180904,18 +182263,6 @@
       "region": "南アフリカ",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZkltV1dkSC1pdEFweVZteEVkUnFSZlc0MWR2cHBmZnF0R19oZUVMRnB6VmlHLWRWd3BQOWZuZXlRWkItN3lKOEg0eXhNdklEQlBLV21BczMzck9DRUxoN0ljQUJPM2JjQldJYU1Hek04Nm4xazhfVDFIS1ltaHVZN1NUbFZtWUw4eXlNZURfNTlyUGxhOGJHMXd0U3JiR0o4TmE1S3JxYXZJdkVhSk9CeTBR?oc=5",
       "date": "2026-12-30T09:26:51+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "30e73e321d1a603e6e54",
-      "title": "Bartomeu Marí: «El arte contemporáneo no es una expresión de poder como el Barroco, sino de libertad»",
-      "summary": "",
-      "publisher": "ABC",
-      "category": "アート",
-      "region": "メキシコ",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWU9kbUtMai1kZTh3VDZrYWFtczgzQ3lmTnVpeWRFSEoxU3prZXphRWlqOTNCMlJxbUl1dGkwU3B0SVFYSDlBSkxmMFRpMXdMVjNqMzJ3THJ5eHhUUDBJanJ2S25pQ1NIYWhiWjJSbENaWjB1aE9VV1VRRDZoTGRQNGs4bzNTendHaGNGanlta2VEQmVETTVxVjhzMVY1aWUwanZ0SG96MGV1dms3enROc21SWGl3UdIBuwFBVV95cUxPS0pHb0JTazQwM1NuUnp6YXg1WDFjM3kyOVE0TzV5RjFkdUlyR2N1a2RaMXJ2SlNpZjJ0SFRzNjVUMTZEMlpMSzRnM3c4SlhmUDNUWEpfQTMzY21LMDNfeUNlVENPQ1BVbElfSWhTTFlFNW9QcmROVmpVQWh2aHlnMFltRTMwZG5ndWZUMmNRRXU5YkNoT1BMYmpxYndSS196d3FQN3hOZk9uak5OamJ5XzF6Z3dxa0FKVGF3?oc=5",
-      "date": "2026-12-30T09:25:06+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -181256,6 +182603,18 @@
       "collection_method": "search"
     },
     {
+      "id": "3da82a45320745862957",
+      "title": "Helsinki in 2027: A Year of Cultural Highlights, New Saunas and Landmark Anniversaries",
+      "summary": "",
+      "publisher": "Breaking Travel News",
+      "category": "アート",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnVkenBjUkdGOWpiRjFQb04yNm5xYnJlb21vSFFPc2ZQdGlRampsYlZ4M2Vkb3ZDc0xnekxQVXJUcVBpMFhNOFcxNmRXLXVjRXVQNzR5ZXc5U3FEYk9rc2ZxMEo3ZTRxMGlrZTk3OUY4ZFpwX0dvSUJCNjM0Z21PVElrN1RKYUVuTmpvVnpUUE85SnNUWExud1NvVzM2cGtIV0ktU25NTFNwbGtjdG1IT240QmhpNnZrUlBaY2NweXVUUQ?oc=5",
+      "date": "2026-12-30T07:44:27+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "f94dc9af7b0d9c1696c3",
       "title": "港股異動| 中國建築國際(03311)尾盤漲超5% 房地產新政利好裝配式建築MiC相關業務有望放量作者智通財經",
       "summary": "",
@@ -181468,6 +182827,18 @@
       "region": "中国",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPSnVQYkdySWhhRWpWcHloVFQydDRGVDdBamR4cWgzc0RuLTJNSTFxazQxN1dFdGFRbVUwMzFBcllEVmZrSlZJQ2k5MlFPMHNLdXgzZjRNWGxNRnMyYkYxd19B?oc=5",
       "date": "2026-12-30T06:52:19+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "e7fff6d84ea4d02ab5cf",
+      "title": "Da Nang: Temukan \"Kota Co Tu\" di tengah pegunungan Truong Son.",
+      "summary": "",
+      "publisher": "Vietnam.vn",
+      "category": "建築",
+      "region": "インドネシア",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcHVuSGJ4bEFESUJ5dDNMR0pRREtpVE1ZWDZ6VmgzNUp4ZW9vLXFNMmlfT0tVYWNidHQ0bnQ5TkUzNFhhdDNZUHdFYVNwTWpfVFFaUEJjX0RLTG1iUVMybVlfdnptT1l2ZnNkM3YxMEZ3X1hlSFA4NWx1bVRjcWhpWnMzanhiMjdTcEE?oc=5",
+      "date": "2026-12-30T06:50:25+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -181856,6 +183227,18 @@
       "collection_method": "search"
     },
     {
+      "id": "30e73e321d1a603e6e54",
+      "title": "Bartomeu Marí: «El arte contemporáneo no es una expresión de poder como el Barroco, sino de libertad»",
+      "summary": "",
+      "publisher": "ABC",
+      "category": "アート",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWU9kbUtMai1kZTh3VDZrYWFtczgzQ3lmTnVpeWRFSEoxU3prZXphRWlqOTNCMlJxbUl1dGkwU3B0SVFYSDlBSkxmMFRpMXdMVjNqMzJ3THJ5eHhUUDBJanJ2S25pQ1NIYWhiWjJSbENaWjB1aE9VV1VRRDZoTGRQNGs4bzNTendHaGNGanlta2VEQmVETTVxVjhzMVY1aWUwanZ0SG96MGV1dms3enROc21SWGl3UdIBuwFBVV95cUxPS0pHb0JTazQwM1NuUnp6YXg1WDFjM3kyOVE0TzV5RjFkdUlyR2N1a2RaMXJ2SlNpZjJ0SFRzNjVUMTZEMlpMSzRnM3c4SlhmUDNUWEpfQTMzY21LMDNfeUNlVENPQ1BVbElfSWhTTFlFNW9QcmROVmpVQWh2aHlnMFltRTMwZG5ndWZUMmNRRXU5YkNoT1BMYmpxYndSS196d3FQN3hOZk9uak5OamJ5XzF6Z3dxa0FKVGF3?oc=5",
+      "date": "2026-12-30T06:07:33+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "0724ee1034f844c58b6d",
       "title": "이가건축, 정태진 신임 대표이사 취임… “내실경영·새 성장동력 강화 역량 집중”",
       "summary": "",
@@ -181924,6 +183307,18 @@
       "region": "インドネシア",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85R2ZnY2ZLNmNaZEY0TDY1ZWhYV1RoQ05LM1BFZDhaNjA3SkxDaTNFclVkTG9QdFBGdDUyQkQ2a1hEUEIyRlRLV0pOUWIxUVVrTmdjREhxVjF6Y0ZzN0VSR2hGOGtoZGVkOGZNNFNqbUtUVE80eFFYdV9xcFo?oc=5",
       "date": "2026-12-30T06:03:51+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "b8b2bd7e355b5f3a825d",
+      "title": "Herbert Bayer. Das Bauhaus in Dessau, Katalog der Muster (The Bauhaus in Dessau, Catalogue of Samples). 1925",
+      "summary": "",
+      "publisher": "MoMA",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0NoTDRXUG9mdTFMbi1OazA1aVRMcmRmYmZmdWFyLW1scGhyUTNfRkZ2V1ZyVUpKTms1S2dmOV9nZW1hTlFfN1hYNXI4WEdXV29kVDVnYUdZckVpNEZuYjFTUi1SUjNlN3NIaDNTcjJXM0dfNjVsU1p3NmhZNzFhNXN1YkFTU0VTX0QxdXZscmdNekJ2M0pzMDcxamx5R2s5Si1IdDY3dWZGSjhDelJJSlRKZk4xSm5RNVAxaW1ZT3VOdw?oc=5",
+      "date": "2026-12-30T06:03:26+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -182044,6 +183439,18 @@
       "region": "台湾",
       "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxNWmgyY2lWRzM5c1VNbm9MM2ZSOG1fTk9kRm5oUVY2V0ZFcWd0VFR6WEtEdVZxOF95Zzgtcms0X3JxbTU4RzRFbk1OV29pV1p1UXRXMmJOTHNOMmZGWWgyQk9NZ1lBUExkTGJwWDdVLXR4N3d3a3R3VDN0Ql92OU1pR3Rmak1kbHFJRmRGU0JYTUxaSEx1UlVLMTdtWUI0MHFqcWtOWWNJQ2w1Y2luck1hUDZEN0tDMW56WGhHVWwyaVFrT2hrVnlNM3hPRjlENHZjd2NmRmhwWDgyUGRIQk5HWnRyd2JHXzk5SkVVR3VOQkYwMnBIcHFBVE84SllWTDFmX3lDdVZGWF9fRmc3TDFOOUFzeHpBSGE0U2s2amVjTmtUenh0ejFoRS1ULXVNbkItSjFTYzlFdXFtSU5rZE5BWEdfQzJJLTdZc25MRXRfMi0zV2pUZUxYRmYyN2ltT0RkeTV5V1MzT2JTRjhFWE5laFZkWVZvREd0U3lCUGJERWtwWW1SQUJkYWlJUjdIU0ZaUEhXRm1n?oc=5",
       "date": "2026-12-30T05:54:08+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "e757bb23ec9f7e4e965b",
+      "title": "新华社：第四届济南国际双年展开展",
+      "summary": "",
+      "publisher": "凤凰网",
+      "category": "芸術祭・ビエンナーレ",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFVkpIcU1vQ2d1amtpdzBQYWRjcVUxbWxSeU1nVEZYc3JwdTQ5cjhHTklsVXdTanFrdy1XTmhfdzFidi12V3owMGgxMGk?oc=5",
+      "date": "2026-12-30T05:51:53+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -182272,6 +183679,18 @@
       "region": "香港",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UWU9BWTQ1Wm0tRGhudnFOOVdsX1ZaM2NZcFlMRHh3MUREWmxCamZTVjhyRWt0M2tSUmkzVHluVmthbWY0ZXJ6NVZVQzNZdG52Wk1JOUtYT1NEMWJmUHB3c09B?oc=5",
       "date": "2026-12-30T04:53:11+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "3887ef0c761ea43eee00",
+      "title": "Democratic People’s Republic of Korea",
+      "summary": "",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlBLZ2pjanQ3bDhFREx6N0lPOGQtOUp0cnRaM3BqcHYySVNlSWdqUDRQSWlaV1dQdWRnR1M3U0hSMGV5RlJsOG1oYW9Cazd4TkphOHo2Y1RuMm5Ka2ZYUzBDaWtnYkx5X1hJVk5FSlI4QUhHbXdpU01hTllHVWZLZW1QRFBHRGJRNVhZRUU4Q0IzYkxnT0tldEFkWmdaelRf?oc=5",
+      "date": "2026-12-30T04:51:07+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -182533,7 +183952,7 @@
       "summary": "",
       "publisher": "Manila Standard",
       "category": "都市・公共空間",
-      "region": "オーストラリア",
+      "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOck93Vmt4MmZ1QUJSbXRHek9vR3A2cFFOVDYwWlBPN09BTVlIVHdobng2Ymp2eTVQaVRMOV9HM0QwbWRlT2RZb3hEUGJzcjltY3pQcHFBb3dxREdvRVhMRWg1dEJON1o0NmJ3M1UxdXV0azEtdWxEMWtjdFlObm9Fc3N2NlVRY2hhYUE3SGpzS0lxRE4x?oc=5",
       "date": "2026-12-30T04:01:48+00:00",
       "importance": 0,
@@ -182644,6 +184063,18 @@
       "region": "台湾",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUVB0R3NUaEtOWTJRTmVmR3pfZTM0amhIczJPX3FEQUV4UVR4UVRrUEk3WjNUZzB6bUswVTBsNHJscGhZbURYQWxrY0NfQlRKUjZ2LVZmQ1VMa2szNklLOWpZQVhsMVM5eVNvUlI2OUZ6T180bDVBOW5EV0FVTjVXLUxRWEhDS3luaEdCaE9aVHVaQQ?oc=5",
       "date": "2026-12-30T03:46:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "68196d2cfda4da834846",
+      "title": "تخطيط دوك هوا العمراني حتى عام 2050 - فتح مساحة تطوير جديدة لشارع يوروغرين",
+      "summary": "",
+      "publisher": "Vietnam.vn",
+      "category": "建築",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdWdFOU9iZmw3LV84aUdNU0tMZkRFS3BfVVFyNVV6bk8wVnVSZVRJamM3N0JndkVFZEFYeW9QbVhRUDF4WnkyTHQ4eEhwQ3ZaU1lVaHRuM1FqODZUSzFHZF9uS3dPa0lLbWdKdUtpV1dXdTVhM0QtZmRwRXdmYjhNTnV0S0RTZnhlVG5oYmF2NDh1ek1kLVRjR0VsRXphbmxKRTRJdmVhbDluT2dwTWxhM2JpOA?oc=5",
+      "date": "2026-12-30T03:45:24+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -182965,9 +184396,21 @@
       "summary": "",
       "publisher": "經濟日報",
       "category": "建築",
-      "region": "台湾",
+      "region": "香港",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5YWU5cmJkUENoRjdUYl9TdEZRS3UydDF0R2E4MGJLRUktdG5rU1loVkZ6OURFUDZmUjVNT0J0allmVVE0MGllRU5YNFJwaDFYZVhiMFFxV0pRdUk?oc=5",
       "date": "2026-12-30T02:03:38+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "9665a43fbee675b1d1b3",
+      "title": "Support for Car Accident Victims Living in Public Rental Housing... Daegu Urban Development Corporation and Korea Automobile Damage Compensation Promotion Agency Sign MOU",
+      "summary": "",
+      "publisher": "아시아경제",
+      "category": "建築",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xOXJOaDByOTV3THZBbllKUFd2cnRvZGZvWmh5MUZ4Z0lnYTR1Wi1PbTBwSDVURmZEMFM0b3EwQmcxaTZPUkFYUzh4cTNSR0NRNmFjOGRUWGtUZkdmN0tpRjg4WHA?oc=5",
+      "date": "2026-12-30T02:02:57+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -183016,6 +184459,18 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwZmtpUzFmcHNtMDkxc3huR1lXck5od3d1V2JfMUtBU2xYWVU5SWQtZVVFS3ZRWEk4Z0RYQ1RPdHN6QnUwU1NuTHkybW9DYWtlbWwycHJsZ2ZZQ0swN1BjUVV0Mm1UekdVejAtaF9YSmxTTVlBUjkybQ?oc=5",
       "date": "2026-12-30T01:58:16+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "b47dfcf38f9ab6aeec93",
+      "title": "Afghanistan",
+      "summary": "",
+      "publisher": "UNESCO Intangible Cultural Heritage",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRndmbVQtMmVfV2FwQnp5NEExSi1yaFBkaHZBQm4waEg3cDNzc0cyYzQ2YmxYOHhpMDVZVEQyUE1WcjQ2T2xfRk1peUYzRHcxUnUyRVZZZFpSRkpycTZ1b2VJeUVMRUxseVZHUUJyYXdCaHh0SG1HbXRPNVdjWHhzSG54UkRhR0NzZUZtS2lndkdYWXpTV3VBaw?oc=5",
+      "date": "2026-12-30T01:56:50+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -183092,6 +184547,18 @@
       "collection_method": "search"
     },
     {
+      "id": "f26a667dd5fb59307735",
+      "title": "丹青送暖·美育同行｜泰安市美术馆2026秋冬惠民走基层活动走进新泰",
+      "summary": "",
+      "publisher": "搜狐网",
+      "category": "アート",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ3pvZkVTYmVuaU5pZjVSdVFlRW5JMUtZeWV2b1EzU1A5UEhXd1FSRHBoWTF3eGhfeERkZTNEM1dUNnFJMGxNcUI4VHFfdW14dWZsd0FiVkE2ZkRqLUJ6X2R3VHZXanVQc1BFTVpNbEFHajdCSXZiejdMRGpUWGpMLTVvYTVfTTFrYVFnVQ?oc=5",
+      "date": "2026-12-30T01:17:59+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "1631019c879769dbc359",
       "title": "“经纬织意”首届天府非遗双年展开展",
       "summary": "",
@@ -183112,6 +184579,18 @@
       "region": "南アフリカ",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmZjRDMxbXBSTTZZOU9veTFPS2ktU0JCQU1USGFsNjhyNGh4bkM0SWMzb3RvWk11dG5lWDk4Q0drelVNNnlkRDduNFJiRHFjRTFlaURRUVZPRXFJWndraW9FOTJ5cF80WGVsWUo3Umt1bUlsamhBdGtla2p6QVZyXzhHODFTb1MxQ2VsLWl2U0lTWHZlYXcxeF9FcEV5dV9PY2JRcnZKczBUOU5UbW5TVHc5X0hGZlBTNG80Y3U2WUY?oc=5",
       "date": "2026-12-30T01:14:29+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "a6402f42a0b8548416d7",
+      "title": "Lucien Hervé, le photographe amoureux de l’architecture",
+      "summary": "",
+      "publisher": "Le Monde.fr",
+      "category": "建築",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYjNZM0pvVGczbTBuWVhrOXNiR2F5NUJYUXB2eWxVblpZWGswYVBzdHdXZXRmNVRqV1hFbjVPakxVUU1ZQVhrNVpwNm9QWFotWEt3a2FhbjNDSjF0a1VPRjFKWDRlRm9KekZwMXBNSVlsMTBLRURxOGQyYmU2YVZlTlB2cGdWYk9yaWlxc0x6d1BNaDhTcWlaNFRlbFNCQThoRW5kcDN4c1NYLWJ1SlZzZGU0SXROclo5VnVVdE43TQ?oc=5",
+      "date": "2026-12-30T01:11:15+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -183272,6 +184751,18 @@
       "collection_method": "search"
     },
     {
+      "id": "f0ebf8ae9cf541dc2685",
+      "title": "容積獎勵值多少錢？政府只算百分比不算價值 估價師揭制度4大問題",
+      "summary": "",
+      "publisher": "好房網News",
+      "category": "建築",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16WHpHaHdsdEFreUV5eW5LdFB0d1A5ckU4TmNhUjZoR1ZxQXZpVkM5SGdVT3dRRlVPRzhFLWNOWjZnS2dKZFZZcHd2b3VLYkU2Q1RsSTNzUno2YmFiT25sdlV2QmpHR3l1bV9r0gFwQVVfeXFMT2RpZ2UzT0ptSlN6cFBrT19Eb05uVlJlVFVRNkF2SWtBOFlma0drQXRXSHpmYmJESERHMThqWkZaVGxJOFlnNXZzUjdiMWx4REhhZzhRbWJROHRMZzVLMGlLUlVBOWk2N0VNUFpIOWx2Ug?oc=5",
+      "date": "2026-12-30T00:38:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "95e118ec0b11493ec4a6",
       "title": "俄軍清晨空襲烏克蘭首都基輔 建築受損釀3人受傷 | 民視新聞網",
       "summary": "",
@@ -183284,6 +184775,18 @@
       "collection_method": "search"
     },
     {
+      "id": "96ff46c2794f36073a8b",
+      "title": "Judith Elkan-Hervé, gardienne de la mémoire du photographe Lucien Hervé : « Il s’intéressait à l’architecture en tant que projet politique, philosophique »",
+      "summary": "",
+      "publisher": "Le Monde.fr",
+      "category": "建築",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOYmQ0MDFSSXM3ZmJ2Qkcxd0NrUThWYjdRWXZSR1Z5NGp5UjBKMFpyWjlrVG5saE9lTXlERXV0TUgwTkdINGJmVDhFdHN4QXZHeDlCb0NDSFFiYnA4TWtWdWhFR016Ym1WMFdwZ3NsVGEtX3VGLTIzNktJV3V1MGxMSEkwNm0xOHRoUjdrb3MxbUVpZTQ2bWVwb0ZLQWlPRThoV0lBYnl0MHladTFRZFd4R2szZ1hqd1ZyU0VyZEVIc1pTaTlic19xQnU3SUpzRUpnMi1Xd2tRelBRdU82WjBoOU44VWZ2VmZFVnJobW84R2JWRjhWUVladDc4Y1hUaWZ4UlF2UG45V3JoVHZyeFlQb1pXYkk1dC01WVpjY01sZzd0TjE1MDFZVGRpWWhQZUxiMW1tZzFRZFZJUDQ?oc=5",
+      "date": "2026-12-30T00:33:02+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "1b7531842ea463732ee2",
       "title": "Seoul Metropolitan Government Sets Standards for Housing-Centered Private Urban Complex Development ... Applies a 500% Floor Area Ratio",
       "summary": "",
@@ -183292,6 +184795,18 @@
       "region": "南アフリカ",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMbi1zN0xiUjlQUHRhUFNDZDhtaE9uTVQ2SWZiWFhWc1Z2aGJZSHBIcTdjR1dUWWxzN1VmS1BRMGxKcDN0TWUwU3FNeE1qMV9sTHE3anpTcGU?oc=5",
       "date": "2026-12-30T00:26:13+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "8d8ebcb2f1ade1f376c3",
+      "title": "Wilfredo Lam's Art For Sale, Exhibitions & Biography",
+      "summary": "",
+      "publisher": "Ocula",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LVlFfTGFOUUFNUVVGRUhhejRqa0xvalIxdWtnVWRsb0ZGRWFUSmp1TE1qMXZLc2hOQ3ZVVTVwZ3hibDF5VVFxeTduSGNlQlVpU0NkMTR3?oc=5",
+      "date": "2026-12-30T00:25:55+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -183328,18 +184843,6 @@
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVFEMUhfSXJGZlR1NG81Si1DdE1McDVqQUV5LUVCS19YSXhudUdEeGFGTVRHX05XRmRXb1NCeW1VX2ZzX01BRFI1T1hXSWZwQjg4UEJBcHlabC1tSW9fYzFHU1UydDVuZjZGSG5Cck5pR1AzaUl0QzNJY3ZsVG9RNU9nOGJnZml1Q0xLWExRVzU5ZFNzNXpsc1hqbC1xTktrcHl2NHZfY0Fwc1otVlRV0gG0AUFVX3lxTE9WeGNHNS1ROXJjVGc4TnZzZG1hT1hQYVhmQ1gwM2NneC1FOXhiT2dzTFdVSS1OTTlBZExfSnZINnZiQVMtSm1fbFNuc0tvUzFrTFAzVll2a05fVEloMDhoNjM5U1FYd3ZFeXEzcEdDekM3YnYxLU5sRDFlWnFLSG5pWUFOaTZIdFA1bFRYNkItSDZiemkxYllNQ1prSUFPTWJFREZBRV81QW42d3NZbjdCQjZrcg?oc=5",
       "date": "2026-12-30T00:10:36+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "8bea214da50531612937",
-      "title": "link - UNESCO",
-      "summary": "",
-      "publisher": "UNESCO",
-      "category": "アート",
-      "region": "専門メディア",
-      "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTE9HWWxubV9Yai15S1FVLXdiWDdvQ2ZCdWxjX3lITFFraWdWRHJ2RlBGR2dBYnY4Z2drVFE?oc=5",
-      "date": "2026-12-30T00:07:40+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -183532,6 +185035,18 @@
       "region": "韓国",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aVG4yeUpFMmwxRWc5WGpGdUFVaHAwYXFXU25DU0l2Y2pWMUlmdTFrVTVzM1lURVF5Yk1oZU9jNGFNV0x3VjhfMGM4dU9uZkg0OWVIQnBfcmhtVzZjZW05Qkt0ZmNrbnRtMTNyeU5PUk5BMUk?oc=5",
       "date": "2026-12-29T23:38:05+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "dba043c1aca4b186914f",
+      "title": "Hiatus, 2026 by Vivian Alarcón",
+      "summary": "",
+      "publisher": "Ocula",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRmE1Rml6SWFFdmEzTW00MG5DcHI0YUN1eFVlSmtSNjVCeEl0eWhDRE5uTFpOVXh6eDhacWV5dm4wbzRHeVBjMXEybGJmTm9oOTFCLXB0RUVhSGFxSUdHbXNvZ1dIaEVUcDVtS3hDMGNRZFVlZG1aSHcxYzRxVk11QjNxSzZKZw?oc=5",
+      "date": "2026-12-29T23:37:33+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -184048,18 +185563,6 @@
       "region": "韓国",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45a0VmbUxMd1paaW00S01XdUlTcFpGUG53ck5xd0txTVZvak5BbnNIbHducVJDbWdKSnZhWFdLTEJjWEZTWnJVSVZsYzRKZU51VmFvT2h5YWozMEnSAVtBVV95cUxOOWtFZm1MTHdaWmltNEtNV3VJU3BaRlBud3JOcXdLcU1Wb2pOQW5zSGx3bnFSQ21nSkp2YVhXS0xCY1hGU1pyVUlWbGM0SmVOdVZhb09oeWFqMzBJ?oc=5",
       "date": "2026-12-29T21:08:23+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "804d50609e0fe5764871",
-      "title": "20人が選ぶ2026年の展覧会60：金澤韻（現代美術キュレーター）",
-      "summary": "",
-      "publisher": "美術手帖",
-      "category": "アート",
-      "region": "日本",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUHVxLUx2TDFRR2k3N3lFTE9hcnpjcUU1bGNNSVJZSGFwcTRuVG13R1JpaDN1S3JicURBa3drRVJVVURXZ05xV2FMQzJ1M0JGeHNfaHZRdmNkZ0JjQlNWaQ?oc=5",
-      "date": "2026-12-29T21:03:21+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -184712,6 +186215,18 @@
       "collection_method": "search"
     },
     {
+      "id": "18d8f248cbb5aa1ee217",
+      "title": "TERAVARNA Marketplace Connects Contemporary Artists with Art Collectors Through a Curated Online Platform",
+      "summary": "",
+      "publisher": "EIN Presswire",
+      "category": "アート",
+      "region": "インド",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS1N2aU9TTGVhOXRVVms1LVdvbmdDZ0FLelhDNFFDZ1ZaYWtSdU1MODg2ZGE3cDlKMlNCZ2lTMGZPekdRd2hPcDYzTkFDRnNMTFFjWGRXeUd4ejY4OHdJVmNPLXpid05jMS1KUmJKUVFzNWUyd3hVVi13NjVDaHhnMVJHQ0lYcXZfTGRuMHhLUlllRFlLb2FPSC11d2ZVbzNlRkVSaXpRNVNzMTV5ZFFQUldnQ1I2VERoWlE2RHBoSXRwcUh1cHAwVTNnMDA1RDJwQlVnR3hWdkdVODJrLUJzNW5XS2NLSjg?oc=5",
+      "date": "2026-12-29T18:00:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "6ef66b67cc041c1a9a95",
       "title": "Un écrin pour l’art contemporain",
       "summary": "",
@@ -185137,7 +186652,7 @@
       "summary": "",
       "publisher": "inITALY",
       "category": "アート",
-      "region": "北米・国際",
+      "region": "オーストラリア",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdkNOdVcwdDR4cFZSRzlNUk5tdEpUeFpTaHRjU3RyQmdzcm5PUHBhUklZSXptcThNR1pXZXRZVHJrNXQ0VEpHOGgwcDdRckNpNTZueXhNdXQ1blZhUE8yaHBXNVJUNWt0ZWlPeVJGVGxxbWZZb0xpVllMWldIUTczS3dXajh1M1UtM3l4dkNQX3NXZ2FqRmJtV0FB?oc=5",
       "date": "2026-12-29T16:17:49+00:00",
       "importance": 0,
@@ -186851,7 +188366,7 @@
       "id": "1e74cfc573b49433b373",
       "title": "Co-Lead Consultant-National Curriculum Development and Review Job Details",
       "summary": "",
-      "publisher": "UNESCO Careers",
+      "publisher": "Careers UNESCO",
       "category": "アート",
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVFETkFtSFZVZDZRUzBGeUQySElDbWpaczRsZjI2UmVTZ3VDWHk5Y3BOMnZSazdBMnZoX1htRWF2UGF2ak5uZTVadHotM2R0UHpXX0Riamh0cTc2b2dqUzZkejFqbDNUZEN0N0hOZ3dPTlBpQkpIMDBmMW5kSDFjNlJYeTRoZ0ZfcmFBampUNENzNTFGanR6UVJtVWZnMl9HTVNhYlBBblptZWF2cXdYN1dkako?oc=5",
@@ -187084,6 +188599,18 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUtQdjdndHNGdGRjNDUtbFlfQlpvV2Y4bjZielJFaExRTGpGY3VBWWtaT0V5UkFKMG8ybEo4bVM4d09YTngtdjkxcExUZnNHQTRWeG96Z090QTZwdEQwcFg4X21fMWRhSWZUcV96VFJPWHFfX0IzWkIzSWJNYkEyY0FXV0kyZE9xcGd6dENlNXFzb2RZR0RLSFdNOExadE5HTVdCd2Nqc256NWh4NXZjWWZPcGxkdVhoa3JVUHBNOA?oc=5",
       "date": "2026-12-29T11:47:23+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "511ebeaddefad68cd3a5",
+      "title": "一根丝线织出蜀地新故事首届天府非遗双年展成都开幕",
+      "summary": "",
+      "publisher": "川观新闻",
+      "category": "芸術祭・ビエンナーレ",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpMmpLT2FwbUJsWDBwQ2hYLU15MndJM2kycjh5WDZ6eU9yVHdSTEp4TnA0ZXZ2bnB6Y0NMV00xdkVkOWdwX21mYlpYak1YZw?oc=5",
+      "date": "2026-12-29T11:42:00+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -187784,6 +189311,18 @@
       "collection_method": "search"
     },
     {
+      "id": "b284fd96405a6a903ad8",
+      "title": "Galeria de Os melhores desenhos de arquitetura de 2026 - 13",
+      "summary": "",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQZ21XSTMtbERKbEFyalhFNE50ZDcwNGRxNEJSR1A0Z2dhQUtvejVOcUdkSWpKd25JamNmTmZPeHBPbm44RkhiUzRXLVM4aDBJc1RDbVZ6WWo3bUVpMTVSSnY2Zk9hWjI4VTJ0U0JPNnB6SzFPbmcxYjZqSjlBcjgzN3RCdlNXODA4WEZFUDlwQkNtbFhnbnJHUG1lWlBqdUViVWM4UXAtV3hpaDE5dnVteUY5N2NiY3Z2S2k2UW5ra0pGVnVMemxNQ0pwbEk1MjRvLVM4N3BReFVDODJuVFJtX3NPTE1WaVR1NXlxUk9zUW5IX2NKYURwMm55WmRmMkV1Z1JsbXJveElMd09tSE9oaFBoWmdYc3BONHJ3Tk5vWnJxaXI5RXVwSHFZWHJvR1VNMnc?oc=5",
+      "date": "2026-12-29T10:05:13+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "0b3428b37903a6490eab",
       "title": "Lebih dari 300 tim berkompetisi dalam kompetisi 'Inovasi Arsitektur dan Konstruksi Hijau' yang diselenggarakan oleh HUTECH.",
       "summary": "",
@@ -188168,6 +189707,18 @@
       "collection_method": "search"
     },
     {
+      "id": "b6dfc9b24162dd928cac",
+      "title": "Galeria de Os melhores desenhos de arquitetura de 2026 - 53",
+      "summary": "",
+      "publisher": "ArchDaily",
+      "category": "建築",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZC1VNnJVT3RwSUdWSHo1WG1CUnhEUUsxY0VrNVZ0QzJnSjh4WmVTdFVoUjFhM2FkYXZpUjVueWdwc25hamJuUVhpS1J3dWpReUF3R3FFelpGU1dPUXBZWHJaUGgtUlNpNkhTLXZuNllIRFVWOF81cHdFc2tzSko3eGx4NVRMUDJ2aFZBcmNBdEVvZWJtNE1VeS1SMDdVdUhsUXZnRmtsRTBVSUtYQzRFcHhGcTIwQV9ndHFvb0FBOHVaTFU4d0cwbFVjMFBrR01vQ3BSR1ZieGoxVW5pMDJn?oc=5",
+      "date": "2026-12-29T09:37:06+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "c2c897bdcf90edbf9d99",
       "title": "BBVA desarrolla una arquitectura común para avanzar hacia una sola app móvil para todos sus mercados",
       "summary": "",
@@ -188528,6 +190079,18 @@
       "collection_method": "search"
     },
     {
+      "id": "0c7c1398dffc73039739",
+      "title": "茶室で現代アートを 倉敷・玉島 １１月７、８日に鑑賞ツアー",
+      "summary": "",
+      "publisher": "山陽新聞",
+      "category": "アート",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORmNHbGR1VDRoYk5WTjVONUotbnY3RTJ5RWJKSFFZSXVEMGtBZHpWWWs5LUF1OHp2V25yVkxwRThzYnhtTzQzZU1kbXRLV3Utc2I1VXFVUC1oZVp4cW1iTmhuOG1xNWQ0UzlleTJwN2d4U05ucXdaYk50Z2gtaGFnMG9yaUQxUQ?oc=5",
+      "date": "2026-12-29T09:19:47+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "ce5b54bfc3ced9c8b850",
       "title": "Abre en Madrid una exposición gratuita de LEGO con edificios históricos e iconos de la arquitectura",
       "summary": "",
@@ -188716,6 +190279,18 @@
       "region": "南アフリカ",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcUpnRGRoN3dtWmlBWFRPX204NUxsNUVVSElDTmdJdWdkYUxGTm5sSjB0ejJYLTRMdFVEamhocGVKQnBVR2UtUkpkZ2tKTlRBZ2dfTUtGSWxzYXVTU2hrUTVWSjN3QmxRTG96M3dUeWhPRk9Jc3RIT0RNbXctdU10SkZEcmxqWW1vZVRRVnZVWGhGdzBIQk1YWGpFaTdUYUdOV19nV0NmRGhkSXg5QlJveDVZTzV0eHpDeHR5d3RWb3pJUkdaNWc1Sm4wdk9RVjA4X1djMUUyVUpkOW42eWtFN0xvdm8?oc=5",
       "date": "2026-12-29T09:00:45+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "541bff8c516ed6cf2f79",
+      "title": "Soacha pone control en las calles. Más de 5.000 operativos y 8.400 vehículos inmovilizados",
+      "summary": "",
+      "publisher": "Alcaldia de Soacha",
+      "category": "建築",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcTc1c0dnNVJtaGZJc0JFWkVsdUNtMExNUUZlMERyNmlTY1JVSUkxLVRaazRVUFBEeW85YnFRN0NmY1lKRExZMmRRMENtNi1uWUdLMzVHY1VuZzMxTVFRSm5VMVBtOGNJZlZrVnpHR2VWTTNYSE5KbWd4X2FwRHU5WmRmdGJTU0ZHNTdXUmw0LWpWQWJBd1NGbGdlQ0lTQ1dsYXJvdHQtUTdkRFRzTkM1X0hlV3N3WDV2NlZreWZqZFJneFhCTFNPdVYtZmNSSTBUVnNkNmI1ZVAzemFSUWlucGgwRWtqNnNuSVYwcA?oc=5",
+      "date": "2026-12-29T09:00:31+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -189129,7 +190704,7 @@
     },
     {
       "id": "93baa3fafc5d7b23f68d",
-      "title": "自主都更「自己賺」是迷思？專家精算：工程超支5,000萬、利息多450萬，地主先看清這三件事",
+      "title": "自主都更「自己賺」是迷思？專家精算：工程超支5,000萬、利息多450萬，地主先看清這三件事- 生活新聞",
       "summary": "",
       "publisher": "PChome Online 新聞",
       "category": "建築",
@@ -189327,6 +190902,18 @@
       "category": "建築",
       "region": "インドネシア",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhCSnhpMlVRZUcxSEtGVUlBcFoxeWZwWFVqVFM2eGJJSDdiczczb2pTZWdTZS1wOHRWQW1GOEtrNmtHbk9PRGVqUW9TYXVPS20tSlpIUmtuOVlSckxCcUxia2FxUkFZc1o2RFJBMVBVczN3VmR4X0ZsN3NIYm1CZnhoTnoxUHZQX0FVTU1DUDZiSzJvWkQxOHRQNW9TRS1IN3NDSkVOUTZ5bHRadHpj?oc=5",
+      "date": "2026-12-29T08:00:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "5d967766e77d69042d2f",
+      "title": "ETStudio at Parwasi Rajasthan Diwas | Hari Mohan Meena | Executive Director, Rajasthan Urban Drinking Water ..",
+      "summary": "",
+      "publisher": "ET Government",
+      "category": "建築",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxPRHpaVHNfNlR6c3Azd0VIaEhfdUxxUFpsUW1BdUZ4eU9FX01FRjZoVGE3WUUzVjVxUHFzcmJfaFdMcnF1a1hWWHlaNVdWMVRObEJuYUpUeDZIcEtMejlRdmdCMFZjVmhCSWFITmVJci03WlI2aDJIMzI4X3dKbDVvbTNBUWJucXRiRnlZZ050clU3TEx5NFQ3S1FMNlRRYUhtVEdwclNEWC1GMUJYRDhSV3RpSkFYV2Y4ZDRkSGJPYkJZc0VwQ0R0a2ZoRDIyQ09TQjE2d09tMDJNMzl6NkVFT3RyQTZQRTVaSHNnbDZEaTRiYVJvRzI2X3haNDBHYXB1dC0zcDRRNDZlNTltbXJna1h2MzVzTGVYekxweG1ONFF0ZEhqSTV0cWVMMVo0NFloM2dhWERQRlBnTkgyMVRqeXIxTEVPcHlQSDZ5OFcwTmh4amR3ZjBVdl9kN0xqbVJ0NmdzYXE4WWI5dlc4YmRGVnNaTWdNbHNNdjBsVVp2Vm5kb1I1TGxRbENiM0hyZi1TaW1sU1pqelhXbGlsb1ZHbldkb0p0d2ZrZHN4akZuOU1mM3NO0gG6A0FVX3lxTE5tMEVadXpyazV0YmxEcUFmOUF0OVg2Z0Z2Y01lY1FBMzdUU055Q3ZRSGoyUFJxODNvMXY4LThQZVc0NlZJaUxhcDlYelFMYnlhaXB1NWdkX09sdk5pbVdraEFEeDJwODRzcnN0Z3RyREtZdkprWlByMkRiVWVDb25ibUtLd2RlODFwdnJPREZLRjBURjItd3NWSVhZYjh6a1dJYzlUUEJUSmQzQ3BySU9fZzdvR2c5c0R5RGRKSG1sZ1NCdUhVOXY3Rm13aF9pYkU3TUZ1TkZGV1lxcFAwTWhPcWpWSWo0Z0xZZlJLajZzdW0ycnpIeE1STTB0cC1PSGpKV21qVXBkODFVWFpqMXBqcWQ2TWVnaVhVZmJ1Rmt3d1hpaGllSDRXUlg3WEIyencyRDk0Y3NPLWR1andpRkI1S2QtNlNmbXl4SC16X2pIamVLVTN1ajEyejYwMUIxbUpDWUJMQmIwMko4LUVXakE2RGZZa2pRYXFGZW5aQlNuR2dMTWsxZnAyUUtueFVfelNmYUlKbWxQemlqcTU0dFQxX0w0eXZmUTFJTk4teEN4T1NzM0VUX0RHZUE?oc=5",
       "date": "2026-12-29T08:00:00+00:00",
       "importance": 0,
       "collection_method": "search"
@@ -189824,6 +191411,18 @@
       "collection_method": "search"
     },
     {
+      "id": "08bf21e9a975116f379f",
+      "title": "Schmidt Hammer Lassen to Transform Former Department Store Site Into New Urban Quarter in Bremen",
+      "summary": "Danish architecture practice Schmidt Hammer Lassen , together with landscape architecture and urban design studio TOPOTEK 1 and engineering consultancy Werner Sobek , has won first prize in the competition to redevelop the former Horten department store site at Hanseatenhof in Bremen , Germany . The",
+      "publisher": "ArchDaily",
+      "category": "都市・公共空間",
+      "region": "国際",
+      "url": "https://www.archdaily.com/1191052/schmidt-hammer-lassen-to-transform-former-department-store-site-into-new-urban-quarter-in-bremen",
+      "date": "2026-12-29T06:30:00+00:00",
+      "importance": 0,
+      "collection_method": "rss"
+    },
+    {
       "id": "ba26fecd0d19e1fad32e",
       "title": "Warum KI-Agenten scheitern: Diese 5 Architekturfehler musst du kennen",
       "summary": "",
@@ -190244,6 +191843,18 @@
       "collection_method": "search"
     },
     {
+      "id": "893d97b6e71dc7da628d",
+      "title": "232件作品、19国艺术家：第四届济南国际双年展在济开展，展期至2027年5月",
+      "summary": "",
+      "publisher": "腾讯新闻",
+      "category": "芸術祭・ビエンナーレ",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLQ0dBRXhSaF9oY1FWU29wTE1vdURPaFlCVU1rNVE1b1Z3c3ZKdEcwMkt0bzRhUV9LYWI1Sl8wLWlXUWFyMXo5Mk1IcHJsNG9LSzFQNmN3?oc=5",
+      "date": "2026-12-29T05:19:22+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "0792e666dbef56b19c90",
       "title": "Supreme Court Upholds Appeals Against High Court Orders on Town Planning Regulations. The court clarified the limits of the Director's powers under the Haryana Development and Regulation of Urban Areas Act, 1975, regarding private agreements.",
       "summary": "",
@@ -190371,6 +191982,18 @@
       "category": "建築",
       "region": "中国",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc3g5aGRPcTdFUWp4dkNBRUhuUmdwcE5BbXFEZ1E0b1JYQjVrV2JHNlJRN3o5TWRrOU85X2RvSk1zUU9RR0prZEszNjhOeTFHRVM3YVpNRnp0d3dkVjJ1REFVMldjUk1XQ2ZIaWZxeUFpcTI2eWRMRUdvV3FONmhNdTZ5bjNsMjl0d0t2dUMwZzRpTkJPSlVoY0NFaTR4a3VWZVRz?oc=5",
+      "date": "2026-12-29T05:00:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "fe19a980f3bac2dba291",
+      "title": "Ausflugstipps: Diese sieben Ausstellungen im Südwesten sollten Sie gesehen haben",
+      "summary": "",
+      "publisher": "SWR",
+      "category": "アート",
+      "region": "ドイツ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYUZid2pwcHNBQWVVZEVRaEgtRTJLQlN0TFN6SkNkdmJhQVRlbzBsbUhScUU4dHRRS1BJeDIzSmc1WVhrZEhsUFd2Rzl3Q0VyRHFtQ1BOLUt2SnBLZmdvRlZVeVJZWENaZ2djNTdJQXdLMThXbTNKX2E3NUUxVVJjcmVIRU9JWjFtVFhBcXUyVl9SaWg5Z3djNmowRENqd3NIcjhrNw?oc=5",
       "date": "2026-12-29T05:00:00+00:00",
       "importance": 0,
       "collection_method": "search"
@@ -190679,7 +192302,7 @@
       "id": "bd5396d4c2cc145fc3f5",
       "title": "新北古蹟容積移轉新制元旦上路 首創維護價金挹注文資保存",
       "summary": "",
-      "publisher": "udn",
+      "publisher": "UDN",
       "category": "建築",
       "region": "台湾",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBaWmsyN2NnQ3VCWl9TMW5uUUVXY05IaUI4b0pDTkRMeFZFdnpEVEI1SjVfbTNxa2JyNVYwY0xCS3hMWmdNS2pUSUtJRkNTZXNO0gFWQVVfeXFMUHItcjRkb3lBVUc1VXFFWFNaTkQ0dWJmSENlSUhybVhFYXVUeEpGRWYyUlhaVVp2X1VkR1FXMXBTZHZVcGluMVRpR09NYWZuQnZ0ckE1Mmc?oc=5",
@@ -190700,6 +192323,18 @@
       "collection_method": "search"
     },
     {
+      "id": "4a62ba009f7b7135c9ed",
+      "title": "- The Architect’s Newspaper",
+      "summary": "",
+      "publisher": "The Architect’s Newspaper",
+      "category": "建築",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRjR5dVEyLVR3S3ozeUJOTF94VWVjRnpYVTdCeVU0QTFQVTlOZEFlampwcHhCX1ZFNmluTzFPQXlhWlJIRzFkczlOTEtXV3k5Y1gwNlM5Szc2dFNJell6RTNmaVpoMGVlZFF6ckFWZUlCdmRXbUtrSmM4NVQtX3BicGZwM3BrcDlldXJmUVoyZWU?oc=5",
+      "date": "2026-12-29T04:01:24+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "422c6a0c7d2ae7049dad",
       "title": "التجديد الحضري. قامت لجنة المناظر الطبيعية بدراسة 1536 طلبًا في عام واحد من النشاط.",
       "summary": "",
@@ -190708,6 +192343,18 @@
       "region": "中東",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3FvQ2RkLUE4Z1otR01rdVU3aDk0T2pzNURQM0Q0RF9MN1BNcDBUb0pNVVRrVGxFQ0w4UG9pQ1RWdVBmTHQydkdpS2xzbHFGT1ZuUy0yR2hiVUZjN1VEb0xlRHNNYXd3MDVoSGZnM2NNZkFveXR4RG5PUkxYbnlpeGYyVy1RRWZvX0tIbDFKYktJbTVsVVkwNTA3ZDZXaEJkd3ZOeEJlSjZZSWpjZ2t3aVVyZFNJZEtZVmZIdFF6OG5zWEFKeTlOcg?oc=5",
       "date": "2026-12-29T03:58:23+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "8ebbe4552d1abd44e01e",
+      "title": "生成AI時代、アーティストの権利はどこまで守られるか？ 弁護士・福井健策に聞く、創作と模倣の境界線",
+      "summary": "",
+      "publisher": "美術手帖",
+      "category": "アート",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BMVBzczl5ODc3VXloYVctei1teTVEN09maTJ1MFVabmZEa3p2SmQ2eDZQYVA2Z2NKV1Fjek9ETW1UZ1JGZmZub2d3aHMxZS1Lc2p0R2RJUzFNYkFMNmgxVXhBZko?oc=5",
+      "date": "2026-12-29T03:57:36+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -190861,7 +192508,7 @@
       "summary": "",
       "publisher": "The National",
       "category": "アート",
-      "region": "南アフリカ",
+      "region": "オーストラリア",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXp6WTFNdkhWaU5iVXRaWkJVbWdkckVBTE5VNUlTbWZ1TEIyRjVhck1hRlgzVHdFWVk1alhmVm1leklvSUpfX2k1SGxLMURRSUkwLTJfVzNWNXJmT2U2UzEyRUlOOXFsai1NNi1Qbk9iUVRPN0pzc2J3R1BQbGFaYndWXzAxNTFUNktUR0tqd2dQdHJnclRyamQyb2EyV1hvaVZvWW1DUmNpcmxNcVhiMGtiOVlPVnZpV1hYblhrZ2VVSDNF?oc=5",
       "date": "2026-12-29T03:20:29+00:00",
       "importance": 0,
@@ -192380,6 +194027,18 @@
       "collection_method": "search"
     },
     {
+      "id": "ea0eb0080ce5cc5d0bd9",
+      "title": "“共生”之下 当代艺术生态仍待检验",
+      "summary": "",
+      "publisher": "QQ News",
+      "category": "アート",
+      "region": "中国",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZYWo4M21wRmktVVZKaVM3WWk1X0l5ckFab1BrNk1pS216enllazd0MW9CT2dPcFJKZ3UxeVBRaWJsUF80cElUb3NLZ0lkcTB5dE11cC1R?oc=5",
+      "date": "2026-12-28T23:08:03+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "a68800973ba4310004f6",
       "title": "“共生”之下 当代艺术生态仍待检验",
       "summary": "",
@@ -192457,7 +194116,7 @@
       "summary": "",
       "publisher": "Sistema Mexiquense",
       "category": "アート",
-      "region": "スペイン",
+      "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTDRpN2M4SS1wUXlDZTh3VVZCMUt3ejRaNWJPalpNNWNscngyYmkxSEt1Z19Ob21GZ2RNVzFkTU1Sd3B6QlFxUDE4MGRQRG5TSTEwOGlFNnZFR25JNEJFUVhaOXJTdDVSa2ljbmxTRXpwRjhjSVhHeHB6MGUtUnRKY05QOVd2cHV5WDlDSTVmTXdZTXZPYjkyUjZPWGZyM3NPb3hDYnFyNWczUXZhTW5PM0t1YWRfX0tRYm44UmozaTJtWDkzbGc?oc=5",
       "date": "2026-12-28T22:50:56+00:00",
       "importance": 0,
@@ -192961,9 +194620,9 @@
       "summary": "",
       "publisher": "Hoy Día Córdoba",
       "category": "アート",
-      "region": "スペイン",
+      "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT19EaDhzbWRhLTZVLTRCcjNjMXZrY2M3WWM1ZG9aT01ERnpJbV94Y0FONVZIeGEyMVBYTFdBSi16WmdCNVU0eUFPeWotSWpLbjh3SzZlOTJhLVdYVF9MaUxsUDh3Z2htZVkteGIweWQzNkRNSWYyTXgycndtVXdDUm5FeHFNY0EwYUxNSFZCSkY3S3JMekd6bXo2bDZ6eEVCbGVXdFhmMNIBrAFBVV95cUxPZUQ1bG9OWUNNX2I4TGZxNVUxRUdJSFYtekVudDBnWEEtSm55MmhUMDZvTGRKQjlJNzZ4OE1QYXdCNjVBM2FkcHpPd25rTHNGU0RrYm5ndHh5OG9uc1F0aEllUFdwcDk0X3N3bEo3TjVGaXo5Z2RsUVl1ajlPT0g5YlIxdFpSaGEwN2lyVnZMNERTakk0VnZzeXowZTY1WDNfMmhjV2RLb3VybXp1?oc=5",
-      "date": "2026-12-28T20:09:58+00:00",
+      "date": "2026-12-28T20:08:56+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -193071,6 +194730,18 @@
       "category": "アート",
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxeGNsaXotNXF1dU8xSmRVWVhZWWRQVkVZTUZHUzFFcHp5MzJDcDBkekFrZGZvQmZlT1RmQlMyc3hZQzNSdDlzdzZTYWZINWx6aTVrVEt6VUFvQQ?oc=5",
+      "date": "2026-12-28T19:47:32+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "7e7df7bb1a5b2471b777",
+      "title": "Lists",
+      "summary": "",
+      "publisher": "Artforum",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBoYlBCX0xjdGtTNy1ONjI4N1A2bElEMFN3LVpmb252REhQRWdrSkFLUVg2M1MxdnNZWWxhQVNtT19USTlCQUE?oc=5",
       "date": "2026-12-28T19:47:32+00:00",
       "importance": 0,
       "collection_method": "search"
@@ -193388,6 +195059,18 @@
       "collection_method": "search"
     },
     {
+      "id": "efbdafaa9b1b983da83e",
+      "title": "محافظ الدقهلية يتابع تنفيذ دورة تدريبية لمديري ومهندسي التخطيط العمراني بالوحدات المحلية على مستوى المحافظة",
+      "summary": "",
+      "publisher": "بوابة دار الهلال",
+      "category": "建築",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rQ3hvam8tdVgxcVpaU0hPYy15OHlGVUxEUmVQTFI1bEhiMGl1bGdXbENwVG9TdE80MU9HLWN4NWZ5VlM1TnlBMEtRMWVIcWNBbXc?oc=5",
+      "date": "2026-12-28T18:05:20+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "a7914303747165d39c98",
       "title": "Países latinoamericanos piden respeto al Derecho Internacional y detener la escalada tras el ataque a Cuba",
       "summary": "",
@@ -193535,7 +195218,7 @@
       "id": "186b4f2d87c4176e5ce1",
       "title": "Information Technology Officer Job Details",
       "summary": "",
-      "publisher": "UNESCO Careers",
+      "publisher": "Careers UNESCO",
       "category": "アート",
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV3VLOHY3UEQxOHZrbkVBQkFHaHpsVHktSUJkTG1nWVJZSHNmYWtfaVJlS2twWDJWZ3M4NDFZWWpOaUFWVUZjampUVjNWdTgtNFNSWGg5TEFZbDh5SnJET25FM3ZQaWk5Tlkxbi1VU2tiSEUyb0pGbjJpNXJpeldyM2JXOHpLT1FkLXc?oc=5",
@@ -194660,6 +196343,18 @@
       "collection_method": "search"
     },
     {
+      "id": "c4a7a09cd21be4016480",
+      "title": "سرد قصة سايغون من منظور زوج من أعمدة الحمل.",
+      "summary": "",
+      "publisher": "Vietnam.vn",
+      "category": "アート",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QX3lkWHZwMk1idy1WN1lFWDRVOTJoQ0FJZFZGOUc1cG5BeU5BdWNDcDJLRXNEQWRHclR1Z0w1Rm9JSkRiT1EwUUxyamNHbG81MUhSWVNrcU1tdEl5SzVfaHhZeldaeHBzT1pjajZR?oc=5",
+      "date": "2026-12-28T13:30:34+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "1e0d4423199d8f74e52f",
       "title": "蔡漢霖︱自主更新不能只有油門，沒有煞車皮",
       "summary": "",
@@ -195092,6 +196787,18 @@
       "collection_method": "search"
     },
     {
+      "id": "ab0291a72bff9322a840",
+      "title": "El palacete abandonado de General Ricardos dará vida a un centro de arte contemporáneo",
+      "summary": "",
+      "publisher": "Telemadrid",
+      "category": "アート",
+      "region": "メキシコ",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTTZWZU51eU5CQS1yd0NkR0NNWmI1NDM5YzBrdlB0dGlJSU1yOXlXS1lSWXZRVnJDTHg4eVVwUUZQbGhqdEVkOHl6eDBsYkpJLWZaOGNTcThiekhybGN6OUQ5LXJlMks5TGlNeUJzUGxqOFNpQXVmUS02T0lQbEF5RUlKUUsxQ3hqRDJ4MzRLQzRvdDVnV3lhaVdaR1dGbHPSAaQBQVVfeXFMTUhaWjVWUGRIb0hONkpqVWdrSEN1alJJWHpxOFRKekxxcmhRR003LWRjTFNUYllhQi1qcWNZSUNQd2tCVlZCMnNrM1ZPRXFDZUdmVmg4LUlwOW5xb0kzSVIwVHFJVGtKZG9tcURjYTA2OWNJUk5oa0JmSGFDbEg2Y0g0THNGalVFUnNrX1RKZFlSSGZReDNHS2tIY1BJME9nZTY4TTk?oc=5",
+      "date": "2026-12-28T12:29:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "3fa29e73946292d36e7d",
       "title": "广州首个AAA级全预制混凝土模块化建筑来了",
       "summary": "",
@@ -195148,6 +196855,18 @@
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80ZWJXVkF1ZWJnN210ZXF0dVV6QkN1VHRRem9uUXl0ZWFuMWVTTEVFLXNzMFRnNGlZeFA5c2JhWFV0MVRjNHRKQVMzMlk3V1Y5azJXN3Rqd1pwdERvdFFsS19hZlVyeVZER2hIb0U5YkVSdGhTQmh6d2x1N1BPUQ?oc=5",
       "date": "2026-12-28T12:25:14+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "da41ced0d95b79171f8a",
+      "title": "營造業大缺工 瑞煦以永續鋼構、預製樓牆板及一站式工程提升營建效率",
+      "summary": "",
+      "publisher": "經濟日報",
+      "category": "建築",
+      "region": "台湾",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjZDdmQV94eE1oaGFHYms0YVF0Qk5ybzdMbjYtZ0t6czh5Z0phY0V4X0R4NVZGUk1xSkVyY0l3NmxYbHcwLW9fT0RrOXI2YlhsQWhBTG5HT1RQQdIBX0FVX3lxTE9MRFpTYWg2TWZidVlZUTNEUG1EUjdwY2hTMWdIZ0R2QnQ0U3pGZGpUZGU3SG1FSnVnRXMzRGxnWmdncVM2LUhCVlR0d0t2YVlQbTlEVGx0TGNjQndwZl8w?oc=5",
+      "date": "2026-12-28T12:21:00+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -195280,6 +196999,18 @@
       "region": "ドイツ",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcGRlc2xzRlp1b242eEY4WVY2VEVkcmMyc3Vmak5pdHdzTVNpZlZRWWIwcDFrWWJHbGQ1VHBWbjNYSlRfcENld1NHYUltamxUX0NKVWlNX2NaclpDOEFuYjVjZ0phcHRraHNZVjhwMzJJMi1kcXBLbFVOZUJIN1BYT1RYTkxNb1RVejNOaEJ2cWQySUpQbERJYmRqc0RSMGZCQUFrWkw5UWc0WDBYcHY3M3MtTm9Fekx5TWlUeF9KRkZMZw?oc=5",
       "date": "2026-12-28T11:59:19+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "2151e7579ccaf59ce5fd",
+      "title": "Metis Plans to Upgrade METIS Asset Model to Standard EVM Architecture",
+      "summary": "",
+      "publisher": "TradingView",
+      "category": "建築",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSzJqM0RaTlR2akJBOFdsQjdDZ2Y5WlUzbjM4SlhMZThuRkdWSDVQLUxzOGtIWEFLLUJLQ3lSWDQ5dkdnTENQNWZTdWZjaXZyQlhrMFVrN2JIMGRCQzlxRDFyTk8wbHQyVWpIbWxtUnlxS0tjSkExeHBub0pWbUw2R3NvZUU3dXpfUzFKemw3TXUzSzZBcHlTR2lEb2phZkhMaDhfbVk3NVBHQUx0a3lZdnJROFRuWXMtOGRYcUZlejZ1OUliZFVtSUM1TQ?oc=5",
+      "date": "2026-12-28T11:57:24+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -196045,7 +197776,7 @@
       "summary": "",
       "publisher": "El Nacional - El diario de los lectores influyentes",
       "category": "アート",
-      "region": "メキシコ",
+      "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1o3SmcxeXprME4zNDNYMW5pVnk5TDZNTUxCVXRGcl80di0zcVhJRmFzelgxYW1ydzNLenZueTdKdWtGUDdYWndsckZVMERZM1I5WTNqZHJMc0VEUGM4V3gzRUNfVlNhaHhOQi1ROXJmbklGZ2ZJdW13SDRzTTYtcTM2SE9lTE9pMmpGc3hPcUNGbEZDSnRqVnZQaXd3UlVi0gGmAUFVX3lxTE9xTUYtUkNWUERQQS1jMng5SUhlNlh5bHA3VjRTMFA0VUxDSE10VEpBTi1DWUlOVEE0RDhEeGpGM2RSTFJTRlJKaWY5RldZNUx2aXltTUJVbnNRc1VoMUxjSWgzVzk0MHE5Mnk1WUswR1lOekthR24zeEhFcFFSaHBfNHIxZ1NzZl9hUjh2cS1TVTFKQWkxMUZEeHNLVGJpTlRMWDRhWUE?oc=5",
       "date": "2026-12-28T10:05:00+00:00",
       "importance": 0,
@@ -197120,6 +198851,18 @@
       "collection_method": "search"
     },
     {
+      "id": "ecb174a6feb071706aed",
+      "title": "Ed Atkins transforms exhibition wall texts into artworks at Ordet in Milan",
+      "summary": "",
+      "publisher": "ArtDaily",
+      "category": "アート",
+      "region": "南アフリカ",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnNUZEF4WnB0SEtISVp3S1FNaTI1NlJSa3d2MGVfb3BlMnozYkhkTkZ3NXdrdEdSdFNQVTFlQUd0V1R5ZzI3bHFPTnZzSm96UGtrbHBBRTkwS3VJQUdBQUNSWWU3dU9ZNFpMQVhPU0xrTXdpTHVQbVp2eHFrNzRlQWVWR3VsZnA5d0s2QVluV1RsdllhaHp5MktvV29sUlMxTWZsY3F2cW5wME0?oc=5",
+      "date": "2026-12-28T08:01:54+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "1d49b3794ab3576c6487",
       "title": "Static Flow by Arne Kristian",
       "summary": "",
@@ -197223,6 +198966,18 @@
       "category": "建築",
       "region": "韓国",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sU2dYRm5LQjlBVFBXUkliWTB5RG1KOENodC1nQXFnUDd3RkVuM2dOZUxSTnlaYV95bW53cG0zZ0lmV0hNV1hwVTlGQjdLTXB0LXhnd1NjRVVHU3ZzYTNEWWhQZ3h2WW9fd2dlOTdLaGZWejQ?oc=5",
+      "date": "2026-12-28T08:00:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "ea48211365688ab07be4",
+      "title": "As melhores coisas grátis para fazer esta semana",
+      "summary": "",
+      "publisher": "Time Out Lisboa",
+      "category": "アート",
+      "region": "ブラジル",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnk4YlNKMTR2YUZOOTdYLTZycV9KVEl4QWE5WUF3S3JMZkJ0ZmxUZnRtQzVRaTNITE1VRFRjem42ZG5ZZVFsMGhUNTBxVXo2WGNlY255eG11TVF1RlMxaFdHT3BxMWwwZmZKaG9BNTlaQ21vWlZCZVdnVlBjWDdvN255SDRoLW9pekh5NA?oc=5",
       "date": "2026-12-28T08:00:00+00:00",
       "importance": 0,
       "collection_method": "search"
@@ -198244,18 +199999,6 @@
       "region": "韓国",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52a0lwNFY0bHpVZmVURW11QUMwcmFfNTE5NVItdFRSUGdPV0YzWWo5SmRxVXBidVlEbGZQRTRQQnJQOEo1Slh2dmJmZXEwdEhRTjZwMnJiMEFNeXlPckx5NlBIRVRPZ0JDc2c?oc=5",
       "date": "2026-12-28T06:00:31+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "fe19a980f3bac2dba291",
-      "title": "Ausflugstipps: Diese sieben Ausstellungen im Südwesten sollten Sie gesehen haben",
-      "summary": "",
-      "publisher": "SWR",
-      "category": "アート",
-      "region": "ドイツ",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYUZid2pwcHNBQWVVZEVRaEgtRTJLQlN0TFN6SkNkdmJhQVRlbzBsbUhScUU4dHRRS1BJeDIzSmc1WVhrZEhsUFd2Rzl3Q0VyRHFtQ1BOLUt2SnBLZmdvRlZVeVJZWENaZ2djNTdJQXdLMThXbTNKX2E3NUUxVVJjcmVIRU9JWjFtVFhBcXUyVl9SaWg5Z3djNmowRENqd3NIcjhrNw?oc=5",
-      "date": "2026-12-28T06:00:19+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -199297,7 +201040,7 @@
       "summary": "",
       "publisher": "La Crónica de Hoy",
       "category": "アート",
-      "region": "メキシコ",
+      "region": "スペイン",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQU14Tk5Hb3VZelktb2Z2eVJKdkV1Z1U2emRkVnpuNEFzaXkwSGg1YmdxYUg0ckk1UjNUR25Vekx6bmYwaU5KOTVQYWQ3OVVUUnU2YjB0anRmdnhjc1B5bVR1NmhxUnJqaDZYNlFSMVhDRTNfNWZLdnBJeUJORkRLWUhmcEc2Zw?oc=5",
       "date": "2026-12-28T02:18:37+00:00",
       "importance": 0,
@@ -200197,7 +201940,7 @@
       "summary": "",
       "publisher": "The Korea Times",
       "category": "アート",
-      "region": "北米・国際",
+      "region": "オーストラリア",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLVJZM0NUelBsaEl4dlNVRUVhcWlJV2FOVW5jTVVSV1Z3dzBoelk0NURVaWlvcHFTQjdaVmNjOFl2YVhKSmxXeGxja2dMelU4YWpWa1psbU9XbzNUcGFJT2N4bmw4YlllOXV3N3hYamVrcVhZZXdPV1EtcmtlbExCMDQ4VXRPMEJ3am1aMWxnQzk3enl2SWhnaGl0UTjSAaIBQVVfeXFMT2hhajJ3WF9BWTBJZ09BdUtEYVh5cm1KMkxWOXdQR2ZZM3FzcnVJclJ4ZFBSMVN0NmVfS2h3TFJ5SDRBajRCazhPbkxLbFVBYkhWX2RxUWp1T2NfdEtGZW1YRUhhSlNXSUlwMEtiN2RrMHZHZ0NEbFc1b2JhQ0NBX05zcXhJa2w0VEpqbC1Tc1J0ZlpKRi1jRVBIV0oxUHRxVkZR?oc=5",
       "date": "2026-12-27T22:00:00+00:00",
       "importance": 0,
@@ -200392,18 +202135,6 @@
       "region": "インドネシア",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0RNdzMtaFo0WEVKajJFWmc0UGdpYjVPaExTdS1nV096UjhrVUZMaUxtXzk3eVBLUDlsN1dGcWNNaUN2ZDdMSHlNT0diWDFaTDhlbG1NTmFOOXdQbE1xUzc3YXE0NGJBNkU4Y29ISmdUZm9ZOC1LTTFmX3J2N2dQTEZrcy1LWWdSQkxERnhUbEQtTFFrUlhJOFVYZ3NIVUZnNkFBUGhn?oc=5",
       "date": "2026-12-27T20:49:42+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "d0ee14bcceab3b36d898",
-      "title": "Federdoc's Vino & Arte Pairs Italian Wine and Contemporary Art During Miami Art Week",
-      "summary": "",
-      "publisher": "NewsBreak: Local News & Alerts",
-      "category": "アート",
-      "region": "北米・国際",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObXBqdHVUNXg3LUdVdzlEVTFnLUZrQ2lBem55TE5CTmhUSkt1Qi1RRWFkNFB3NHBKbVpmdV9ESkN3Q2xsMjVxMllVR2JJOThiMTVfZktOcUVwbFh2ZlNKc0ZGSnFPS09xR0NQcmZSR2xIR0w2X29qV3M2bWkzbGJrWnJwNE1Yc0VtUXQ5V0hvczdVVmFLSHp2STVyT0lrUE5lY0lxQThLWUZMU29yeFRsNFN3TXdhangwSW1sTkZrUWNOVHVwVElsd1ZhUDdZMERMcnlLbW1WUUZmLWN0a2VCSDZjQm0?oc=5",
-      "date": "2026-12-27T20:48:59+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -201637,7 +203368,7 @@
       "summary": "",
       "publisher": "Finestre sull'Arte",
       "category": "アート",
-      "region": "スペイン",
+      "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNODRvZ0xPUUdQSmpYWGQta2tJQS03NnBUaVoyTXA1d3BpMWk2bjYzU0l6Sy14UWFEYVNwelRIejdHcWxYZjRVVGZYM252WXhwOFJ4NjhQVDZGTjRLY2hUeG1SQVJWZFlUNlE0QTNEdld4NDhvZXAxQmc0U09zQThZeDIwVlZJSExUVXdGa0FiR2hYNmVleTRNaG9TS1BwU1VjLUNjdFNDSnFPYjlzZW1wM3phNWhhZ0EwTjlfbWVMR3Nsem1udUdpdHozNnNVRVpZRUJFdGVqVEdpaUlmMUFvSFg0SkJEejNpU2JpdzlDVWRBcUtIWlFJekRtSUw?oc=5",
       "date": "2026-12-27T13:22:57+00:00",
       "importance": 0,
@@ -203327,7 +205058,7 @@
       "id": "ea5f6382a00d4ec8960a",
       "title": "桃園兒美館新展掀亂象！民眾狂拔裝置紙張、紙屑滿天飛 館方急應變",
       "summary": "",
-      "publisher": "udn",
+      "publisher": "UDN",
       "category": "アート",
       "region": "台湾",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DMUFfQVRzb29nSHZtSWJubzBsUU9JVm04SHhGLXBrejdfN04wZ0pBOHhGc2FBQjNYY1NBcXUxei1NSFFXUUdhemlhOHRNclNZ0gFWQVVfeXFMTWpEZVpkNHAwTXZrZ3JTYjl4QzY4SlI1TXVsRHRfNEotZmVqS1RaRS1OdEJwaVR1YzZyMGVQZDhWOVM0QVFrbkpZTUxrNWk1M18xeEhtb1E?oc=5",
@@ -203449,7 +205180,7 @@
       "summary": "",
       "publisher": "وكالة الانباء الاردنية",
       "category": "建築",
-      "region": "オーストラリア",
+      "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc005OWxkbXpSZjNzcFZYUmF0cVlyekxIQ3RJOXltQ1RHeHhhdUxXc01kYWVQVVROMHJCQkk2UjN5Mi1Fb2ZyTjdzaURaTVZNY3lyLXJGc2JTSllCWm5JUkdJMnpXV09ZbmhzT3hvQkx6SjZjVTAtendZYUVXNkcwRnFVaVozZF80Zm9Ubjg2UllsN0lSd0dKVmV5YVRNYmlWYnRtWHV5UmNGY01WUnlsQklDaDEySWF6YTYtRHpEaw?oc=5",
       "date": "2026-12-27T03:52:42+00:00",
       "importance": 0,
@@ -204268,6 +205999,18 @@
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSGc4eEtxWlpJUUtDVUVCdi16THZ2aW9XQ1BJVmVNTlVuN21hWlNUak9mVy1abENPU0Y4bG5QNzNuVFBOSXRnUDY0WlVqRElpcUx2RHRLc0JTNjByZ0xyckl0LTUwelYyNXFFQlRtQ0pUa0s4dFd4bzktcVRITVV2dFFaRFQ4OGctVXhQRUgwd1JHU3h6ZVRFUElfa3dXNTNfUGZwYjM2WnItS0FZYU5xekRjX09ndEs5OHoxYUk4NGw5YjRzRVVuSzlxWkxJd0ZxV1JaSVRGUnp2aDdBTmg2RFBrdzNtS1FJMmw5dA?oc=5",
       "date": "2026-12-26T23:44:30+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "d0ee14bcceab3b36d898",
+      "title": "Federdoc's Vino & Arte Pairs Italian Wine and Contemporary Art During Miami Art Week",
+      "summary": "",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "category": "アート",
+      "region": "北米・国際",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObXBqdHVUNXg3LUdVdzlEVTFnLUZrQ2lBem55TE5CTmhUSkt1Qi1RRWFkNFB3NHBKbVpmdV9ESkN3Q2xsMjVxMllVR2JJOThiMTVfZktOcUVwbFh2ZlNKc0ZGSnFPS09xR0NQcmZSR2xIR0w2X29qV3M2bWkzbGJrWnJwNE1Yc0VtUXQ5V0hvczdVVmFLSHp2STVyT0lrUE5lY0lxQThLWUZMU29yeFRsNFN3TXdhangwSW1sTkZrUWNOVHVwVElsd1ZhUDdZMERMcnlLbW1WUUZmLWN0a2VCSDZjQm0?oc=5",
+      "date": "2026-12-26T23:40:54+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -205484,30 +207227,6 @@
       "collection_method": "search"
     },
     {
-      "id": "ff39bd569b217e6af0cc",
-      "title": "The Sand Castle. 1961. Written, directed and animated by Jerome Hill",
-      "summary": "",
-      "publisher": "MoMA",
-      "category": "アート",
-      "region": "専門メディア",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZT0x4aUJPaFpFVlU5a1kybXhyaGp0OWhkMHVmMWNHYlpReThkZGFsUXptcmFPOFFlMkViM2pPdmNCT1hFTHBUeG81UVFzSDhMV1pmTg?oc=5",
-      "date": "2026-12-26T17:58:04+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "8ce7b57e849f2476860b",
-      "title": "Raggedy Ann & Andy: A Musical Adventure. 1977. Directed by Richard Williams",
-      "summary": "",
-      "publisher": "MoMA",
-      "category": "アート",
-      "region": "専門メディア",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JMWlLSlpCWXR1SkZjOXBsbDE1ZVNpWmNEMTFzVktaRUw1ZHN6d1pLcGdTZHktMWd5LWZlMVhqYThxSFp1RHBwN2dxYU9qV201NHNQUQ?oc=5",
-      "date": "2026-12-26T17:58:04+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
       "id": "05bc5f36b3c01e8f5eef",
       "title": "Voyage sans espoir (Voyage Without Hope) . 1943. Directed by Christian-Jaque",
       "summary": "",
@@ -205648,18 +207367,6 @@
       "region": "ドイツ",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR3M0dnNNQ1JRbmEtOWxtNVZSME83MUN4MmRhXzU5VzZMSWxVUjctYXBKbHZxRm1nNmZ6dGVLbFJyU1lJUkVpZkdWdHh0b1A4MWIwaGV1dEtVaE5oMDRrdU1BR0RsZE9ZNG5IN0huUTZTVHpQQmlrOGhUanI5dEVzSllqNUVsUTNGX3c2dzhMT2ozdHRWOFQ1cmNYYmktOHZmeUtTSDZSdWI5Y2s1V19rSFdYaUpFc002akdibzdKZFVSLWQ4SDJNM25JLURfV2ljNkhtdzVn?oc=5",
       "date": "2026-12-26T16:53:00+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "541bff8c516ed6cf2f79",
-      "title": "Soacha pone control en las calles. Más de 5.000 operativos y 8.400 vehículos inmovilizados",
-      "summary": "",
-      "publisher": "Alcaldia de Soacha",
-      "category": "建築",
-      "region": "メキシコ",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcTc1c0dnNVJtaGZJc0JFWkVsdUNtMExNUUZlMERyNmlTY1JVSUkxLVRaazRVUFBEeW85YnFRN0NmY1lKRExZMmRRMENtNi1uWUdLMzVHY1VuZzMxTVFRSm5VMVBtOGNJZlZrVnpHR2VWTTNYSE5KbWd4X2FwRHU5WmRmdGJTU0ZHNTdXUmw0LWpWQWJBd1NGbGdlQ0lTQ1dsYXJvdHQtUTdkRFRzTkM1X0hlV3N3WDV2NlZreWZqZFJneFhCTFNPdVYtZmNSSTBUVnNkNmI1ZVAzemFSUWlucGgwRWtqNnNuSVYwcA?oc=5",
-      "date": "2026-12-26T16:52:54+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -205840,6 +207547,18 @@
       "region": "韓国",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKVmZoSlA0cWJydDAyUEpYbXdHclVkWEJYM2dVdVltNEVidnU5UklYYmtETVk1ejdhMS1kSDhobGpHcXFXYUJ0LU9tRDctYUJFRXFZWk4tODVOUGlHbXQxVzhWSldGazhTUVFEa1liaw?oc=5",
       "date": "2026-12-26T15:40:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "b23441909f0a9b66cd3c",
+      "title": "花蓮的將軍府有日子時期嘅建築風格，經過活化之後而家成為新嘅文... | U Community 社群平台",
+      "summary": "",
+      "publisher": "U Lifestyle",
+      "category": "建築",
+      "region": "香港",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQUNZQzdJZ0RLbzlfQlRVdWRkQmZEQ1doWWlsWjB6UVVRNU51OG1UdHlEMjB4cWsyaXJJeHpheTJScTRIOHRralpJRzI2WG1lcGE0SVJVUEdMay04RVp1enhhdlN0dmlTTXdTRGdVdGVVd0JDMGpoVFlxSnBrTnZGbTlfSmNBRmFtanI1MVlsQS1GRjk1SllNMTBPR0ZQUFdZT0t6cGM3MWI0Zmk1RlhRclMwMkFSX29BeG8zT1pCcjcyM2NlR25HdjNwem1IZFhMVUtXUGdtaHMwWEhwSHJpNUs4YTJRREc1ODVkWUZZR0I0UEs4YUVuTHh2OVN2UzBsaEtPeGNDcnZwcnlZSUNMWXNLVkJWUklSWDZfcWI3QWVQM3FpSC1uS1ZCYWZZaWg5VkZBSDBwRVgzUTFpdl9pZV93UjU?oc=5",
+      "date": "2026-12-26T15:35:59+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -208537,7 +210256,7 @@
       "summary": "",
       "publisher": "Vietnam.vn",
       "category": "建築",
-      "region": "インド",
+      "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVEwTnZ5R054WWdxT2JYQlZCTm92S053UW1udGdvMHVIdVF5UW5hbGRpZlNmZFRiaUtvbzlqMFBWQURmYlgyUGREU0p1eGRQTk9TVFdpb0VGOWlfVzNxd3AxMEZxSFFaZVZwSFM0dXM4X0NTNFBMM1c2MjdlQUdNaC1UZ3JjdE1HY2VfNjdZSUw?oc=5",
       "date": "2026-12-26T01:31:13+00:00",
       "importance": 0,
@@ -210037,7 +211756,7 @@
       "summary": "",
       "publisher": "KarloBag.eu",
       "category": "建築",
-      "region": "オーストラリア",
+      "region": "北米・国際",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVU2Uk8tRXQ2QjktcTF2dXlxazJ6V3VWSHBjR1JXNGhCNUVZZXVkYWYtbVVQeW5VZFloVHFrV0szT2hBU29rZHgtRUtwckpFSUpBbTlmYnZVNUdVekM2bUp1ZXVVN2g4LXVLSHhYazE1cFo1V0dnOGU3VUpoZDRDYW5LWDd4dmhsUFk1c1FlVGRvdWREMkNBMFp0d1VHR2w2WlhqTEFpcjVLRG5kVG1JQ0dITDJqb3hfdVdLQlVB?oc=5",
       "date": "2026-12-25T14:53:44+00:00",
       "importance": 0,
@@ -210704,6 +212423,18 @@
       "collection_method": "search"
     },
     {
+      "id": "e6deb338bc7fdade9f69",
+      "title": "Le 35 case più belle che abbiamo pubblicato quest'anno",
+      "summary": "",
+      "publisher": "ELLE Decor",
+      "category": "建築",
+      "region": "イタリア",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaFJPRDhYaWNGSGpzallDMUo0d2xpWmZibVg1Qng1dlhQYU5fVUJnQjczWjZKbnBNczZwcEota1VjdXp2WGJCWWpCcENYdVp1dkhQSFVBNWxkUTNuOFlQTDlmWGNmZlRSNzhRRTFDYlp1MWwwTllvQzNKcnVBVzF6aTFZV0x4ZVRnWVRueXdwd3pYamoxU3U2enNhdkpTNFk?oc=5",
+      "date": "2026-12-25T11:05:57+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "21a93d22f6935f886c8d",
       "title": "日本オフサイト建築協会 代表理事・長坂俊成が、日経アーキテクチュア「編集部が選ぶ10大建築人2027」に選出",
       "summary": "",
@@ -211072,6 +212803,18 @@
       "region": "メキシコ",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNazF2UkN5aFNXT2hUa3VONDUxSktJeDJKbXdleFZ4LU9BR291VFVJYk5oMjQzZHk4TndYVmUxLXIzNnJ1X2dxRHhhTFAyZmxiMUMwbTVOZ2NVWW53clk3Sm5wWlVTa1V0WTRvSldaTXhJQWNRYlQwY1V5VGg1cGtQS2JrMzZPaC1rYUpKVXVZNkVmUXpwLXNwMmNHbnRtbFBnX2tJbFB4MHctcWx3eVB6X2ZnaHV5a3FBS2JIWFJMWEZiTTVsS19YbEtQV0lVcDl3TXFpd2RJWXBRNDUw0gH3AUFVX3lxTFBhalQyaXMxeXd0SWNCT0laaWdET0dWTkdqNDNCaVlVZmRqVXdicURILWhOSnhORnRXc3hibVJVSVJqX1VONTlZUnl1QVNvU2ZZRnNxc0oyLTFUUVFtOWxibVR0TG1NYkFXOVJfR29lQmJIME9pY1B3bEc4VjgtRy1ucG5XUnA1aGY2TWUwOGdvV2didXhYU3l1anZ3VVJnMW0yRVFSTld2eDRNRmtnQWRmVExMTWctZU1oc2NUeEVrOTgtUUU3cEJvQ1h5ZzBfbjVaVHN0cE9WQXlDSk5NZnpvdlR4Z3ZvNjYzYUV0dWVWSHFRR2NoazA?oc=5",
       "date": "2026-12-25T09:30:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "2c689a090454dd45b9b0",
+      "title": "旧香川県立体育館の解体設計に「不備」 市民団体が住民監査請求 建築事務所への損害賠償請求を求める",
+      "summary": "",
+      "publisher": "KSBニュース",
+      "category": "建築",
+      "region": "日本",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA4ZHJjVktqSGkxaHpGM3JuYTZJTnlOZTdGUEZCa2VpYXJITDh5Mm9ocWFSNEpsQU9XbGEtaFZnSmFoc0JvS01IX0JyZFpfa0l3?oc=5",
+      "date": "2026-12-25T09:28:00+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -215408,6 +217151,18 @@
       "collection_method": "search"
     },
     {
+      "id": "ac331abc23e6c0f35a04",
+      "title": "Exposition Lucy McKenzie, La mode rêvée au Palais Galliera",
+      "summary": "",
+      "publisher": "Arts in the City",
+      "category": "アート",
+      "region": "フランス",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQkFRMk02cHZEckRnbU16SC11R29kSWh6MEd0STh5MmV1aHBVSUlsdFp0N3dkYjU4WFl6OWs4WE1SYlBST21MUzdGUjQ5M1hPOTVJQXJfYXhVRWhwNU1VZ0pMSFlEOGdya3RLaFBPOVVTU3Rmd25JbkFDVGt1dDh4RjFkQW1EZXZaMEdNUkxDVTNtSzdnRXc?oc=5",
+      "date": "2026-12-24T13:29:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
       "id": "114f9288afc1c2ab045d",
       "title": "Exposition Zigzag, le Centre Pompidou invité à Fontevraud",
       "summary": "",
@@ -216028,6 +217783,18 @@
       "region": "香港",
       "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQUTBHSGpYb0ppZ0VCNWNtQTR4cGlSLUtzOGdUVzZ0RUVza2NGMkl0UTJ3YTUyVVdPVGZ0SlZXRS1UOEZOV0hraE5UTzlLV3FrazlVX1kyNEJ2V0JoZ2xTNThzb2M3MTBRdk5CZEFmZXhWZk4wYkpiTEtKYXN5Qlh5RGZncWh2eUJ4REtkX2pkTzNhT3daSUNkN3lRREdxYVhZVllGd2E5WnlxVkF3XzFuaGVzNDJxdTVQN0JBVWhDcnRUd0lpcHlBTTFvSzF0VnpPLTlEb2JsYkMwNVlscHBLVG1aUDh2UmJxak9mT2xydlltX0FybjN4TEotRUIyNjFTd3BDRy1tNTM2cDlBS1BBaHRwcUdZYkpvdFVQZzdZR3lxbk1Ka3BVdmEzOWhtdDc2dmd6ZWgtckgxMUdDMFRPYlc5dUJwemc3dzlXVmxoQkNJUDY4ZjJDN1J5VVpCSi1DaGUzYXF0NWY1djN2N25Fa2YydlhmMVMtQi1iUjlKbjFZSjc4eDdjU3lYNThNVzkwLWFDaWh6STl3M1RQNXd0MHc0Zk0yalNM?oc=5",
       "date": "2026-12-24T11:43:15+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "aeee337086274a073be2",
+      "title": "هيئة الشارقة للمتاحف تعيد افتتاح متحف الفنون بـ28 عملاً من بارجيل",
+      "summary": "",
+      "publisher": "www.wam.ae",
+      "category": "アート",
+      "region": "中東",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQd2FINHU4S1JqSGpmOGtMOWVsYXR2dmdFbzlrSHcwcW95SW0tYjBxTldxY1JueW16R0p5YW83TlZTOWx6SXF2djlJRGQ1T2lNNVhNMGVielBnLTY0dEtmXzZqM2hqbXFtOVo5a19nSVNvZkZDOE5IRDNSRnZIRXdSTFM0NjNtbVNZU2ZuWjVaV1ZscGoweHZvNVBzTm9fdWVkdGlweXAxWFZFV0loYlRNMUI0Mnl3eU9xZ2FtaHJuRllfdkxETlpzdGtXY0ZNWWxSVmtjeUJZZmVMWVBnb2I5YUhfMmtDNjhFaWVSMFZzcDlRQWdpXy03bjBQQVFWUGR4QVR5bU9FdlAxRmsyWWVUdVZpOE11WjVJR3MwbndVMnAzZk1BZFdZTXBJLWljZUZEOXN6d2hBY3FqdWF1Y2d1OW1OVWhSbkdPaXctT1VIMUt0UUZreWs0bmszNjAzdUlmeFpseGZ1Rl9QUTBKTVo5SWVZaXhRZEZHaW5aY1IteE9RMGc1NzN3RXJZVllMTnQ3VGRvTGJ2dWNKUVE?oc=5",
+      "date": "2026-12-24T11:40:25+00:00",
       "importance": 0,
       "collection_method": "search"
     },
@@ -218127,6 +219894,18 @@
       "category": "アート",
       "region": "専門メディア",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVTdyaHdLWktmSi1feGRUZjFZWFlZeU1ELXF2N1Y3dy1oVkN0TlZXbUpiS2ZnTXB4azdXXzJSSVdiWnBFQXIxekp2a2MxeDFyWTM3ZlI4d1F5d2NBQXpCZHdlQV9jTnZOZmhiYkx6ODRzVWZSOG0yV0ZlZmZkTl9oSTRWTlkxZGpFc2VZdF84VG5tVTRlUW85RmRSb3pUTFZHUnlNRnVlNA?oc=5",
+      "date": "2026-12-24T08:00:00+00:00",
+      "importance": 0,
+      "collection_method": "search"
+    },
+    {
+      "id": "b021d8fa89f6c8e8f30a",
+      "title": "When Modernism Ruled Europe",
+      "summary": "",
+      "publisher": "Hyperallergic",
+      "category": "アート",
+      "region": "専門メディア",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NNkZvdFU5LWlLYkZyaDRmcHdTdkxscHAzLThzdXc1QUIzc2JwRFZoSnJ1YjdUREh1MG5uMHZMMFBNZWdHV3RpXzNzYzhBTWQ2LUdpQmFGQ0dMS0k2Q2hSOW54VlI?oc=5",
       "date": "2026-12-24T08:00:00+00:00",
       "importance": 0,
       "collection_method": "search"
@@ -265215,18 +266994,6 @@
       "category": "建築",
       "region": "南アフリカ",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82WG91eTdOc2xtemlLSUV6b2c4MGw5SWZBUE1pZGZCX0RZeDh5X09NekIyVk13dVpfTktxYmhiekdLTTRiTHNaeUlFQVpIajJEc3Rvb0Nn?oc=5",
-      "date": "2026-12-18T15:00:00+00:00",
-      "importance": 0,
-      "collection_method": "search"
-    },
-    {
-      "id": "7e7df7bb1a5b2471b777",
-      "title": "Lists",
-      "summary": "",
-      "publisher": "Artforum",
-      "category": "アート",
-      "region": "専門メディア",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBoYlBCX0xjdGtTNy1ONjI4N1A2bElEMFN3LVpmb252REhQRWdrSkFLUVg2M1MxdnNZWWxhQVNtT19USTlCQUE?oc=5",
       "date": "2026-12-18T15:00:00+00:00",
       "importance": 0,
       "collection_method": "search"
